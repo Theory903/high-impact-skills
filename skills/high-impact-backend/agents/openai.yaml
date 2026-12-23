@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Backend
+  short_description: Correct APIs, data, authorization and workflows
+  default_prompt: Use $high-impact-backend to implement or refactor backend behavior
+    through its real boundaries.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

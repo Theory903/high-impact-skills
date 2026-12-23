@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Professional Writing
+  short_description: Clear, precise, audience-driven writing and editing
+  default_prompt: Use $high-impact-writing to produce a clear, purposeful, accurate,
+    ready-to-use draft.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Frontend
+  short_description: Complete frontend and full-stack delivery
+  default_prompt: Use $high-impact-frontend to choose and implement the smallest correct
+    complete frontend or full-stack solution.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

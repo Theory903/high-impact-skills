@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Quality
+  short_description: Strict types, tests, logs and release evidence
+  default_prompt: Use $high-impact-quality to verify the actual changed behavior and
+    fix meaningful quality failures.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

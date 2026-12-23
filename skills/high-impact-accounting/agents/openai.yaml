@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Accounting & Controls
+  short_description: CA-style accounting, tax, audit and controls
+  default_prompt: Use $high-impact-accounting to analyze accounting, controls and
+    compliance using the applicable verified standards.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

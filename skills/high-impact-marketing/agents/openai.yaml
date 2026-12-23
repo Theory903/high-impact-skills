@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Marketing & Growth
+  short_description: Market research, positioning, growth and pitches
+  default_prompt: Use $high-impact-marketing to create an evidence-led marketing,
+    growth and go-to-market strategy.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Control Flow
+  short_description: Minimal readable conditions and business rules
+  default_prompt: Use $high-impact-control-flow to simplify branching and repetitive
+    logic while preserving behavior.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

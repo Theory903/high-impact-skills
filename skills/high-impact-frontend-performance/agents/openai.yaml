@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Frontend Performance
+  short_description: Browser performance, security and real UI tests
+  default_prompt: Use $high-impact-frontend-performance to verify real frontend behavior
+    and optimize measured bottlenecks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

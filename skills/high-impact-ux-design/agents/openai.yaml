@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact UI/UX Design
+  short_description: UX research, design systems and HTML prototypes
+  default_prompt: Use $high-impact-ux-design to research, design and build a validated
+    interactive HTML prototype.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

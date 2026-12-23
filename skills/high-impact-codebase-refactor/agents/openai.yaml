@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Codebase Refactor
+  short_description: Whole-codebase semantic audits and refactoring
+  default_prompt: Use $high-impact-codebase-refactor to audit and refactor the whole
+    codebase, verify every scoped module, and finish the requested work.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

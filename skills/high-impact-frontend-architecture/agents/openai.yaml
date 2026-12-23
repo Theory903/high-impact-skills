@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Frontend Architecture
+  short_description: Framework, rendering and micro-frontend decisions
+  default_prompt: Use $high-impact-frontend-architecture to select the right stack
+    and architecture from actual requirements.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

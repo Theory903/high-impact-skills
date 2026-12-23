@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Frontend UI
+  short_description: Accessible design systems and robust components
+  default_prompt: Use $high-impact-frontend-ui to build accessible reusable UI with
+    a coherent design system.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Product & Project Management
+  short_description: Product strategy, delivery, roadmaps and decisions
+  default_prompt: Use $high-impact-product-management to plan and drive the product
+    or project from evidence to outcomes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

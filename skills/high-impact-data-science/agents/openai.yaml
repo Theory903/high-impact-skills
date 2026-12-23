@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Data Science
+  short_description: Scientific analysis, statistics and reliable ML
+  default_prompt: Use $high-impact-data-science to solve the problem with sound data,
+    statistics, modeling and reproducible evaluation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

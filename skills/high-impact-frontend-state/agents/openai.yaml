@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Frontend State
+  short_description: State, API data, forms and real-time integrations
+  default_prompt: Use $high-impact-frontend-state to implement the simplest correct
+    state and data architecture.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Feature Strategy
+  short_description: Evaluate features as a business and investment
+  default_prompt: Use $high-impact-feature-strategy to assess a feature from customer
+    value, commercial viability, cost, risk and execution.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

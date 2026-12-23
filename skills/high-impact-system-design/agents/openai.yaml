@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact System Design
+  short_description: Algorithms, architecture and scalable performance
+  default_prompt: Use $high-impact-system-design to choose and implement the simplest
+    viable algorithms and architecture.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

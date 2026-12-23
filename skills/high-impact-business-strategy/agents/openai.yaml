@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Business Strategy
+  short_description: Company strategy, operations, M&A and business cases
+  default_prompt: Use $high-impact-business-strategy to evaluate the company, strategy,
+    operating model and business opportunity.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

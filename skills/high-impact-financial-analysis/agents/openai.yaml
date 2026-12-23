@@ -1,0 +1,14 @@
+interface:
+  display_name: High-Impact Financial Analysis
+  short_description: CFA-style valuation, models, markets and risk
+  default_prompt: Use $high-impact-financial-analysis to build an evidence-backed
+    financial model and risk-aware analysis.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
