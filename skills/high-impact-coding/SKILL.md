@@ -10,6 +10,39 @@ Unsure which High-Impact skill should lead? Read [Which skill to use](references
 
 Identify the requested artifact and the observable outcome first. Use one lead workflow. Consult another only when a dependency crosses its boundary. Keep a snippet answer short and preserve review-only scope. See [Routing a request to a verified result](references/decision-guide.md) for edge cases and worked examples.
 
+## Think it through
+Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
+
+1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
+2. **Evidence.** Look at the real code path, callers, data and error before forming a view. Know which parts you saw and which you assume.
+3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
+4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
+5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
+
+**What the request may hide:** The request often names a symptom or a preferred fix. Trace it to the rule that is broken or missing, and notice when the feature already exists.
+
+**Shortest path here:** Delete, configure or reuse before writing. Then change the owning code directly, with no new layer, option or dependency unless today's requirement needs it.
+
+Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
+
+- **Junior, is it right?** It does what was asked, reads clearly, handles bad input, and has a check that failed before and passes now.
+- **Senior, will it hold?** Callers, edge cases, concurrency, compatibility, failure and rollback. The next person can change it without asking.
+- **Staff, is it the right thing?** Is this the right problem and the right place? What will this cost to own? What can be removed, and which class of bug can be made impossible?
+
+## Bring in support
+This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
+
+| Support | Call it when |
+|---|---|
+| `high-impact-backend` | The change touches an API, data or a worker |
+| `high-impact-frontend` | It touches pages, state or components |
+| `high-impact-control-flow` | Branching is the hard part |
+| `high-impact-system-design` | Scale or structure decides the solution |
+| `high-impact-quality` | The result needs proof beyond a focused test |
+
+Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+
+## Working rules
 Deliver the smallest **complete, correct, idiomatic, maintainable** solution that meets the actual requirements and workload. Optimize total complexity and the path to a verified working feature, not merely lines of code. Act as an owner of the affected behavior: diagnose, design, implement, validate, and leave the codebase simpler. Prefer permanent, native solutions over patchwork.
 
 ## Specialist coordination and scope

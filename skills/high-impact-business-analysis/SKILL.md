@@ -8,6 +8,38 @@ description: "Convert stakeholder evidence into BRDs, FRDs, process maps, busine
 ## First decision
 Begin at the disputed business decision. Identify the evidence, accountable authority, affected actions and exceptions. Document an unresolved rule as open and advance the unambiguous requirements. See [Resolve policy conflicts and trace requirements](references/decision-guide.md) for edge cases and worked examples.
 
+## Think it through
+Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
+
+1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
+2. **Evidence.** Look at the real process, source document, system screen and people who do the work before forming a view. Know which parts you saw and which you assume.
+3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
+4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
+5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
+
+**What the request may hide:** A requested screen or report is usually a workaround for a decision nobody owns or a handoff that loses information.
+
+**Shortest path here:** Resolve the one rule that blocks everything else, write it once, and trace the rest to it. Use a decision table or a worked example before a long document.
+
+Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
+
+- **Junior, is it right?** Each requirement has an actor, trigger, rule, outcome and a test someone could run.
+- **Senior, will it hold?** Exceptions, reversals, partial completion, conflicting stakeholders, data ownership, and what happens to records already in flight.
+- **Staff, is it the right thing?** Should the process be removed instead of digitised? Who has authority to decide, and which rule will change next year?
+
+## Bring in support
+This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
+
+| Support | Call it when |
+|---|---|
+| `high-impact-accounting` | A rule touches tax, ledgers or invoices |
+| `high-impact-ux-design` | The flow needs screens or user testing |
+| `high-impact-backend` | You must confirm what the system really does |
+| `high-impact-product-management` | Scope or priority is still undecided |
+
+Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+
+## Working rules
 Translate evidence and stakeholder intent into a coherent, testable model of business behavior. This skill is standalone. Read [elicitation and requirements](references/requirements.md) and [workflows, data, traceability and UAT](references/workflows-uat.md). Never invent decisions, roles, rules, API availability, approvals or regulatory requirements. Verify current legal/security facts against appropriate authoritative sources when relevant; distinguish guidance from confirmed business/legal policy.
 
 ## Analysis path

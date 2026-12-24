@@ -9,11 +9,13 @@ One command for every High-Impact skill. The user should not need to know the sp
 
 ## Steps
 
-1. Read the task. If none was given, show the tables below and ask what they want done.
+1. Read the task. If none was given, show the tables below and ask what they want done. Look past the wording to the problem behind it: "write a PRD" may need `feature-strategy` first if nobody has decided to build.
 2. Pick the narrowest skill that covers the deliverable as the lead. Ask one short question only if two fit and the choice would change the result.
 3. Say in one line which skill you are using.
 4. Load it: invoke it by name with your skill tool, or read `../<skill-name>/SKILL.md` next to this folder. Follow it and its references.
-5. Add another skill only when the work actually crosses into it. For a chain, finish each step before loading the next.
+5. Add another skill only when the work actually crosses into it. Each skill's "Bring in support" table says which helper to call and when; the lead keeps ownership of the result. For a chain, finish each step before loading the next.
+6. Take the shortest path that fully solves the problem. Before finishing, use the lead skill's junior, senior and staff checks: is it right, will it hold, is it the right thing?
+7. If you did not do something the user literally asked for, say so in the first line of your reply, give the reason, and offer to do it anyway when it is safe.
 
 Skill names in the tables take the `high-impact-` prefix.
 

@@ -8,6 +8,38 @@ description: "Research user needs, design journeys and interactions, test usabil
 ## First decision
 Decide which uncertainty matters. Interviews explore the problem, task observation examines usability and experiments estimate changes in behavior. For an HTML request deliver the functioning prototype and label simulated effects. See [From research questions to a working prototype](references/decision-guide.md) for edge cases and worked examples.
 
+## Think it through
+Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
+
+1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
+2. **Evidence.** Look at the real users, their task and current behavior before forming a view. Know which parts you saw and which you assume.
+3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
+4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
+5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
+
+**What the request may hide:** "Design a dashboard" hides the question of what the person decides or does next. If there is no next action, question the screen.
+
+**Shortest path here:** Remove a step before improving it. Use a familiar pattern, prototype only the uncertain part and test that.
+
+Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
+
+- **Junior, is it right?** The main task can be finished, labels are plain, and every state is designed.
+- **Senior, will it hold?** First use, expert use, errors and recovery, accessibility, permissions, long content and interruptions.
+- **Staff, is it the right thing?** Is this the right moment in the journey to intervene? What does it do to trust, support load and the rest of the product?
+
+## Bring in support
+This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
+
+| Support | Call it when |
+|---|---|
+| `high-impact-frontend-ui` | The design becomes production components |
+| `high-impact-data-science` | Behavior data or an experiment must be analysed |
+| `high-impact-business-analysis` | Roles, rules or exceptions are unclear |
+| `high-impact-writing` | Wording carries the experience |
+
+Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+
+## Working rules
 Design for the actual user, task, context, accessibility and business outcome. Deliver the smallest coherent design that solves the problem; not a decorative dashboard or copy of someone else's design. This skill is standalone; read its own reference guides as needed. Respect user-provided assets and design references, permissions and actual research evidence. Do not invent research findings, user quotes, usability results, product metrics or claims of compliance.
 
 ## Choose the task and method

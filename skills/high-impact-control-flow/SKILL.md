@@ -8,6 +8,37 @@ description: "Simplify if/else, guard clauses, boolean predicates, dispatch tabl
 ## First decision
 For a snippet, return the smallest readable rewrite and the cases that could change. For a code edit, inspect callers first. Keep two clear branches when a table adds indirection. See [Branch equivalence and policy conflicts](references/decision-guide.md) for edge cases and worked examples.
 
+## Think it through
+Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
+
+1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
+2. **Evidence.** Look at the real function, its callers and its tests before forming a view. Know which parts you saw and which you assume.
+3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
+4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
+5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
+
+**What the request may hide:** A tangle of branches often means one missing concept: an unnamed state, a value that should have been normalised earlier, or two policies mixed together.
+
+**Shortest path here:** Remove impossible cases, normalise once at the edge, return early, then name what is left. Stop when it reads plainly; a table or class must earn its place.
+
+Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
+
+- **Junior, is it right?** Every branch is reachable, named clearly and tested, including empty, zero and null.
+- **Senior, will it hold?** Error order, falsy values, side effects inside conditions, and branches that look alike but carry different policy.
+- **Staff, is it the right thing?** Should this decision be made here at all? Would a better state model or data type make most of the branches disappear?
+
+## Bring in support
+This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
+
+| Support | Call it when |
+|---|---|
+| `high-impact-backend` | Branches guard access, transactions or stored state |
+| `high-impact-quality` | Equivalence needs a truth table or regression suite |
+| `high-impact-codebase-refactor` | The same rule repeats across many modules |
+
+Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+
+## Working rules
 Reduce underlying complexity, not line count. Trace the owning contract, callers, authorization, validation order, state mutation and side effects before editing. Choose the smallest behavior-preserving transformation; keep exact required errors, null/falsy behavior and safety checks. Use the parent high-impact-coding skill's shared conditional-refactoring.md (CF-001–032), examples.md, and Python standards reference if available; these are optional deeper catalogs, not required to use this skill.
 
 ## Pattern selection
