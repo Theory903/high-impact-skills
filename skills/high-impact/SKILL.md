@@ -70,3 +70,13 @@ Skill names in the tables take the `high-impact-` prefix.
 - Board pitch: `business-strategy` → `financial-analysis` → `writing`
 
 Skip any step you do not need.
+
+## Output format
+
+Keep replies short and scannable in this exact order (omit empty sections):
+
+1. **Skill:** One line naming the lead skill (and any support skill called).
+2. **Result:** The decision, change, or deliverable first—lead with the answer and clickable file/URL links.
+3. **Proof:** Exact commands/checks run and their real outcome (pass/fail/skip counts).
+4. **Not run / Risks:** Unrun checks, blockers, assumptions, or irreversible trade-offs (never bury these).
+5. **Next:** One concrete recommended next action (or a single `grilling` question if blocked on a decision).
