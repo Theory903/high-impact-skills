@@ -1,6 +1,6 @@
 ---
 name: high-impact
-description: "Single entry point to all 21 High-Impact skills. Use when the user invokes high-impact, asks which High-Impact skill to use, or gives a task spanning several of them (code, frontend, design, product, business, finance, accounting, data, writing). Picks the lead skill, loads it and does the task."
+description: "Single entry point to all 22 High-Impact skills. Use when the user invokes high-impact, asks which High-Impact skill to use, or gives a task spanning several of them (code, frontend, design, product, business, finance, accounting, data, writing, long-running sprints). Picks the lead skill, loads it and does the task."
 ---
 
 # High-Impact
@@ -10,12 +10,14 @@ One command for every High-Impact skill. The user should not need to know the sp
 ## Steps
 
 1. Read the task. If none was given, show the tables below and ask what they want done. Look past the wording to the problem behind it: "write a PRD" may need `feature-strategy` first if nobody has decided to build.
-2. Pick the narrowest skill that covers the deliverable as the lead. Ask one short question only if two fit and the choice would change the result.
-3. Say in one line which skill you are using.
-4. Load it: invoke it by name with your skill tool, or read `../<skill-name>/SKILL.md` next to this folder. Follow it and its references.
-5. Add another skill only when the work actually crosses into it. Each skill's "Bring in support" table says which helper to call and when; the lead keeps ownership of the result. For a chain, finish each step before loading the next.
-6. Take the shortest path that fully solves the problem. Before finishing, use the lead skill's junior, senior and staff checks: is it right, will it hold, is it the right thing?
-7. If you did not do something the user literally asked for, say so in the first line of your reply, give the reason, and offer to do it anyway when it is safe.
+2. **Grill-Me gate (before costly or ambiguous decisions):** If requirements conflict, hide an irreversible choice (schema, auth/identity, cloud spend, data deletion, public API break), or lack a measurable outcome, load `grilling` and settle the frontier in one concise round with recommended answers before implementing.
+3. Pick the narrowest skill that covers the deliverable as the lead. Ask one short question only if two fit and the choice would change the result.
+4. Say in one line which skill you are using.
+5. Load it: invoke it by name with your skill tool, or read `../<skill-name>/SKILL.md` next to this folder. Follow it and its references.
+6. Add another skill only when the work actually crosses into it. Each skill's "Bring in support" table says which helper to call and when; the lead keeps ownership of the result. For a chain, finish each step before loading the next.
+7. Take the shortest path that fully solves the problem. Before finishing, use the lead skill's junior, senior and staff checks: is it right, will it hold, is it the right thing?
+8. **Evidence & honesty gate:** Separate live-verified facts (actual DB/test/CLI output) from assumptions or estimates. Report every unrun check, skipped test, or blocker explicitly; never claim readiness without proof.
+9. If you did not do something the user literally asked for, say so in the first line of your reply, give the reason, and offer to do it anyway when it is safe.
 
 Skill names in the tables take the `high-impact-` prefix.
 
@@ -29,6 +31,7 @@ Skill names in the tables take the `high-impact-` prefix.
 | `high-impact-backend` | APIs, databases, migrations, workers | "This Celery task charges twice" |
 | `high-impact-system-design` | Choosing architecture, data structures or capacity | "Will this queue handle 10x load?" |
 | `high-impact-quality` | Tests, CI failures, diff review, release checks | "Why does CI fail only on main?" |
+| `high-impact-long-running-sprint` | Multi-step, sustained builds with live todos and checkpoints | "Plan the full sprint and keep building" |
 
 ## Web frontend and design
 
