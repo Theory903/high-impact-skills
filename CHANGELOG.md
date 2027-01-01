@@ -1,0 +1,93 @@
+# Changelog
+
+## v2.0.0 — business powerhouse pack (unreleased, local)
+
+### Added — lazy-smart, user memory, git workflow, anti-rework gate
+- `high-impact-lazy-smart` — reuse ladder (delete/reuse/configure/extend/extract/build/automate), templates/components before one-offs, reusable code always, MVP-to-production seams (boundaries, schema/migrations, config, auth/tenancy, observability, idempotency) scaled to stage, correct→readable→profile→optimise, boring technology, delete code, automate toil, false-economy refusal.
+- `high-impact-user-memory` — style profile learned from artefacts, soul file, perspective-taking, preference memory with provenance/correction/scope/decay, graph memory (person/project/preference/decision nodes, dated evidence edges, contradiction handling), privacy/consent/forgetting, poisoning defence. Connects memory-heads + graph-caching.
+- `shared/git-workflow.md` — branch strategy, atomic commits, PR size/review, tags/releases/rollback, memory/rules/templates in git when asked (private by default, secrets never).
+- `shared/anti-rework.md` — cut all rework always: taxonomy (unclear requirements, wrong template, missing reference, no eval, style mismatch, unreviewed assumptions, wrong lead, copy-paste divergence, late feedback, stale memory, skipped gate, scope creep), prevention checklist before starting, rework log + retro into templates/rules/evals. Wired into router as standing gate (section 4b); lazy-smart/templates/grilling cross-reference.
+- GUIDE chain 21 (lazy-smart build, no rework); short commands `/hi lazy`, `/hi reuse`, `/hi mvp-prod`, `/hi style-memory`; routing evals 169–184 (10 lazy/user-memory + 6 anti-rework).
+- Canonical count now: 1 router + 72 specialists = 73 folders (22 existing indexed + 50 new in v2; 51 folders in v2 pack). Supersedes counts below.
+
+### Added — templates, pattern recognition, hard truth
+- `high-impact-templates` — template-first framing to avoid rework: anatomy (slots/defaults/constraints/example/anti-example), library by deliverable, fill-check before build, versioning/retirement, when templates hurt.
+- `high-impact-pattern-recognition` — human pattern index: base rates, signal vs noise, naming/indexing, diary/review loop, ethical Instagram/Meta ads pattern reading (own/public/consented only, no scraping), mindset reading evidence vs projection.
+- `high-impact-hard-truth` — anti-sycophancy, break wrong decisions respectfully with evidence, hard rules for best-path selection, road-not-taken analysis, decision quality vs outcome luck, push-back vs comply.
+- GUIDE chain 20 (frame, pattern, hard truth); short commands `/hi template`, `/hi pattern`, `/hi hard-truth`, `/hi road-not-taken`; routing evals 157–168.
+- Canonical count now: 1 router + 70 specialists = 71 folders (22 existing indexed + 48 new in v2; 49 folders in v2 pack). Supersedes counts below.
+
+### Added — reference-first pattern finding
+- `high-impact-reference` — before building/deciding, search current best patterns (official docs, papers, standards, pattern catalogues, practice blogs), extract canonically (problem/forces/solution/consequences/known uses), compare 2–3, adapt not copy, licence/attribution check, cite borrowed claims, flag stale/conflicting guidance, harden with anti-pattern + failure cases + spike + decision record. Per-role reference map for C-suite and functions.
+- `shared/reference-sources.md` — curated source hierarchy and per-domain starting points, names/domains only, verification cautions.
+- GUIDE chain 19 (reference-first build); short commands `/hi reference`, `/hi patterns`; routing evals 147–156.
+- Canonical count now: 1 router + 67 specialists = 68 folders (22 existing indexed + 45 new in v2; 46 folders in v2 pack). Supersedes counts below.
+
+### Added — auto skill-calling and think-like
+- `high-impact-auto` — problem identification from raw/messy input, signal extraction, skill matching with stated confidence, lead+support auto-selection, chain auto-assembly, fast/cheap tier choice, grill-vs-proceed, no-fit fallback, post-execution self-check with declared reroute, routing log for evals.
+- `high-impact-think-like` — best-fit archetypal mind per problem shape (Einstein/Feynman-style physics, equivalents for maths, biology, business, design, coding, markets, strategy), documented style only, never impersonation, era-updated with current knowledge; hard-yet-easy method (simplest true restatement, invariant, thought experiment, dimensional/edge analysis, easy candidate, hard stress-test, easy rebuilt), all-possibilities scan.
+- GUIDE chain 18 (hard problem, best-fit mind); short commands `/hi auto`, `/hi think-like`, `/hi einstein`, `/hi feynman`; routing evals 131–146.
+- Canonical count now: 1 router + 66 specialists = 67 folders (22 existing indexed + 44 new in v2; 45 folders in v2 pack). Supersedes counts below.
+
+### Added — injection defence, subagent prompting, live evals, uniqueness
+- `high-impact-prompt-injection` — defensive/authorised testing only, taxonomy, trust boundaries, canary test design, incident response. Unauthorised third-party attacks refused.
+- `high-impact-subagent-prompting` — brief anatomy, decomposition, handoff contracts, checker prompts, anti-drift, failure recovery.
+- `high-impact-live-evals` — rubrics, golden sets, blind judging, bias controls, human calibration, drift/regression gates, privacy-safe production sampling.
+- `evals/live-eval-rubrics.md`, `evals/prompt-injection-tests.md` (12 authorised canary cases).
+- `high-impact-unique-algorithm` — competitor-algorithm mapping, domain hashing, constraint mutation, inversion, novelty/usefulness scoring, uniqueness proof. Honest framing: cognitive/search strategy.
+- `high-impact-thinking-language` — new concepts, private vocabulary, metaphor systems, decision notation, glossary method.
+- `examples/benchmark-examples.md` — weak vs strong benchmark compares, labelled real pattern vs illustrative. `shared/quality-floor.md` — no-compromise bars and reject triggers.
+- Short commands `/hi inject-test`, `/hi brief`, `/hi eval-live`, `/hi unique`, `/hi think-lang`, `/hi benchmark`; routing evals 101–122.
+- `high-impact-graph-caching`, `high-impact-memory-heads`; commands `/hi cache-graph`, `/hi memory`; routing evals 123–130.
+- Canonical count now: 1 router + 64 specialists = 65 folders (22 existing indexed + 42 new in v2; 43 folders in v2 pack). Supersedes counts below.
+
+Built from a full audit of the public repo, a 41-item research collection on agent skills, distribution, SEO, security and one-person businesses, and a backend/scaling/marketing automation plan. Original writing throughout; patterns credited in README, no third-party text copied.
+
+### Added — business, finance, personas, C-suite extension
+- `high-impact-market-research`, `high-impact-video-editing`, `high-impact-startup`, `high-impact-gtm`.
+- `high-impact-finance-cfa`, `high-impact-finance-ca`, `high-impact-finance-cs` — education/analysis only, not financial/tax/legal advice, verify current law.
+- `high-impact-breaker` — pre-mortem, kill criteria, bear case, reversal triggers.
+- `high-impact-personas` — 10 role archetypes (YC/Sequoia/Google/CFA/CA/CS/FDE/customer lenses); never impersonate real named individuals.
+- `high-impact-system-design-hardcore`, `high-impact-roles`.
+- C-suite thinking kits: `high-impact-thinking-ceo`, `-cto`, `-cmo`, `-coo`, `-cfo`, `-cpo`, `-chro`.
+- `INDEX.md`, `shared/agents-index.md`, `shared/kra-kpi-metrics.md`, `shared/response-types.md`, `shared/fast-cheap-routing.md`.
+- GUIDE chains 13–17 (startup validation, fundraise prep, finance review, GTM launch, persona board review), router tables + collision rules, README map, routing evals 61–88.
+- Canonical count now: 1 router + 57 specialists (22 existing indexed + 35 new in v2) = 58 folders. Supersedes counts below.
+
+### Added — hardcore extension
+- `high-impact-ai-coding` — LLM features: prompts as code, structured outputs, tool calling, context engineering, caching, cost/latency budgets, evals before ship, fallbacks, guardrails, tracing.
+- `high-impact-ml-coding` — training/fine-tuning: baselines first, data versioning, leakage, experiment tracking, reproducibility, GPU cost discipline, registry, serving, drift.
+- `high-impact-data-science-hardcore` — causal inference, experiment design/power, survival/time-series pitfalls, SQL correctness, uncertainty communication. Scoped against routine `high-impact-data-science`.
+- `high-impact-hardcore-coding` — algorithms, complexity with constants, concurrency, memory/cache, profiling, property/fuzz/differential proof.
+- `high-impact-marketing-hardcore` — offer/ICP, funnel maths, CAC/LTV/payback, creative testing, saturation, incrementality/holdouts, ethical pricing. Scoped against `high-impact-marketing`, distribution and SEO.
+- `high-impact-research` — question framing, source hierarchy, primary sources, triangulation, contradiction handling, citation discipline.
+- `high-impact-grounding` — claim-to-evidence verification, quote vs paraphrase, numeric and identifier checks, uncertainty labels, audit trail.
+- `high-impact-antialgorithm` — name and discard the average first idea, replace from project-specific truth, competitor test, taste as restraint.
+- Router hardcore table + collision rules, GUIDE chains 9–12 (AI feature, ML to production, research to decision, growth economics), README skill map rows, 20 new routing evals (41–60) including old/new marketing and data-science collisions.
+- Canonical count now: 1 router + 39 specialists (22 existing indexed + 17 new) = 40 folders.
+
+### Added
+- `high-impact-grilling` — the missing skill the router already referenced: frontier questions, one round, recommended answers, stop rules.
+- `high-impact-security` — least privilege, skill/MCP vetting, secrets, prompt injection, blast radius.
+- `high-impact-agent-orchestration` — subagent patterns, worktree isolation, proof gate, checker separate from builder, allowance caution.
+- `high-impact-rag-evals` — gold Q&A sets, Recall@k, structure-aware retrieval, faithfulness, eval CI gates.
+- `high-impact-seo` — Search Console question-query harvest, CTR versus position, AI-answer optimisation.
+- `high-impact-distribution` — first-100-customers order, GTM signals, consent guardrails, ad KILL rule.
+- `high-impact-design-taste` — antialgorithm procedure, restraint, screenshot critique loop.
+- `high-impact-one-person-business` — file-first deliverables, sent-folder test, square-row-column scaling, edits become rules.
+- `high-impact-backend-scaling` — pooling, queues and idempotency under load, capped autoscaling, load testing, observability.
+- `shared/reasoning-protocol.md` — one reasoning scaffold instead of boilerplate repeated in every skill.
+- `shared/output-formats.md` — output contracts per deliverable type.
+- `evals/routing-evals.md` — 40 routing cases with lead, support and grill expectations.
+- `PHASE0-FIXES.md` — exact hygiene edits for the existing repo, not yet applied.
+
+### Changed
+- Router rewritten: explicit task sorting, grill gate wired to the real grilling skill, central approval gates for merge/publish/spend/client-facing work, multi-agent pattern selection, evidence gate.
+- README and GUIDE rewritten: positioning, full skill map, chains for client pilot, marketing launch, SEO harvest, agent system build and one-person square.
+- Canonical count at first v2 build: 1 router + 31 specialists; superseded by hardcore extension above (1 + 39 = 40). Every index must match; CI check proposed in PHASE0-FIXES.md.
+
+### Not yet applied to the public repo
+- Licence file, privatising the private-project skill, generalising the sprint skill, count fixes. See PHASE0-FIXES.md. Nothing in this pack has been pushed.
+
+## v1.x — original public repo
+- Router plus 21 indexed specialists across code, frontend, product, business, money, data and writing, with junior/senior/staff checks and evidence gates. Two additional folders existed outside the indexes; see audit.

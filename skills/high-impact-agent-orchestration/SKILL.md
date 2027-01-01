@@ -1,0 +1,56 @@
+---
+name: high-impact-agent-orchestration
+description: Design and run multi-agent workflows — prompt chaining, parallel fan-out, routing, orchestrator-workers and evaluator-optimizer loops, with worktree isolation, proof gates and cost routing. Use when a task is too big, parallelisable, or quality-critical for one agent pass. Not for a single straightforward task, do it directly; not for RAG quality measurement, use high-impact-rag-evals; not for security vetting of agents/tools, use high-impact-security.
+---
+
+# High-Impact Agent Orchestration
+
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md).
+
+## First decision
+
+Pick the simplest pattern that fits, in this order: single agent → prompt chain (fixed sequential steps) → routing (classify, then specialist) → parallel fan-out (independent subtasks) → orchestrator-workers (dynamic decomposition) → evaluator-optimizer (generate, critique, revise). Escalate only when the simpler pattern demonstrably fails on quality, latency, or context limits. More agents means more cost, latency, and failure modes — justify each one.
+
+## Working rules
+
+1. **Decompose by independence, not by topic.** Fan out only subtasks with no shared mutable state and clear input/output contracts. Sequential dependencies belong in a chain, not a swarm.
+2. **Give every worker a tight brief:** objective, inputs, output format, constraints, budget (tokens/time/retries), and what "done" looks like.
+3. **Isolate parallel code work in worktrees/branches.** One writer per file set; workers never edit the same files concurrently. Merge through review, not by copying over each other's changes.
+4. **Checker ≠ builder.** The agent that produced work never grades it. Verification uses a separate agent, deterministic tests, or both — with the original spec, not the builder's summary of it.
+5. **Proof gate before "done":** for code, a test that failed before the change and passes after (or an equivalent before/after artefact). For research/writing, cited sources checked against claims. No proof, no completion claim.
+6. **Bound every loop.** Evaluator-optimizer and retry loops get a max iteration count, a no-progress exit, and a cost ceiling.
+7. **Route by cost and capability.** Cheap/fast models for classification, extraction, and formatting; strong models for planning, hard reasoning, and final review.
+8. **Balancer/allowance caution:** never design around evading rate limits, quotas, or billing allowances (account rotation, request splitting to dodge caps). Respect provider limits; if capacity is the bottleneck, say so and propose a legitimate plan change.
+9. **Handle partial failure explicitly.** One worker failing should degrade the result gracefully: report what completed, what did not, and whether the remainder is still usable. Never silently present partial output as complete.
+10. **Keep state in files, not vibes.** Plans, contracts, and results live in durable artefacts workers can re-read after compaction or restart; chat context alone is not a coordination layer.
+
+## Gates — stop and get explicit approval
+
+- Spawning agents that will spend significant money, send messages, publish, merge, or touch client/production data.
+- Any worker action that is irreversible or externally visible.
+- Raising budgets, iteration caps, or model tiers beyond what was agreed when a loop is not converging. Approval covers the named workflow and budget, not open-ended runs.
+
+## Verification
+
+- Each worker output checked against its contract by someone/something other than its author; proof-gate artefacts attached, not described.
+- Merge conflicts, duplicated work, and contradictory outputs resolved explicitly — never averaged away.
+- Total cost, latency, and failure count reported against the estimate; if orchestration cost more than a single pass would have, say so.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| high-impact-security | Tool/data access per agent |
+| high-impact-quality | Checker design and proof gates |
+
+## Output format
+
+```text
+Pattern chosen: <pattern> — why simpler options were insufficient
+Decomposition: worker → brief, inputs, output contract, budget
+Isolation: worktrees/branches/file ownership
+Proof gate: failing→passing evidence per deliverable
+Checker: who/what verified, independent of builders
+Result: merged output + partial failures, if any
+Cost: actual vs estimate (tokens/time/money)
+```

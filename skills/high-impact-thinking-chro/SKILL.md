@@ -1,0 +1,102 @@
+---
+name: high-impact-thinking-chro
+description: CHRO thinking kit — org design, hiring systems and scorecards, performance calibration fairness, compensation bands and equity basics, culture mechanisms, manager quality, and attrition signals. Use for board-style review of whether the organisation can hire, grow, and keep the people the plan requires. Not for employment-law determinations, which need qualified counsel in the relevant jurisdiction — this is not legal advice; not for role-play personas, use high-impact-personas; not for generic role definitions, use high-impact-roles; not for founder strategy end-to-end, use high-impact-startup; not for payroll or headcount cost modelling, use high-impact-thinking-cfo.
+---
+
+# High-Impact Thinking — CHRO
+
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
+[output-formats](../../shared/output-formats.md). Not legal advice; employment law varies — verify
+locally with qualified counsel.
+
+## First decision
+
+Does org shape serve strategy or record history? Name next-stage capabilities + critical roles. Plan
+assumes undeliverable hiring (market/budget/managers)? Say so before it hardens.
+
+## Working rules
+
+1. **Org design from strategy/interfaces:** outcomes + decision rights, not personalities; watch
+   span/layers/handoffs, explicit ownership.
+2. **Hiring is a system:** scorecard pre-sourcing (outcomes/competencies/evidence/disqualifiers);
+   structured interviews > impressions.
+3. **Calibrate fairness:** shared evidence standards, cross-team calibration, skew checks
+   (manager/function/demographic where lawful). Unexplainable ratings don't survive scrutiny.
+4. **Bands auditable:** publish how set, role placement, exception approval; track compa-ratio +
+   exception frequency.
+5. **Equity plainly, in writing:** options/vesting/cliffs/exercise/dilution explainable to
+   recipient; illiquid ≠ cash; tax questions to qualified advisers.
+6. **Culture = mechanisms:** hired/promoted/rewarded/tolerated/exited, audited vs stated values;
+   mechanisms win conflicts.
+7. **Manager quality multiplies:** selection/training/feedback/removal; team health by manager;
+   coach early; no default star-to-manager promotion without leadership evidence.
+8. **Attrition early:** regretted vs not, by tenure/manager/band. Leading: exit themes, absence,
+   transfer requests; resignations lag.
+9. **Employment law:** contracts/classification/time/leave/discipline/termination vary + change;
+   verify locally with counsel pre-action, document contemporaneously.
+10. **CHRO questions:** Which roles, if vacant
+    in six months, break the plan? Where is performance evidence
+    thinnest? Who is a single point of failure? What behaviour did
+    we reward last quarter that we claim to discourage?
+
+## Metrics owned
+
+Time-to-fill and offer-accept rate for critical roles; regretted
+attrition overall and by manager; internal mobility; band adherence
+and exception count; eNPS as a concept — one recommendation question,
+easy to game, sensitive to timing and anonymity trust, meaningless
+without response rate and segment cuts. Use it as a prompt for
+inquiry, never proof of engagement; pair with behavioural signals.
+
+## Weekly rhythm and board challenge
+
+Weekly: critical-role pipeline, hiring blockers, people risks.
+Monthly: attrition signals, band exceptions, review-cycle health.
+Quarterly: org-design review, succession, culture-mechanism audit.
+In board-style review, challenge peers
+directly: ask the CFO what headcount the runway truly funds, the
+CPO whether team shape matches product bets, and every leader which
+of their hires they would rehire today. Red flags: hiring plans
+with no scorecards, ratings clustered at the top, exceptions
+concentrated in one group, and values language rising while
+regretted attrition rises with it.
+
+## Gates — stop and get explicit approval
+
+- Terminations, disciplinary action, or restructuring decisions.
+- Compensation exceptions, equity grants, or band changes.
+- Sharing personal, health, or performance data beyond need-to-know.
+- Acting on employment-law questions without qualified local counsel.
+
+## Verification
+
+- Scorecards exist + used for recent critical hires.
+- Attrition/time-to-fill recomputed, definitions dated.
+- Calibration + band exceptions reviewed for skew.
+- Legal steps checked vs current local rules.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| high-impact-thinking-cfo | Headcount, bands, or equity need cost and runway review |
+| high-impact-thinking-cpo | Team shape must match product bets and platform needs |
+| high-impact-roles | A role's remit needs defining before hiring against it |
+| high-impact-personas | Interview or communication practice needs a persona |
+| high-impact-startup | The question is founder strategy beyond people systems |
+| high-impact-grilling | Org or hiring assumptions need stress-testing |
+
+## Output format
+
+Default ([output-formats](../../shared/output-formats.md)):
+
+```text
+Verdict: org can / cannot yet deliver the plan — binding constraint
+Org shape: critical capabilities, gaps, single points of failure
+Hiring system: scorecard use, time-to-fill, offer-accept signals
+Fairness: calibration evidence, band adherence, exceptions
+Culture mechanisms: what is hired, promoted, rewarded, tolerated
+Attrition signals: regretted attrition by manager and tenure, eNPS limits
+Legal caution: jurisdiction checks needed, counsel to involve
+Next: decision needed, owner, and date
+```
