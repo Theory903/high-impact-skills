@@ -1,0 +1,90 @@
+---
+name: high-impact-design-taste
+description: Make distinctive, restrained design choices and critique visual work against competitors. Use when naming, branding, landing pages, UI polish, or reviewing screenshots. Not for accessibility audits, design systems engineering, or copying a competitor's look.
+---
+
+# High-Impact Design Taste
+
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md).
+
+## First decision
+
+Decide what the design must prove before judging how it looks:
+
+1. **Trust** — a stranger must believe this is real and competent.
+2. **Difference** — a buyer must remember this over alternatives.
+3. **Clarity** — a user must understand the offer or task instantly.
+4. **Delight** — the experience itself is part of the product.
+
+Rank them for this project. Most early products need clarity first, trust second, difference third. Choosing delight first is how pages become beautiful and incomprehensible. Write the ranking down; every later critique refers back to it.
+
+## Working rules
+
+### Escape the average first idea
+
+For names, slogans, hooks, layouts, and visual concepts:
+
+1. **Name the average first idea** — the one anyone (or any model) would produce instantly: the gradient hero, the three feature cards, the pun name, the stock-photo smile.
+2. **Discard it deliberately.** Say why it is average: it fits every competitor, so it identifies none.
+3. **Replace it for a project-specific reason** — something true of this product, audience, place, material, or constraint that a competitor could not honestly copy.
+4. Test the replacement: if swapping in a rival's logo still works, it is not specific enough yet.
+
+### Restraint as a feature
+
+- One strong idea per surface. Two competing focal points means none.
+- Limit the palette, typefaces, and corner radii; repetition reads as confidence, variety reads as indecision.
+- Whitespace is a decision, not leftover space. Protect it when stakeholders ask to "fill the gap".
+- Remove before adding: if an element's job cannot be stated in one sentence, cut it and see if anything breaks.
+- Motion must explain or confirm, never merely decorate. Respect reduced-motion settings.
+- Consistency beats novelty inside a product; save invention for the moments users remember: first run, success, empty states.
+
+### Screenshot critique loop
+
+Work from screenshots of the real rendered surface, not intentions:
+
+1. Capture at the sizes users actually use, including a small phone.
+2. First five seconds: what is this, who is it for, what do I do? If any answer is unclear, that is the top finding.
+3. Squint test: blur or shrink the screenshot. Hierarchy should survive — headline, proof, action, in that order.
+4. Scan for craft faults: misaligned edges, orphaned words, cramped touch targets, low contrast, inconsistent spacing rhythm.
+5. List fixes by impact, change the top few, re-screenshot, compare side by side. Keep the before/after pair as evidence.
+6. Repeat until remaining faults are taste calls, then say so and stop; endless polish is avoidance wearing a nicer outfit.
+
+### Competitor test
+
+- Screenshot the three closest competitors at the same size.
+- Cover logos and names. Can a viewer tell which is ours, and why?
+- Note what everyone does (table stakes — match it) versus what nobody does (candidate difference — verify it is an opportunity, not a warning).
+- Never copy a competitor's distinctive assets, copy, or layout signatures. Borrow category conventions; own the specifics.
+- If ours looks more generic than the set, the average-first-idea step was skipped. Go back, not forward.
+
+### Typography and copy in design
+
+- Headlines carry the argument; subheads carry the proof. Swap any headline that could sit on a rival's page unchanged.
+- Set type for reading: line length, line height, and contrast before font personality.
+- Buttons say what happens next ("Start pilot", not "Submit").
+
+## Gates
+
+- No design sign-off from mockups alone when a rendered version exists.
+- No contrast, target-size, or readability regression for style.
+- No stock imagery that contradicts the product's actual users or place.
+- No rebrand recommendation without stating what existing recognition would be lost and why the trade is worth it.
+
+## Verification
+
+- Before/after screenshots at identical sizes for every claimed fix.
+- Five-second test repeated on the new version, ideally with someone who has not seen it.
+- Competitor set re-checked: still distinguishable with logos covered?
+- Accessibility spot checks recorded: contrast ratios, focus states, target sizes — measured, not eyeballed.
+- List what was intentionally left plain, so restraint is not later mistaken for unfinished work.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| high-impact-antialgorithm | Idea itself is generic |
+| high-impact-frontend-ui | Implementation of the critique |
+
+## Output format
+
+Audit/decision format: lead with the ranked design job and the verdict, then findings ordered by impact with screenshot references, the discarded average idea and its project-specific replacement, and what was not checked.

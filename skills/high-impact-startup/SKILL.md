@@ -1,0 +1,89 @@
+---
+name: high-impact-startup
+description: Build a venture-backed or venture-scale startup in the YC tradition — make something people want, talk to users, smallest lovable MVP, weekly growth and retention over vanity metrics, default alive or dead, runway and burn, co-founder fit and vesting basics, and fundraising concepts such as SAFEs and dilution. Use when founding, validating, or deciding whether to persist, pivot, or raise. Not for a solo service or lifestyle business, use high-impact-one-person-business; not for company-level strategy and portfolio choices, use high-impact-business-strategy; not for choosing what to build next in an existing product, use high-impact-feature-strategy.
+---
+
+# High-Impact Startup
+
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
+[output-formats](../../shared/output-formats.md). Educational guidance (YC tradition), not
+legal/tax/financial advice; incorporation/vesting/SAFEs/fundraising need qualified counsel before
+signing.
+
+## First decision
+
+Who wants this, how badly, what evidence (paying/returning/complaining when it breaks)? "Nobody yet"
+= user contact next, not fundraising/hiring/rebrand.
+
+## Working rules
+
+1. **Talk to users first.** Narrow acute-problem group; watch them work; ask past
+   behaviour/workarounds, not your idea. Few who love it > many who like it.
+2. **Smallest lovable MVP:** one core job done well enough users would miss it; release, iterate on
+   behaviour. Learning instrument, not shrunken vision; polish only where trust requires.
+3. **Do things that don't scale:** recruit/onboard by hand, manual delivery behind the scenes for
+   learning. Automate only proven + painful.
+4. **Weekly growth + retention, not vanity.** One value metric (active users/revenue/retained
+   cohorts), WoW + cohort stay-rate. Non-converting signups/press/followers are decoration.
+5. **Default alive or dead?** Profitability before cash-out at current burn/growth, no assumed
+   raise. Runway = cash ÷ net burn; state inputs, revisit per hire/spend.
+6. **Runway = decision time.** Each burn month buys an options-changing milestone
+   (retention/revenue/fundable numbers). Cut comfort spend; start raises while you can walk away.
+7. **Co-founders for fit under stress:** shared ambition, complementary skills, disagreement history
+   > friendship/résumé. Agree roles, decision rights, salary, exit while relations are good.
+8. **Vesting before splits:** shares vest over time, often cliffed, so early leavers don't keep a
+   full share. Split on future contribution/risk, not past effort/idea. Paperwork early, with
+   counsel.
+9. **Fundraising mechanics first.** SAFE = converts later (cap and/or discount); priced round sets
+   valuation now. Model dilution across future rounds and post-raise ownership; control/liquidation
+   terms bite beyond valuation.
+10. **Raise on evidence, for a milestone:** enough to next proof point + buffer, from investors who
+    understand/help. Raise ≠ achievement.
+11. **Pivot criteria in advance:** retention/growth/WTP result + date that proves the approach
+    wrong, and what changes (customer/problem/channel/model). Pivot keeps learning, changes a
+    load-bearing assumption.
+12. **Legible company:** clean cap table, written founder agreements, company-owned IP/accounts,
+    honest metrics. Cheap-now messes turn fatal at diligence/hiring/sale.
+
+## Gates — stop and get explicit approval
+
+- Signing term sheets, SAFEs, incorporation, vesting, or any equity or
+  employment agreement — qualified counsel first.
+- Spending, hiring, or commitments that materially change burn or runway.
+- Making claims to investors, users, or press about traction, revenue, or
+  retention.
+- Sharing confidential company, user, or investor material with external tools
+  or third parties.
+
+## Verification
+
+- Runway recomputed from actual cash/net burn; default alive/dead stated.
+- Headline metric = retained value + cohort retention, not vanity totals.
+- User evidence is behaviour (payment/return/referral), not compliments/intent.
+- Dilution modelled across future rounds pre-valuation talk; counsel terms flagged.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| high-impact-market-research | Market size, segment, or willingness to pay is unproven |
+| high-impact-gtm | The product works and the question is how it reaches buyers |
+| high-impact-one-person-business | The honest model is solo and profitable, not venture-scale |
+| high-impact-business-strategy | Choices span products, markets, or company direction |
+| high-impact-grilling | The founding assumption itself needs hostile testing |
+
+## Output format
+
+Default ([output-formats](../../shared/output-formats.md)):
+
+```text
+Verdict: persist / pivot / raise / stop, with the evidence behind it
+Users: who wants it, intensity of demand, behavioural proof
+Metric: weekly growth and cohort retention, vanity metrics excluded
+Runway: cash, net burn, months left, default alive or dead
+Team: co-founder fit, roles, vesting and paperwork status
+Fundraising: instrument, dilution modelled, milestone the money buys
+Pivot criteria: result and date that would force a change
+Risks: what kills this first, and what is not yet known
+Next: this week's user contact or build step, with owner
+```

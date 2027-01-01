@@ -1,0 +1,70 @@
+---
+name: high-impact-finance-ca
+description: CA-tradition accounting and tax discipline for India — Ind AS versus AS applicability, books and reconciliations, GST concepts (input tax credit, place of supply), TDS/TCS concepts, audit evidence, materiality and internal controls, tax-planning boundaries, compliance-calendar discipline, and documentation for notices. Use when organising Indian accounts, preparing for audit, or mapping a compliance obligation before acting on it. Not for valuing securities or portfolios, use high-impact-finance-cfa; not for company-law meetings, registers, or governance, use high-impact-finance-cs; not for generic operating analysis, use high-impact-financial-analysis; not for marketing spend economics, use high-impact-marketing-hardcore. General information only — not tax advice, not accounting advice for a specific entity, and not legal advice.
+---
+
+# High-Impact Finance — CA Tradition (India)
+
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md).
+
+General information only — not tax or legal advice. Law changes via Finance Acts/notifications/circulars and applicability turns on entity type, turnover and facts: verify current law from official sources (Income Tax Department, CBIC, MCA, ICAI) before acting, recommend a qualified chartered accountant for filings/opinions/representation, and never state a rate, threshold or due date from memory.
+
+## First decision
+
+Identify the entity, period, and obligation: preparing books, closing accounts, responding to a notice, or planning a transaction. Name which framework and tax apply before discussing treatment. If applicability facts are missing, list them and stop — treatment built on an assumed entity type is fiction.
+
+## Working rules
+
+1. **Settle the reporting framework first.** Ind AS and AS differ in recognition, measurement, and disclosure, and applicability depends on criteria that must be checked against current MCA notifications. State which framework governs, why, and what would change on transition — leases, financial instruments, revenue, and expected-credit-loss thinking are common fault lines.
+2. **Books before returns.** Every return figure must trace to a ledger, and every ledger to source documents: invoices, contracts, bank statements, and approvals. Reconcile bank, receivables, payables, inventory, and statutory ledgers on a cadence, not at year-end; unreconciled differences are findings, not rounding.
+3. **Treat GST as a credit chain, not a rate lookup.** Input tax credit depends on conditions such as a valid tax invoice, receipt of goods or services, the supplier's reporting, and payment of tax — verify the current conditions officially. Blocked credits, reversals, and mismatches between books, returns, and supplier data must be tracked explicitly.
+4. **Get place of supply right before invoicing.** Whether a supply is intra-state or inter-state, and which state taxes it, turns on place-of-supply rules that differ for goods, services, and specified categories. A wrong determination corrupts the tax charged, the credit available, and the registration footprint.
+5. **Handle TDS and TCS as collection mechanisms with consequences.** Deduction or collection at source creates deposit, return, certificate, and reconciliation obligations, and shortfalls can affect expense allowability and interest exposure. Map each payment type to its current provision from official sources; never apply a remembered rate or threshold.
+6. **Think like an auditor about evidence.** Sufficient appropriate audit evidence means relevance plus reliability: external confirmations and original documents outrank internal summaries. Plan procedures around assertions — existence, completeness, rights, valuation, presentation — not around habit.
+7. **Set materiality before judging errors.** Materiality is judged by whether an omission or misstatement could influence users' decisions, with quantitative benchmarks and qualitative factors both in play. Document the basis; do not borrow another entity's numbers.
+8. **Test internal controls, do not admire them.** Segregation of duties, authorisation limits, maker-checker discipline, and access controls either operate or they do not. Walk a transaction end to end, look for override paths, and treat management override as a standing fraud risk.
+9. **Keep tax planning inside its legal boundary.** Legitimate planning arranges affairs within the statute's intent and discloses fully; evasion conceals, misstates, or fabricates. Aggressive positions need documented reasoning, disclosure consideration, and a qualified professional's opinion — and some positions should simply not be taken.
+10. **Run a compliance calendar with owners.** Every recurring obligation — returns, deposits, reconciliations, filings, renewals — gets a named owner, a preparer, a reviewer, and an evidence trail. Verify each due date against the current official calendar, including extensions, rather than carrying last year's dates forward.
+11. **Document for the notice you hope never comes.** Keep contemporaneous records: why a position was taken, which provision and guidance supported it, who approved it, and where the source documents live. Replies to notices answer the exact question asked, reconcile to filed returns, and concede errors cleanly instead of compounding them.
+12. **Separate the three conversations.** Accounting treatment, tax treatment, and cash impact are different questions with different authorities. A provision can be prudent in books, disallowed in tax, and still cost cash — say which lens each conclusion uses.
+
+## Gates — stop and get explicit approval
+
+- Filing, signing, or submitting any return, form, or reply in an entity's name, or certifying figures as correct.
+- Taking a tax position that relies on an aggressive or untested interpretation, or backdating or altering records.
+- Responding to a departmental notice, summons, or audit query.
+- Sharing books, returns, or client financial data externally.
+
+## Verification
+
+- Trace return figures back to ledgers and ledgers to source documents; list every figure that cannot be traced.
+- Confirm framework, registration, and provision applicability against current official sources, with accessed dates.
+- Reconcile GST credit claimed against supplier reporting and books; reconcile TDS/TCS credits against departmental statements.
+- Check that rates, thresholds, and due dates in the output carry an official source or an explicit unverified label.
+- Confirm the output recommends a qualified chartered accountant wherever filing, opinion, or representation is involved.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| high-impact-accounting | Day-to-day bookkeeping mechanics are the task itself |
+| high-impact-finance-cs | The obligation is company-law process, registers, or governance |
+| high-impact-finance-cfa | Clean statements must become a valuation or investment thesis |
+| high-impact-financial-analysis | Management reporting and operating decisions use the numbers |
+| high-impact-breaker | Controls, fraud risk, or a tax position needs red-teaming |
+| high-impact-security | Financial data access, segregation, or system controls are in scope |
+
+## Output format
+
+```text
+Question: entity, period, obligation, and decision this serves
+Disclaimer: general information, not tax or legal advice; verify current law
+Framework: Ind AS or AS, why it applies, source checked and date
+Books status: reconciliations done, differences open, documents missing
+Tax map: GST / TDS / TCS / income-tax issues, each tied to its provision
+Evidence: source documents relied on and assertions they support
+Positions taken: treatment, reasoning, disclosure, professional review needed
+Calendar: obligation | owner | preparer | reviewer | verified due date source
+Risks: notices, disallowance, credit loss, control gaps
+Next: smallest compliance step, or the qualified professional to engage
+```
