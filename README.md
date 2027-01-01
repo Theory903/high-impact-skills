@@ -169,7 +169,5 @@ attributed to a person.
 
 ## Licence
 
-Intended licence: MIT — **pending confirmation by Abhi (Theory903)** before
-this pack is published under it. Until a `LICENSE` file is added to the
-repository, treat the contents as all-rights-reserved and ask before
-redistributing.
+Licensed under the Apache License, Version 2.0. Copyright 2027 Abhi Jha
+(Theory903). See the `LICENSE` file for the full terms.

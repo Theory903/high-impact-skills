@@ -72,9 +72,9 @@ benchmarks, fixes applied and re-validated.
 
 ## Decisions needed from Abhi before merge
 
-1. **Licence:** intended MIT, **not included in this branch**.
-   Confirm MIT and a LICENSE file will be added; until then the
-   repo remains all-rights-reserved.
+1. **Licence:** Apache-2.0, chosen by Abhi. Standard `LICENSE`
+   file included in this branch (Copyright 2027 Abhi Jha /
+   Theory903); README licence section updated.
 2. **duwality-backbone:** private-project skill currently in the
    public repo. **Not deleted in this branch.** Separate explicit
    decision required: remove, privatise, or keep — recommended
