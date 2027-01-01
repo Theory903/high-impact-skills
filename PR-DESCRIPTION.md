@@ -75,10 +75,10 @@ benchmarks, fixes applied and re-validated.
 1. **Licence:** Apache-2.0, chosen by Abhi. Standard `LICENSE`
    file included in this branch (Copyright 2027 Abhi Jha /
    Theory903); README licence section updated.
-2. **duwality-backbone:** private-project skill currently in the
-   public repo. **Not deleted in this branch.** Separate explicit
-   decision required: remove, privatise, or keep — recommended
-   remove from public repo and history-aware follow-up.
+2. **duwality-backbone:** private-project skill removed from the
+   public repo in this branch (Abhi authorised 2027-01-01). Merging
+   removes it from main; git history still contains it — history
+   rewrite/rotation is a separate follow-up if needed.
 3. **Existing 22 specialists:** descriptions should be reconciled
    against new neighbours during merge review.
 4. **Routing evals:** run the 184 cases on the target harness and

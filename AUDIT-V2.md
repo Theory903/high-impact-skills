@@ -45,9 +45,9 @@ specialists that merge in at publish time.
   here; merge must reconcile descriptions with new neighbours
   (marketing vs gtm/thinking-cmo, data-science vs hardcore,
   system-design vs hardcore, accounting vs finance-ca).
-- **Private-project skill still public** in the existing repo
-  (duwality-backbone) until Phase 0 is applied. Highest-priority
-  fix at publish time; see PHASE0-FIXES.md.
+- **Private-project skill removed** from this branch
+  (duwality-backbone deleted 2027-01-01); it remains on main and in
+  git history until this PR merges. See PHASE0-FIXES.md.
 - **No licence file yet.** Intended MIT pending Abhi's confirmation;
   do not publish as open source until LICENSE lands.
 - **Routing evals are specified, not yet run** against a live
@@ -92,8 +92,7 @@ client facts; graph-caching forbids caching money/permissions;
 memory-heads requires consent, provenance, deletion incl. derived
 data, and quarantines instruction-shaped memories.
 
-Remaining risks unchanged: licence pending, private duwality skill
-still public until Phase 0, routing/live evals specified not yet
+Remaining risks at time of writing: licence then pending (Apache-2.0 since added), private duwality skill then still public (since removed on this branch), routing/live evals specified not yet
 run live, existing 22 specialists need description reconciliation
 at merge. Verdict unchanged: ready for branch + PR review.
 
@@ -116,8 +115,7 @@ publishes/spends, low-confidence money/client/production routes
 stop for one question, wrong routes must be declared and rerouted,
 routing decisions logged for evals.
 
-Remaining risks unchanged: licence pending, private duwality skill
-still public until Phase 0, routing/live evals specified not yet
+Remaining risks at time of writing: licence then pending (Apache-2.0 since added), private duwality skill then still public (since removed on this branch), routing/live evals specified not yet
 run live, existing 22 specialists need description reconciliation
 at merge. Verdict unchanged: ready for branch + PR review.
 
@@ -140,8 +138,7 @@ finance/legal patterns route to primary regulator/standard sources
 with verify-current-law and not-advice boundaries; failure-first
 search required so success-story marketing cannot pass as evidence.
 
-Remaining risks unchanged: licence pending, private duwality skill
-still public until Phase 0, routing/live evals specified not yet
+Remaining risks at time of writing: licence then pending (Apache-2.0 since added), private duwality skill then still public (since removed on this branch), routing/live evals specified not yet
 run live, existing 22 specialists need description reconciliation
 at merge. Verdict unchanged: ready for branch + PR review.
 
@@ -166,8 +163,7 @@ owner decides after informed pushback, refusal only for safety/
 legality/consent/gates. Templates carry fill-check and anti-example
 discipline; filled form is not evidence, grounding still applies.
 
-Remaining risks unchanged: licence pending, private duwality skill
-still public until Phase 0, routing/live evals specified not yet
+Remaining risks at time of writing: licence then pending (Apache-2.0 since added), private duwality skill then still public (since removed on this branch), routing/live evals specified not yet
 run live, existing 22 specialists need description reconciliation
 at merge. Verdict unchanged: ready for branch + PR review.
 
@@ -197,7 +193,6 @@ gate cannot be waived by brevity, short commands, fast/cheap
 routing, or auto dispatch; trivial reversible skips must be
 explicit and reasoned.
 
-Remaining risks unchanged: licence pending, private duwality skill
-still public until Phase 0, routing/live evals specified not yet
+Remaining risks at time of writing: licence then pending (Apache-2.0 since added), private duwality skill then still public (since removed on this branch), routing/live evals specified not yet
 run live, existing 22 specialists need description reconciliation
 at merge. Verdict unchanged: ready for branch + PR review.

@@ -69,4 +69,4 @@ Merge candidates for owner decision:
 
 - Gates repeat in README/GUIDE/router/agents-index/short-commands — deliberate standalone safety; single-sourcing needs accepting non-standalone router.
 - Compact + full doubles maintenance: edit full first, regenerate compact, evals should test both.
-- Evals specified, not yet run live. Licence pending. Private duwality skill still public until Phase 0.
+- Evals specified, not yet run live. Licence since added (Apache-2.0). Private duwality skill since removed on this branch; remains on main/history until merge.

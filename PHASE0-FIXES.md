@@ -6,10 +6,10 @@ Exact edits, listed only. None applied. Apply in one sitting, in this order, the
 - Add `LICENSE` at repo root. Recommended: MIT, copyright Abhi Jha, year 2027. Confirm choice before adding; Apache-2.0 if patent grant matters.
 - Add one licence line to README. Without a licence nobody may legally reuse, fork or list the repo in a marketplace.
 
-## 2. Privatise the private-project skill
-- Remove `skills/duwality-backbone/` from the public repo history going forward; move it to a private repo. It exposes internal architecture and secrets design of a named private project and is useless to public users.
+## 2. Privatise the private-project skill — DONE on v2-powerhouse
+- Removed `skills/duwality-backbone/` from this branch (2027-01-01, Abhi authorised); merging this PR removes it from main going forward. It exposed internal architecture and secrets design of a named private project and was useless to public users.
 - Note: removal from HEAD does not erase git history. If the exposed detail is sensitive, rotate anything it describes and consider history rewrite; at minimum stop advertising it.
-- Remove it from any install-all path so `--all` can never install it for strangers.
+- It is no longer in any install-all path, so `--all` can never install it for strangers once merged.
 
 ## 3. Generalise long-running-sprint
 - Remove hard-coded project commands and paths from `skills/high-impact-long-running-sprint/SKILL.md`.
