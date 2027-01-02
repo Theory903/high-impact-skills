@@ -59,6 +59,10 @@ Name the commitment under review, what it costs if wrong, and how reversible it 
 
 Input: sign a two-year exclusive reseller deal for a large upfront payment. Decision: pre-mortem finds the credible failure is channel lock-in while direct demand grows; downside case prices lost margin and exit cost, so shrink to a one-year non-exclusive test with performance clauses and a dated kill trigger. Bad: accept because the upfront cash solves this quarter. Output shape: verdict, commitment and reversibility, pre-mortem, downside/base/upside, bear case, kill criteria, cheapest protections, next step.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest tier note: this is a meta/process skill — its primary sources are the commitment's own numbers, contracts and control evidence, plus this pack's recorded verdicts and kill criteria; the frameworks below structure the hunt, they do not substitute for that evidence. Official/standards first: COSO, *Internal Control — Integrated Framework* (2013, coso.org) — what a functioning control system must contain, for missing-control findings; Association of Certified Fraud Examiners fraud-triangle material (acfe.com) — pressure, opportunity and rationalisation as the incentive hunt, explicitly a heuristic, not proof of fraud. Books: Daniel Kahneman, *Thinking, Fast and Slow* (2011) — planning fallacy and optimism bias behind too-clean forecasts; Annie Duke, *Thinking in Bets* (2018) — decision quality versus outcome, and pre-committed reversal triggers; Nassim Nicholas Taleb, *Antifragile* (2012) — downside asymmetry, optionality and sizing commitments to survive the bad case. Practitioner: Gary Klein, "Performing a Project Premortem" (*Harvard Business Review*, 2007) — the prospective-hindsight procedure for the pre-mortem itself.
+
 ## Output format
 
 ```text

@@ -52,6 +52,10 @@ Automate only when all three hold: the process repeats, inputs are structured en
 
 Input: automate lead form to CRM entry plus a welcome email. Decision: deterministic nodes validate, deduplicate with an idempotency key, and write the CRM record; judgement steps stay schema-checked, sending needs an approval node, failures dead-letter to a named owner, credentials are scoped. Bad: import a community workflow with broad keys and no dedupe. Output shape: process and manual baseline, deterministic/judgement boundary, trigger and actions, idempotency, failure path, credentials, approvals, observability, not-automated list.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: the documentation of the platform actually used — n8n documentation for triggers/webhooks, credentials and error workflows, plus its Sustainable Use License (fair-code, not open source) before any client or resale use; the target API's own docs, e.g. Stripe idempotent requests (docs.stripe.com) — key semantics and retention of the system being written to; OMG *Business Process Model and Notation* 2.0.2 (2014; also ISO/IEC 19510:2013) — portable process notation when the diagram must outlive one tool; JSON Schema (draft 2020-12, json-schema.org) — schema-checking judgement-step output before downstream actions; CloudEvents v1.0 (cloudevents.io) — event envelope whose source+id pair identifies duplicates. Books: Gregor Hohpe & Bobby Woolf, *Enterprise Integration Patterns* (2003) — Idempotent Receiver, Dead Letter Channel and Invalid Message Channel vocabulary; Michael T. Nygard, *Release It!* (2nd ed., 2018) — timeouts, fail-fast and circuit breakers at integration points, bounded retries.
+
 ## Output format
 
 ```text

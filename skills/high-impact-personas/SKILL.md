@@ -114,6 +114,10 @@ endorsement.
 
 Input: review a fundraising pitch before sending it. Decision: seat three archetypes only — accelerator partner on retention, venture partner on market and moat, sceptical customer on switching — each citing evidence or naming gaps, ending with a flip condition and blind spot; owner records the call. Bad: ten voices in costumes reaching bland consensus. Output shape: decision and owner, panel rationale, per-persona verdict and challenge, disagreements weighed by evidence, owner decision, next proof.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). The archetype panel is pack synthesis: no source endorses the panel or substitutes for qualified CFA/CA/CS/investor review; primary evidence is the artefact under review plus pack evals and the disagreement record. Official/professional first: CFA Institute, *Code of Ethics and Standards of Professional Conduct* (cfainstitute.org) — CFA archetype evidence/ethics boundary; Institute of Chartered Accountants of India (ICAI) and Institute of Company Secretaries of India (ICSI) — CA/CS archetype statutory/compliance boundary in India, checked live for current rules. Practitioner: Y Combinator Startup Library, “YC’s essential startup advice” (ycombinator.com) — accelerator archetype on launch, users, retention and growth timing. Books: Edward de Bono, *Six Thinking Hats* (1985) — structured parallel lenses instead of fixed-position debate; Daniel Kahneman, Olivier Sibony & Cass R. Sunstein, *Noise* (2021) — judgment variability and decision hygiene; Chip Heath & Dan Heath, *Decisive* (2013) — widening options, reality-testing assumptions, tripwires/flip conditions; Irving L. Janis, *Victims of Groupthink* (1972) — unanimity pressure and suppressed dissent. Papers: Nemeth, Brown & Rogers, “Devil’s advocate versus authentic dissent” (*European Journal of Social Psychology*, 2001) — assigned dissent underperforms authentic dissent; do not mistake role-play for real challenge.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

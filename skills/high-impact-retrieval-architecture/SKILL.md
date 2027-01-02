@@ -78,6 +78,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-backend-scaling | Index/query throughput beyond one service |
 | high-impact-prompt-injection | Retrieved documents may carry hostile instructions |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official/tool docs first: Apache Lucene documentation (BM25Similarity) — what the lexical scorer you actually ship computes and its parameters, before tuning hybrid weights. Books: Christopher D. Manning, Prabhakar Raghavan & Hinrich Schütze, *Introduction to Information Retrieval* (2008) — indexing, term weighting and ranking foundations; Doug Turnbull & John Berryman, *Relevant Search* (2016) — relevance tuning with judgement lists in production search; Chip Huyen, *AI Engineering* (2025) — RAG as an engineered pipeline with cost/latency budgets. Papers: Stephen Robertson & Hugo Zaragoza, "The Probabilistic Relevance Framework: BM25 and Beyond" (2009) — why BM25 wins exact terms; Gordon V. Cormack, Charles L. A. Clarke & Stefan Büttcher, "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods" (SIGIR, 2009) — rank fusion for hybrid lists; Vladimir Karpukhin et al., "Dense Passage Retrieval for Open-Domain Question Answering" (EMNLP, 2020) — dense retrieval for paraphrase; Rodrigo Nogueira & Kyunghyun Cho, "Passage Re-ranking with BERT" (2019) — cross-encoder reranking of a shortlist; Nandan Thakur et al., "BEIR…" (2021) — BM25 as a robust zero-shot baseline dense models must beat on your slices, not on a leaderboard.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

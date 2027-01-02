@@ -160,6 +160,10 @@ evidence. Try to prove the recommendation wrong before passing it. Do not edit t
 Pre-launch: stranger-executable without questions? Non-goals/evidence/schema/stop rules/budget
 present? Post-return: proof supports claims, risks stated, fence untouched?
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest scope: no standard governs brief-writing; the ten-part contract is pack practice, tested by pack evals, on these external foundations. Official/vendor first (incentive labelled — each sells the models): Anthropic, "Building effective agents" (2024) — orchestrator-workers and evaluator-optimizer patterns behind fan-out and checker separation; OpenAI, *A Practical Guide to Building Agents* (2025) — single-agent-first, guardrails, human escalation triggers. Books: Chip Huyen, *AI Engineering* (2025) — evaluation design and cost/latency trade-offs behind tier and budget choices. Papers: Lianmin Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (NeurIPS 2023) — checker biases (position, verbosity, self-enhancement) the independence rules counter; Shunyu Yao et al., "ReAct: Synergizing Reasoning and Acting in Language Models" (ICLR 2023) — why evidence must come from tool actions, not narration.
+
 ## Output Format
 
 Brief in ten-part anatomy + tier (one-line justification) + handoff schema + checker brief if graded.

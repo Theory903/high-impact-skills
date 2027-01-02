@@ -117,6 +117,28 @@ A product page is a derived node over product, price, review and inventory nodes
 | high-impact-security | Cache keys or shared entries may leak across principals |
 | high-impact-system-design-hardcore | Consistency model itself is undecided |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official
+first: RFC 9111 *HTTP Caching* (2022) — freshness, revalidation, and
+shared-cache rules; RFC 5861 *HTTP Cache-Control Extensions for Stale
+Content* (2010) — stale-while-revalidate and stale-if-error ceilings; Redis
+documentation (redis.io/docs) — the expiry and eviction semantics actually
+configured; PostgreSQL documentation (postgresql.org/docs) —
+materialized-view refresh and locking for Postgres-as-cache. Books: Martin
+Kleppmann, *Designing Data-Intensive Applications* (2017) — consistency and
+replication models behind staleness choices; Michael T. Nygard, *Release
+It!* (2018) — overload and failure containment when the cache stops
+protecting the source. Papers: Rajesh Nishtala et al., "Scaling Memcache at
+Facebook" (NSDI, 2013) — leases, delete-on-write, thundering herds; Nathan
+Bronson et al., "TAO: Facebook's Distributed Data Store for the Social
+Graph" (USENIX ATC, 2013) — object/association graph caching; Andrea
+Vattani, Flavio Chierichetti & Keegan Lowenstein, "Optimal Probabilistic
+Cache Stampede Prevention" (VLDB, 2015) — probabilistic early refresh; Bang Fu & Di Feng, "GPTCache: An Open-Source Semantic Cache for LLM Applications Enabling
+Faster Answers and Cost Savings" (NLP-OSS, 2023) — semantic-cache
+architecture and false-hit limits (vendor-authored: performance claims are
+tier 4).
+
 ## Output format
 
 ```text

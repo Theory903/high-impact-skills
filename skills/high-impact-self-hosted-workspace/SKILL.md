@@ -71,6 +71,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-security | Admin access, secrets, client-data exposure |
 | high-impact-breaker | Adversarial failure hunting pre-cutover |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official/standards first: RFC 7208 (SPF), RFC 6376 (DKIM) and RFC 9989 (DMARC, obsoleting RFC 7489) — mail authentication and alignment decisions; Google *Email sender guidelines* (support.google.com) — what a major receiver actually requires for delivery, re-verified live because provider policy moves; RFC 9051 (IMAP), RFC 4791 (CalDAV) and RFC 5545 (iCalendar) — whether mail/calendar export and sync are genuinely open-format exit paths. Books: Michael W. Lucas, *Run Your Own Mail Server* (2024) — the operational reality of running mail yourself; Betsy Beyer et al., eds., *Site Reliability Engineering* (2016) — on-call, backup/restore and reliability cost of being the provider; Thomas A. Limoncelli, Christina J. Hogan & Strata R. Chalup, *The Practice of System and Network Administration* (2017) — service operations burden priced into build-vs-buy. No paper tier is claimed: deliverability is decided by current RFCs plus receiver policy and your own throwaway-subdomain tests, not literature.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

@@ -53,6 +53,10 @@ Decide what beats the baseline, and by how much, before training anything. Defin
 
 Input: churn model reports excellent accuracy in notebooks. Decision: suspect leakage — a feature encodes post-churn contact; rebuild splits by time, beat a simple baseline on held-out data, report per-slice results, and cap GPU spend before any registry promotion. Bad: tune hyperparameters on the leaked split. Output shape: ship decision and threshold, baseline, data lineage and leakage checks, tracked experiments, cost versus cap, slice table, serving and drift plan.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: scikit-learn documentation, “Common pitfalls and recommended practices” (scikit-learn.org) — data leakage, split before preprocessing, pipelines, never fit on test; PyTorch documentation, “Reproducibility” — seeds, nondeterministic algorithms and reproducibility limits across releases/platforms/devices. Books: Chip Huyen, *Designing Machine Learning Systems* (2022) — data, evaluation, deployment, monitoring and retraining decisions; Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* (3rd ed., 2022) — end-to-end training/evaluation workflow and baseline iteration. Papers: D. Sculley et al., “Hidden Technical Debt in Machine Learning Systems” (NeurIPS, 2015) — data dependencies, entanglement and configuration debt; Eric Breck et al., “The ML Test Score” (IEEE Big Data, 2017) — production-readiness tests for data/model/infrastructure/monitoring; Sayash Kapoor & Arvind Narayanan, “Leakage and the reproducibility crisis in machine-learning-based science” (*Patterns*, 2023) — leakage taxonomy and overoptimistic held-out results.
+
 ## Output format
 
 ```text

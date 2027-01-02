@@ -125,6 +125,10 @@ with a budget.
 | high-impact-roles | Marketing ownership and handoffs need assigning |
 | high-impact-business-strategy | Positioning must align with portfolio choices |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: advertising law in the operating jurisdiction — in the US, FTC Act Section 5 substantiation and the FTC Endorsement Guides (16 CFR Part 255, revised 2023) decide what public claims and testimonials may say; verify current text live. Books: Al Ries & Jack Trout, *Positioning: The Battle for Your Mind* (1981) — owning a place in the buyer's mind, dated examples; April Dunford, *Obviously Awesome* (2019) — competitive-alternatives-first positioning process for B2B; Byron Sharp, *How Brands Grow* (2010) — mental/physical availability and distinctive assets, the counterweight to differentiation claims. Papers/research: Kevin Lane Keller, "Conceptualizing, Measuring, and Managing Customer-Based Brand Equity" (*Journal of Marketing*, 1993) — awareness plus favourable/strong/unique associations as the measurable brand asset; Les Binet & Peter Field, *The Long and the Short of It* (IPA, 2013) — brand-building vs activation balance from the IPA Effectiveness Databank, an observed average, not a universal split.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

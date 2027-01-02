@@ -148,6 +148,10 @@ Graph storage makes "why believe this / what changed / what else affected" queri
 
 Input: user twice corrected report tone and table format. Decision: store the preference with provenance — source, date, scope, confidence — as a style rule with the corrected example, apply it next report, and keep it correctable and deletable rather than silently hardening it into identity. Bad: save "likes short reports" with no source. Output shape: soul principles in force, style rules applied with evidence counts, preferences used, perspective check, graph writes, privacy and deletion path.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: Regulation (EU) 2016/679 (GDPR), Articles 5 and 17 — purpose limitation, data minimisation, accuracy, storage limitation and erasure where it applies (jurisdiction-specific; check the user's local law live); W3C *PROV-O: The PROV Ontology* (Recommendation, 2013) — entity/activity/agent provenance vocabulary behind evidence edges; OWASP *Top 10 for LLM Applications* (2025 edition) — prompt injection, sensitive-information disclosure and data/model poisoning risks to memory writes and reads. Books: Helen Nissenbaum, *Privacy in Context* (2010) — contextual integrity: scope and context govern appropriate flow, not secrecy alone; Hermann Ebbinghaus, *Über das Gedächtnis* (1885) — origin of the forgetting curve; decay/TTL here is a design choice it inspires, not a law it dictates. Papers: Joon Sung Park et al., "Generative Agents: Interactive Simulacra of Human Behavior" (UIST, 2023) — episode stream plus reflection into higher-level memory, retrieval by recency/relevance/importance; Charles Packer et al., "MemGPT: Towards LLMs as Operating Systems" (2023, arXiv preprint — not peer-reviewed) — tiered context/external-storage paging; an architecture lead only, no privacy or correctness proof.
+
 ## Output format
 
 ```text

@@ -89,6 +89,10 @@ Work from screenshots of the real rendered surface, not intentions:
 
 Input: landing page with gradient hero, three identical feature cards, and a vague "AI-powered platform" headline. Decision: ranked job is trust for a named buyer, so cut decoration, make the specific outcome the headline, show one real product screenshot, and keep one accent colour; compare before/after screenshots at identical sizes. Bad: add animation and more badges. Output shape: verdict first, findings by impact with screenshot references, discarded average idea and replacement, not-checked list.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: W3C, *Web Content Accessibility Guidelines (WCAG) 2.2* (w3.org) — contrast, target-size and focus floors that taste may not trade away; Nielsen Norman Group, "10 Usability Heuristics for User Interface Design" (nngroup.com) — the critique checklist for clarity and consistency faults. Books: Don Norman, *The Design of Everyday Things* (revised ed., 2013) — affordances, signifiers and feedback behind hierarchy judgements; Steve Krug, *Don't Make Me Think, Revisited* (2014) — scanning behaviour and the five-second clarity test; Josef Müller-Brockmann, *Grid Systems in Graphic Design* (1981) — grid, alignment and spacing rhythm; Ellen Lupton, *Thinking with Type* (2nd ed., 2010) — typographic hierarchy, measure and leading decisions. Papers: Gitte Lindgaard et al., "Attention web designers: You have 50 milliseconds to make a good first impression!" (*Behaviour & Information Technology*, 2006) — first-impression appeal judgements form almost instantly, so the screenshot test is load-bearing; Noam Tractinsky, A. S. Katz & D. Ikar, "What is beautiful is usable" (*Interacting with Computers*, 2000) — perceived beauty inflates perceived usability, a bias to discount in critique.
+
 ## Output format
 
 Audit/decision format: lead with the ranked design job and the verdict, then findings ordered by impact with screenshot references, the discarded average idea and its project-specific replacement, and what was not checked.

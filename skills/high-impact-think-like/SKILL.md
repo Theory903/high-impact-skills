@@ -121,6 +121,10 @@ In order:
 
 Input: support queues keep growing despite adding agents. Decision: restate simply — arrivals versus completions — name the invariant that backlog grows whenever arrivals exceed completions, test extremes, and rebuild the easy solution: cut arrival causes or raise completion quality, not headcount alone. Bad: borrow a famous thinker's voice as authority. Output shape: mind chosen and blind spot, simple restatement, invariant, thought experiment, easy candidate, hard test, rebuilt solution with limits.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest scope: archetype labels are pack synthesis; a style is only as documented as its primary texts, and current domain literature outranks every archetype on facts. Primary works first, read for method, never quoted from memory: Richard P. Feynman, Robert B. Leighton & Matthew Sands, *The Feynman Lectures on Physics* (1963–65) — plain-language mechanism checks; Charles Darwin, *On the Origin of Species* (1859) — variation/selection reasoning and its evidence discipline; Charles T. Munger (ed. Peter D. Kaufman), *Poor Charlie's Almanack* (2005) — inversion and multidisciplinary mental models; Nassim Nicholas Taleb, *Antifragile* (2012) — fragility/tail exposure. Papers: Dedre Gentner, "Structure-Mapping: A Theoretical Framework for Analogy" (*Cognitive Science*, 1983) — borrow relational structure, not surface attributes, and state where the mapping breaks; that break-point is the era-update and blind-spot step. For any archetype not listed here, name the primary text actually consulted in the output or label the style unverified.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

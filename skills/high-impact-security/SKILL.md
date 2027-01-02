@@ -61,6 +61,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-agent-orchestration | Agent privilege design |
 | high-impact-breaker | Adversarial failure hunting |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: OWASP Application Security Verification Standard (asvs.owasp.org) — verifiable auth/access-control/input requirements to test deny paths against; NIST SP 800-218, *Secure Software Development Framework (SSDF)* — third-party component and secure-development practices for vetting skills/MCP/packages; CIS Critical Security Controls — baseline safeguards for inventory, access and logging; SLSA framework — provenance expectations when deciding whether an artifact's origin is trustworthy. Books: Ross Anderson, *Security Engineering* (2020) — how real systems fail across protocols, economics and human factors; Adam Shostack, *Threat Modeling: Designing for Security* (2014) — asset/actor/what-can-go-wrong before granting; Bruce Schneier, *Secrets and Lies* (2000) — security as process and risk trade-off, not a product claim; Dafydd Stuttard & Marcus Pinto, *The Web Application Hacker's Handbook* (2011) — how web flaws are actually found, dated and paired with current OWASP guidance. Papers: Jerome H. Saltzer & Michael D. Schroeder, "The Protection of Information in Computer Systems" (*Proceedings of the IEEE*, 1975) — least privilege, fail-safe defaults, complete mediation; Ken Thompson, "Reflections on Trusting Trust" (*Communications of the ACM*, 1984) — why source review alone cannot clear untrusted code.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

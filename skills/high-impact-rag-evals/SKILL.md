@@ -58,6 +58,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-ai-coding | Feature integration |
 | high-impact-data-science-hardcore | Eval statistics |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official/tool docs first: Ragas documentation — current metric definitions (faithfulness, context precision/recall) before implementing them; promptfoo documentation — assertion/CI wiring for regression gates; vendor/tool claims prove capability only, never quality on your corpus. Books: Christopher D. Manning, Prabhakar Raghavan & Hinrich Schütze, *Introduction to Information Retrieval* (2008) — Recall@k/MRR and test-collection discipline; Chip Huyen, *AI Engineering* (2025) — evaluation loops for foundation-model applications. Papers: Es et al., "RAGAS: Automated Evaluation of Retrieval Augmented Generation" (2023) — reference-free faithfulness/relevance decomposition; Lianmin Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (2023) — judge agreement plus position/verbosity/self-enhancement bias, so human samples and variance; Saad-Falcon et al., "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems" (2023) — human-labelled validation of automated judges; Nandan Thakur et al., "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models" (2021) — public benchmarks do not transfer automatically, gold set on your corpus decides.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

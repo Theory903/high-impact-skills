@@ -18,3 +18,4 @@ ROUND: all questions together 1 pass, never drip-feed turns (attention tax, earl
 STOP RULES written BEFORE work cold judgement, 4 parts metric+threshold+window (after 30 days/20 pilots !=soon)+action kill|shrink|pivot|ESC fresh decision. Shapes illustrative set real/plan: <5/20 pilot return week2 stop features observe workflow; CAC>cap 2 consecutive weeks pause spend re-grill channel; eval real-client <bar 2 tuning rounds no ship report/rescope.
  !CAUT cannot state customer/outcome/review => no start; misses stop rule => no drift.
 OUT record: Decision proceed/shrink-experiment/kill | Customer+outcome number | Plan changes round altered | Irreversibles+gates named approvers | Stop rules metric/threshold/window/action | Open unknowns+cheapest resolution.
+SRC: SKILL.md Source map (pack evals primary, no official standard; Kahneman/Tetlock-Gardner/Heath-Heath > Klein/Flyvbjerg > Bezos 2015 letter); hierarchy shared/source-of-truth.md — verify live, cite in output.

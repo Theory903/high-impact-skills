@@ -72,6 +72,10 @@ must be answerable wrong: "Is X true, for whom, as of when?"
 | high-impact-marketing | Findings must become positioning or campaign decisions |
 | high-impact-rag-evals | Research is over a private corpus via a retrieval pipeline |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest scope: this is a meta skill — primary sources are the documents/data for the question at hand, plus this pack's own evals for whether framing, triangulation and labelling hold; the external works below are method foundations, not evidence for any finding. Official/guideline first: PRISMA 2020 statement (Page et al., *BMJ*, 2021) — transparent reporting of search, selection and synthesis, adapted from systematic reviews rather than forced as a clinical protocol; *Cochrane Handbook for Systematic Reviews of Interventions* (Higgins et al., eds.) — pre-specified eligibility, bias appraisal and synthesis discipline. Books: Wayne C. Booth et al., *The Craft of Research* (2016) — topic to question to problem, engaging sources; Daniel Kahneman, *Thinking, Fast and Slow* (2011) — confirmation and availability bias the counter-search exists to catch; Nate Silver, *The Signal and the Noise* (2012) — base rates and updating instead of single-study certainty. Papers: John P. A. Ioannidis, "Why Most Published Research Findings Are False" (*PLOS Medicine*, 2005) — why one significant result is weak evidence; Srinivasan Keshav, "How to Read a Paper" (*ACM SIGCOMM Computer Communication Review*, 2007) — three-pass triage before deep reading.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

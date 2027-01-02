@@ -127,6 +127,10 @@ Misses become new rows in [routing-evals](../../evals/routing-evals.md); repeate
 
 Input, raw: "clients angry, site slow, maybe run ads?? renewals Friday." Decision: stated request is ads; real problem is churn risk before Friday renewals, with slowness a possible cause — route `distribution`/retention diagnosis as lead, `frontend-performance` bounded support, medium confidence, runner-up `marketing` if renewals prove healthy; grill only the missing renewal numbers. Bad: dispatch ads because that was the literal ask. Output shape: problem, signals, route with confidence, tier and gates, dispatch, self-check, log line.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest tier note: this is a meta/process skill — its primary source is the pack's own routing evals and route log ([routing-evals](../../evals/routing-evals.md)), which decide whether a routing rule survives; external foundations below inform confidence and tier choices, by stated analogy where noted. Practitioner: Anthropic, "Building effective agents" (2024) — routing as classify-then-specialist, and simplest-pattern-first. Books: Daniel Kahneman, *Thinking, Fast and Slow* (2011) — fast pattern-matching versus slow checking, the grill-versus-proceed boundary; Philip E. Tetlock & Dan Gardner, *Superforecasting* (2015) — calibrated confidence and scoring your own predictions, applied to stated routing confidence. Papers: Chuan Guo et al., "On Calibration of Modern Neural Networks" (ICML, 2017) — stated confidence is not accuracy until measured; Isaac Ong et al., "RouteLLM: Learning to Route LLMs with Preference Data" (2024) and Lingjiao Chen, Matei Zaharia & James Zou, "FrugalGPT" (*Transactions on Machine Learning Research*, 2024) — cost/quality routing and cascades for models, the analogy behind fast/cheap tier choice, not evidence about skill routing itself.
+
 ## Output format
 
 ```text

@@ -1,5 +1,9 @@
 # Changelog
 
+## Source maps completed 82/82 (2027-01-02, unreleased)
+- Remaining 47 skills got verified source maps + compact SRC pointers (official/standards > academic > canonical books > practitioner, per shared/source-of-truth.md); source-map coverage 35/82 -> 82/82. Every named source web-verified before inclusion; unverifiable candidates dropped, meta/process skills state pack evals as primary where no external standard governs.
+- Independent checker spot-check: 24 sampled sources, 23 pass, 1 fix (GPTCache co-author), 0 fail, no fabrication.
+
 ## Indexed folders + startup coverage (2027-01-02, unreleased)
 - 22 formerly indexed-only specialists got real folders + compact mirrors (adapted from originals), each with worked example, failure modes, verified source map, top-1% contrast. Examples gap-filled in 33 old skills (45/78 -> 78/78 with worked example/scenario at that point). Agents index: per-skill spawn definitions 0/78 -> 82/82 after additions.
 - New shared/source-of-truth.md evidence hierarchy wired into output-formats, reasoning-protocol, research/grounding/reference.

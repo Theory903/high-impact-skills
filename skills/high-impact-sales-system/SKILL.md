@@ -92,6 +92,10 @@ Name the broken stage before adding activity: no named accounts, no replies, rep
 
 Input: clinics opening new locations might need scheduling help. Decision: research a small named batch, verify the signal and consent basis, let AI draft and check while a human sends, and qualify toward a paid pilot with buyer-owned next steps. Bad: blast a scraped list with automated follow-ups. Output shape: broken stage with measured conversion, stage table with counts and median days, source and consent, gates pending, kill thresholds, next buyer step.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first, jurisdiction-checked live: FTC, *CAN-SPAM Act: A Compliance Guide for Business* — US commercial email rules including no business-to-business exception and opt-out duties; UK ICO direct-marketing/PECR guidance — corporate subscribers vs sole traders and consent/soft opt-in; neither substitutes for the law where the recipient sits. Books (practitioner evidence, proprietary research labelled as such, never neutral proof): Neil Rackham, *SPIN Selling* (1988) — discovery questioning that surfaces problem cost in the buyer's words; Matthew Dixon & Brent Adamson, *The Challenger Sale* (2011) — teaching/reframing in complex sales, from CEB's proprietary study; Aaron Ross & Marylou Tyler, *Predictable Revenue* (2011) — ICP and pipeline specialisation, with its outreach volumes adapted to this skill's consent rules, not copied; Chris Voss with Tahl Raz, *Never Split the Difference* (2016) — labelling and calibrated questions in negotiation; Robert B. Cialdini, *Influence* (1984) — persuasion principles used here as an ethics check on tactics to refuse, not exploit. No paper tier is claimed; conversion claims are proven only on your measured pipeline.
+
 ## Output format
 
 Broken stage + measured conversion, then table stage|count|conversion|median days. State source/consent, signal, batch size, gates pending, KILL thresholds, risks, next buyer-owned step/owner/date.

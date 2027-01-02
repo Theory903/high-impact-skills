@@ -102,6 +102,10 @@ Minimum slots; extend per domain, never below the decision supported.
 
 Input: client reports keep returning for missing risks and next actions. Decision: frame before content — build the report template with required slots for question, method, findings, uncertainty, and decision, plus one worked example and one anti-example, then fill-check before drafting. Bad: remind everyone to "be thorough" each time. Output shape: deliverable and consumer, template name and version, slots in order, defaults and constraints, example pointers, fill-check result, build order.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest scope: no standard governs deliverable templates generally; slot sets here are pack practice, corrected by rework retros and pack evals, on these foundations. Practitioner frameworks first: Daniele Procida's Diátaxis (diataxis.fr) — split templates by consumer need (tutorial/how-to/reference/explanation) instead of forcing one shape; Michael Nygard, "Documenting Architecture Decisions" (2011), and the ADR/MADR templates (adr.github.io) — the decision-record slots and supersede-don't-edit versioning. Books: Christopher Alexander et al., *A Pattern Language* (1977) — named recurring solutions with forces and context; Erich Gamma, Richard Helm, Ralph Johnson & John Vlissides, *Design Patterns* (1994) — pattern anatomy (intent, forces, consequences) behind slot/constraint/example structure; Atul Gawande, *The Checklist Manifesto* (2009) — fill-checks for steps experts skip under load. Papers: Alex B. Haynes et al., "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population" (*New England Journal of Medicine*, 2009) — measured proof a short fixed checklist changes outcomes, and the bar a template must clear to justify its friction.
+
 ## Output format
 
 ```text

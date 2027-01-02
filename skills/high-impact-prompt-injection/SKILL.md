@@ -154,6 +154,10 @@ Rotate canaries per run; keep them out of production prompts, shared logs, real 
 - State what was not tested and which layers remain single points of failure; untested surface =
   unknown, not safe.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: OWASP Top 10 for LLM Applications (genai.owasp.org), LLM01 Prompt Injection and LLM06 Excessive Agency — taxonomy and why least-privilege tools/human approval bound impact; NIST AI 600-1, *Generative AI Profile* (2024) — red-teaming and risk actions to govern testing; MITRE ATLAS (atlas.mitre.org) — adversary tactic/technique names for threat models. Books: Ross Anderson, *Security Engineering* (2020) — blast-radius and dependable-system design when a component is assumed hostile; Adam Shostack, *Threat Modeling: Designing for Security* (2014) — structured "what can go wrong" per surface/hop. Papers: Kai Greshake et al., "Not what you've signed up for…" (2023) — indirect injection via retrieved content, so data/instruction separation; Eric Wallace et al., "The Instruction Hierarchy…" (2024, arXiv preprint, labelled as such) — principal priority when instructions conflict; Edoardo Debenedetti et al., "AgentDojo…" (NeurIPS 2024) — test design scoring utility and security separately, not refusal wording.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

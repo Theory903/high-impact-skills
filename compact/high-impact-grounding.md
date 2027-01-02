@@ -28,5 +28,6 @@ CHK: [ ] audit table every load-bearing row, supported/unsupported/contradicted 
      [ ] uncertainty labels survive final text reader-visible, !=audit only
 SUP: high-impact-research (evidence gather); high-impact-rag-evals (retrieval quality); high-impact-quality (code artefact); high-impact-marketing-hardcore (marketing economics); high-impact-grilling (premise survival).
 OUT: Verdict safe publish/send|safe after fixes|not safe+why | Audit claim|source(tier)|strength|verdict|fix | Numbers recomputed units/denominators | Identifiers confirmed character-for-character | Uncertainty observed/assumed/unknown | Gaps unverified+what verifies | Next publish|fix|research.
+SRC: SKILL.md Source map (shared/source-of-truth primary; Crossref/W3C PROV-O > Booth-et-al/Bergstrom-West/Huff > Walters-Wilder/Ji-et-al); hierarchy shared/source-of-truth.md — verify live, cite in output.
 EX: pitch "cuts costs 40%, 10k users" -> 40%=1 pilot no denominator, users=signups not actives; relabel source/date/strength or cut pre-send; BAD keep wording, arithmetic ok. OUT verdict|claim audit|recomputed|identifiers|uncertainty|gaps|next.
 REEL-REFINED: Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.

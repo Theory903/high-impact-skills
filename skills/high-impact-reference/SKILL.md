@@ -137,6 +137,10 @@ Always one failure-first query; success-only results = marketing.
 
 Input: design idempotent payment retries from scratch. Decision: search official docs and standards first, compare two or three proven patterns on forces — duplicate delivery, ordering, audit — adapt the winner to local constraints, and spike the smallest kill-test before committing. Bad: invent a retry scheme, or copy a blog recipe unchecked. Output shape: pattern chosen and adaptation, problem and forces, candidates compared with dated sources, anti-pattern check, spike result, citations, next step.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest scope: this is a meta skill — primary sources for any given decision are that domain's official docs/standards and papers (per [reference-sources](../../shared/reference-sources.md)), plus this pack's own evals for whether the workflow routes and hardens correctly; the external works below are foundations for pattern form, not evidence a pattern fits your forces. Official first: SPDX License List (spdx.org/licenses) — identifying a licence before reusing code/text/diagrams. Books: Christopher Alexander, Sara Ishikawa & Murray Silverstein, *A Pattern Language* (1977) — problem/context/forces/solution canonical form; Erich Gamma, Richard Helm, Ralph Johnson & John Vlissides, *Design Patterns* (1994) — consequences and applicability stated per pattern; Frank Buschmann et al., *Pattern-Oriented Software Architecture, Volume 1: A System of Patterns* (1996) — architectural patterns and pattern systems; Martin Fowler, *Patterns of Enterprise Application Architecture* (2002) — catalogue vocabulary for enterprise decisions. Practitioner: Michael Nygard, "Documenting Architecture Decisions" (2011) — the short decision-record format and revisit logic. No paper tier is claimed for the meta method itself; papers enter per domain question.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

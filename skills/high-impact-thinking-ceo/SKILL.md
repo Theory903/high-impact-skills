@@ -121,6 +121,10 @@ a functional leader within budget/strategy? Delegate, review outcome.
 | high-impact-roles | Ownership, RACI, and cadence need assigning |
 | high-impact-grilling | The CEO's own assumptions need adversarial questioning |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No tier-1 source governs CEO judgement: the company's own cash, retention, and board records are primary for facts; these foundations govern the questions. Books: Richard P. Rumelt, *Good Strategy Bad Strategy* (2011) — diagnosis/guiding-policy/coherent-action test behind choice-plus-sacrifice; Andrew S. Grove, *High Output Management* (1983) — managerial leverage, cadence, and where CEO time multiplies; Peter F. Drucker, *The Effective Executive* (1967) — contribution and first-things-first priority discipline; Clayton M. Christensen, *The Innovator's Dilemma* (1997) — why serving current best customers can strand the company, the existential-risk check; Ben Horowitz, *The Hard Thing About Hard Things* (2014) — wartime decisions, layoffs, and bad-news candour. Papers: Nicholas Bloom & John Van Reenen, "Measuring and Explaining Management Practices Across Firms and Countries" (*Quarterly Journal of Economics*, 2007) — monitored targets/incentives practices associated with productivity and survival. Practitioner: Paul Graham, "Default Alive or Default Dead?" (2015) — the default-alive arithmetic, labelled practitioner, recomputed from company numbers.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

@@ -110,6 +110,10 @@ Claims need your numbers or labelled public evidence; creator-reported ROAS is m
 
 Input: buyers keep saying "too expensive" in sales calls. Decision: log instances with date, context, and outcome; check the base rate of price objections in won deals too, then predict — if price is the real blocker, a smaller paid pilot converts; if not, objections move to timing. Bad: cut price on impression. Output shape: stream and decision, patterns with instance counts and base rates, mechanism, prediction, counter-evidence, index updates, review date.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). The pattern library is pack method: primary evidence is counted instances, misses and base rates in the user’s own stream plus dated predictions; external sources ground bias/forecasting/recognition, not any specific market pattern. Official/primary first: Meta Ad Library (facebook.com/ads/library) — ads actually running, advertiser/keyword search, dates/platforms/versions; it shows ads, not performance, so own-account analytics stay primary for fatigue/CTR/conversion patterns. Books: Daniel Kahneman, *Thinking, Fast and Slow* (2011) — base-rate neglect, representativeness, availability, anchoring; Philip E. Tetlock & Dan Gardner, *Superforecasting* (2015) — falsifiable predictions, calibration and updating/review loop; Gary Klein, *Sources of Power* (1998) — recognition-primed decision making and expert pattern recognition limits. Papers: Amos Tversky & Daniel Kahneman, “Judgment under Uncertainty: Heuristics and Biases” (*Science*, 1974) — predictable judgment errors; why base rates and misses must be counted.
+
 ## Output format
 
 ```text

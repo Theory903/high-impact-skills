@@ -285,6 +285,10 @@ wrong send, runaway spend, data harm): stop harm, preserve evidence,
 notify owner, then diagnose. Memory items (never waived): approval gates,
 evidence gate, anti-rework, checker ≠ builder, least privilege.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Primary sources are this pack's own evidence — the source-of-truth hierarchy, [routing evals](../../evals/routing-evals.md) and live blind routing runs; routing claims are proved there, not by citation, and no official standard governs skill routing. Practitioner: Erik Schluntz & Barry Zhang, "Building effective agents" (Anthropic, 2024) — routing, orchestrator-workers and evaluator-optimizer patterns, simplest composable pattern first (vendor guidance, tier 4). Books: Herbert A. Simon, *The Sciences of the Artificial* (1969) — bounded rationality and satisficing: why sorting plus defaults beats exhaustive optimisation; Gary Klein, *Sources of Power* (1998) — recognition-primed decisions, when expert pattern-matching may skip deliberation; Annie Duke, *Thinking in Bets* (2018) — decision quality versus outcome, kill/review dates as bets. Papers: Herbert A. Simon, "A Behavioral Model of Rational Choice" (*Quarterly Journal of Economics*, 1955) — satisficing foundation for smallest-chain routing; Amos Tversky & Daniel Kahneman, "Judgment under Uncertainty: Heuristics and Biases" (*Science*, 1974) — anchoring, availability and representativeness failure modes the grilling and evidence gates guard against.
+
 ## Worked example (hypothetical)
 
 Input: "Build an AI agent to chase late invoices, launch next week." Decision: classify build/serve; customer unnamed, outcome unmeasured, client contact and spend are irreversible, so no coding lead yet — grill first, with `startup`/`distribution` support only if a named pilot emerges. Bad: assign `ai-coding` and start building. Output shape: type, customer, outcome, reversibility, evidence, one lead plus bounded support, gates, kill criteria, next action.

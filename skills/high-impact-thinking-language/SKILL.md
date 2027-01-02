@@ -111,6 +111,10 @@ Each names what "late payment" blurred and changes the next action.
 - Metaphor limits and notation definitions written down.
 - Glossary is one findable page, with a review date.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: ISO 704:2022, *Terminology work — Principles and methods* (iso.org) — concept/definition/designation discipline and definition writing for the glossary; W3C *SKOS Simple Knowledge Organization System Reference* (Recommendation, 2009) — preferred/alternative labels and hierarchy when the glossary is published as controlled-vocabulary data. Books: George Lakoff & Mark Johnson, *Metaphors We Live By* (1980) — a metaphor system imports entailments and highlights/hides, so state its limits; Eric Evans, *Domain-Driven Design* (2003) — ubiquitous language: one vocabulary in conversation and code, valid inside a stated boundary. Papers: Jonathan Winawer et al., "Russian blues reveal effects of language on color discrimination" (*PNAS*, 2007) — a named boundary can speed discrimination in-task (weak, task-specific effect); Lera Boroditsky, "Does language shape thought? Mandarin and English speakers' conceptions of time" (*Cognitive Psychology*, 2001) — cited as contested, later replication attempts failed, so never proof a new term rewires thought; a term earns its place by the classification test and unforced reuse here.
+
 ## Output format
 
 ```text

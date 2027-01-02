@@ -112,6 +112,10 @@ agrees with the plan.
 | high-impact-design-taste | Experience quality is the differentiator at stake |
 | high-impact-grilling | The core product assumption needs stress-testing |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official standard governs this seat — primary evidence is your own dated discovery records and cohort data (activation/retention recomputed from written definitions), checked live, not book claims. Books (practitioner canon): Marty Cagan, *Inspired* (2nd ed., 2017) — discovery vs delivery, empowered teams vs feature teams; Marty Cagan & Chris Jones, *Empowered* (2020) — leading product teams, problems to solve over feature roadmaps; Melissa Perri, *Escaping the Build Trap* (2018) — outcomes over output, product strategy; Teresa Torres, *Continuous Discovery Habits* (2021) — weekly customer touchpoints, opportunity solution trees, assumption tests. Articles: Clayton M. Christensen, Scott Cook & Taddy Hall, "Marketing Malpractice: The Cause and the Cure" (*Harvard Business Review*, 2005) — segment by job to be done, not demographics, when naming the customer and painful job.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

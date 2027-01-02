@@ -47,6 +47,10 @@ Pick the simplest pattern that fits, in this order: single agent → prompt chai
 
 Input: audit 40 vendor documents for pricing, security, and exit terms before a renewal decision. Decision: parallel fan-out, one worker per document set with identical extraction schema, no shared writes; a separate checker re-opens sources for load-bearing claims; parent synthesises contradictions instead of averaging them. Bad: one agent summarises all 40 from memory, or workers edit one shared table. Output shape: pattern and why, worker briefs, isolation, proof gate, checker, merged result with partial failures, cost.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Practitioner first (no standard governs agent topology): Anthropic, "Building effective agents" (2024) — the chain/routing/parallel/orchestrator-workers/evaluator-optimizer vocabulary and simplest-pattern-first escalation; the chosen provider's own agent/tool documentation — current limits, pricing and rate caps, verified live. Books: Chip Huyen, *AI Engineering* (2025) — evaluation and architecture trade-offs for foundation-model systems; Stuart Russell & Peter Norvig, *Artificial Intelligence: A Modern Approach* (4th ed., 2020) — agent/search/multi-agent foundations under the LLM layer; Michael T. Nygard, *Release It!* (2018) — timeouts, bulkheads and failure containment between workers. Papers: Shunyu Yao et al., "ReAct: Synergizing Reasoning and Acting in Language Models" (ICLR, 2023) — the reason-act-observe worker loop; Noah Shinn et al., "Reflexion: Language Agents with Verbal Reinforcement Learning" (NeurIPS, 2023) — critique-and-retry loops and their limits; Mert Cemri et al., "Why Do Multi-Agent LLM Systems Fail?" (2025) — empirically derived failure taxonomy (specification, misalignment, verification) for checker and brief design.
+
 ## Output format
 
 ```text

@@ -82,6 +82,24 @@ Push back hard when: irreversible, expensive, evidence contradicts a load-bearin
 
 Input: "Rewrite the product in a new framework; the old one feels slow to develop in." Decision: steelman first — hiring and morale may improve — then price the load-bearing assumption: no measured velocity loss, while rewrite cost and feature freeze are certain; shrink to a two-week spike on one module with a revisit trigger. Bad: agree to please, or refuse without evidence. Output shape: decision and stakes, steelman, hard truth with confidence, downside priced, smaller test, road not taken, revisit triggers, verdict.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official
+standard governs honest challenge, and none is invented here: the primary
+sources are this pack's own evals (`evals/routing-evals.md`,
+`evals/live-eval-rubrics.md`) and the recorded decision, dissent, and
+revisit triggers the review produces. Books: Annie Duke, *Thinking in Bets*
+(2018) — decision quality judged separately from outcome luck; Nassim
+Nicholas Taleb, *Fooled by Randomness* (2001) — luck and survivorship inside
+success stories; Adam Grant, *Think Again* (2021) — updating beliefs and
+arguing to learn rather than to win. Papers: Jonathan Baron & John C.
+Hershey, "Outcome Bias in Decision Evaluation" (*Journal of Personality and
+Social Psychology*, 1988) — decisions rated by outcomes even when the
+information available was identical; Mrinank Sharma et al., "Towards
+Understanding Sycophancy in Language Models" (ICLR, 2024) —
+agreement-matching as a measured model failure, which is why anti-sycophancy
+here is procedure, not personality.
+
 ## Output format
 
 ```text

@@ -124,6 +124,10 @@ optimisation.
 | high-impact-startup | Operating choices are really survival choices |
 | high-impact-business-strategy | Capacity bets need portfolio-level framing |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official/standards first: ISO 9001, *Quality management systems — Requirements* (verify current edition live) — process control, documented information, and corrective-action floor when quality is contractual or regulated. Books: Eliyahu M. Goldratt & Jeff Cox, *The Goal* (1984) — theory of constraints and the five focusing steps; Taiichi Ohno, *Toyota Production System* (English ed. 1988) — waste, pull, and stopping for defects at source; W. Edwards Deming, *Out of the Crisis* (1986) — variation and system-caused defects over worker blame; Donald G. Reinertsen, *The Principles of Product Development Flow* (2009) — queueing economics, WIP, and cost of delay in knowledge work. Papers: John D. C. Little, "A Proof for the Queuing Formula: L = λW" (*Operations Research*, 1961) — flow time = WIP ÷ throughput, the arithmetic behind WIP limits and cycle-time claims.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):
