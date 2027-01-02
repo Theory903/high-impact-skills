@@ -50,6 +50,10 @@ Name the ideal customer profile (ICP) narrowly enough to list real accounts, and
 | high-impact-market-research | ICP, segment, or willingness to pay is still unproven |
 | high-impact-startup | GTM choices interact with runway, hiring, or fundraising |
 
+## Worked example (hypothetical)
+
+Input: launch an invoicing tool for small agencies. Decision: ICP is agencies with late-payment pain and a named budget owner, not all small businesses; motion is founder-led sales into paid pilots because deal size needs trust, pricing follows invoices chased, and pipeline maths works backwards from realistic stage conversion. Bad: self-serve launch to everyone with channel sprawl. Output shape: decision, ICP with disqualifiers, positioning, pricing, motion fit, pipeline maths, launch stages with go/no-go signals, metrics, risks.
+
 ## Output format
 
 ```text

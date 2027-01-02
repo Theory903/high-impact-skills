@@ -85,6 +85,10 @@ Work from screenshots of the real rendered surface, not intentions:
 | high-impact-antialgorithm | Idea itself is generic |
 | high-impact-frontend-ui | Implementation of the critique |
 
+## Worked example (hypothetical)
+
+Input: landing page with gradient hero, three identical feature cards, and a vague "AI-powered platform" headline. Decision: ranked job is trust for a named buyer, so cut decoration, make the specific outcome the headline, show one real product screenshot, and keep one accent colour; compare before/after screenshots at identical sizes. Bad: add animation and more badges. Output shape: verdict first, findings by impact with screenshot references, discarded average idea and replacement, not-checked list.
+
 ## Output format
 
 Audit/decision format: lead with the ranked design job and the verdict, then findings ordered by impact with screenshot references, the discarded average idea and its project-specific replacement, and what was not checked.

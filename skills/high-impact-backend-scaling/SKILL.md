@@ -43,6 +43,10 @@ Find the actual bottleneck before scaling anything: app CPU, database, connectio
 | high-impact-system-design-hardcore | Capacity/consistency trade-offs |
 | high-impact-backend | Behaviour bug under the load issue |
 
+## Worked example (hypothetical)
+
+Input: p95 latency triples at month-end and requests time out, though CPU looks calm. Decision: measure saturation first; connection maths shows instances × workers × pool exceeding the database ceiling, so cap pools, add a transaction pooler, queue report generation, and re-run the same load scenario before buying bigger instances. Bad: scale instances up and worsen pool exhaustion. Output shape: bottleneck with evidence, baseline percentiles, change and cost, connection maths, before/after load test, rollback trigger.
+
 ## Output format
 
 ```text

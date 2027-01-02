@@ -1,5 +1,13 @@
 # Changelog
 
+## Indexed folders + startup coverage (2027-01-02, unreleased)
+- 22 formerly indexed-only specialists got real folders + compact mirrors (adapted from originals), each with worked example, failure modes, verified source map, top-1% contrast. Examples gap-filled in 33 old skills (45/78 -> 78/78 with worked example/scenario at that point). Agents index: per-skill spawn definitions 0/78 -> 82/82 after additions.
+- New shared/source-of-truth.md evidence hierarchy wired into output-formats, reasoning-protocol, research/grounding/reference.
+- 4 new domain owners for startup gaps: legal-compliance, tax, 3d-modeling, social-ads. Canonical 78 -> 82 (1 router + 81 specialists), all folders + compact. GUIDE chain 23 startup operating system. Eval cases 269-284 added; case 65 label finance-ca -> tax (new owner).
+- Blind re-run (8 judges, descriptions only): lead 265/284 (93.3%) raw-normalised; 22-specialist subset 34/35, new-4 subset 10/11; support subset 221/284, precision 101/168; grill accuracy 83.5%, precision 78.2%, recall 55.1%. Judges lacked short-commands/router rules, so /hi and gate cases understate vs prior run (262/268 with those). Boundary fixes: accounting vs tax GSTR, social-ads vs marketing approved launch, backend vs scaling prod migration.
+- Workability audit (independent checker): 12/17 pass, 5 fix, 0 fail; citations 12/15 pass, 2 fix, 1 fail; fixes applied (KILL power floor, accounting example, stale citations).
+- Installed Muse skills synced: 82 high_impact_*.
+
 ## Support/grill evals run live + misses fixed (2027-01-02, unreleased)
 - Eval cases 257-268 added: lead cases for system-design/financial-analysis (previously zero), trivial/no-support/do-not-grill negatives, grill-worthy positives. Counts: 268 evals, 78 canonical, 56 folders.
 - Blind live run (8 workers): baseline lead 260/268, support subset-pass 232/268 (precision 43/82), grill precision 34/43, recall 34/72, false-grill 9/194.

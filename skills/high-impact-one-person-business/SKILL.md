@@ -107,6 +107,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-distribution | First customers |
 | high-impact-thinking-cfo | Pricing, margin, runway |
 
+## Worked example (hypothetical)
+
+Input: solo operator sells monthly analytics reports, priced by hours, always rushed. Decision: package the recurring file as the offer — fixed scope, speed tiers with illustrative prices labelled, finished sample as the pitch — so delivery compounds through templates instead of bespoke effort each month. Bad: discount hours to win more rush work. Output shape: offer and deliverable, scope, tiers, proof and consent status, risks, next action.
+
 ## Output format
 
 Plan/pitch/report format ([output-formats](../../shared/output-formats.md)): offer + deliverable,

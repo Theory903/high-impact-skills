@@ -48,6 +48,10 @@ Automate only when all three hold: the process repeats, inputs are structured en
 | high-impact-agent-orchestration | A judgement step grows into multi-agent work |
 | high-impact-quality | Test design for replay/failure/approval cases |
 
+## Worked example (hypothetical)
+
+Input: automate lead form to CRM entry plus a welcome email. Decision: deterministic nodes validate, deduplicate with an idempotency key, and write the CRM record; judgement steps stay schema-checked, sending needs an approval node, failures dead-letter to a named owner, credentials are scoped. Bad: import a community workflow with broad keys and no dedupe. Output shape: process and manual baseline, deterministic/judgement boundary, trigger and actions, idempotency, failure path, credentials, approvals, observability, not-automated list.
+
 ## Output format
 
 ```text

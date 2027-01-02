@@ -4,7 +4,8 @@ Canonical format definitions for the pack: universal rules plus every
 format's exact headers and what each header must contain.
 [response-types.md](response-types.md) selects which type a situation
 needs and lists its header order; definitions live only here.
-Reasoning: [reasoning-protocol.md](reasoning-protocol.md). Metrics:
+Reasoning: [reasoning-protocol.md](reasoning-protocol.md). Sources:
+[source-of-truth.md](source-of-truth.md). Metrics:
 [kra-kpi-metrics.md](kra-kpi-metrics.md). Who checks:
 [agents-index.md](agents-index.md).
 
@@ -32,6 +33,21 @@ Every output, whatever the format:
 
 Mixed outputs pick the primary format and borrow a section; they do
 not invent a new structure.
+
+## Evidence trail (articles, reports, specialist outputs)
+
+Any article, report, or specialist output resting on external claims
+carries an evidence trail, even when its format lists no Proof or
+Evidence header — add it before `Risks`/`Next`. Per
+[source-of-truth.md](source-of-truth.md): every load-bearing claim
+cited to its exact source (tier, date/version, accessed date for
+volatile facts) inline or in a claim | source | strength table;
+strength labelled *verified / plausible / unproven*; thin or
+contested evidence and counter-evidence shown, not smoothed; what
+would change the conclusion named. No invented citations, DOIs,
+quotes, page numbers, or editions. High stakes with a load-bearing
+claim unsourced or tier-5-only: the output says so and downgrades
+or removes the claim — it does not ship in a confident voice.
 
 ## Decision
 
@@ -137,7 +153,9 @@ A decision needs evidence before committing (chain 11,
 
 - **Answer:** what is true as far as evidence goes, confidence stated.
 - **Evidence:** table — claim | source (primary first) | date |
-  strength. Contradictions shown, not averaged away.
+  strength (verified / plausible / unproven, per
+  [source-of-truth.md](source-of-truth.md)). Contradictions and
+  counter-evidence shown, not averaged away.
 - **Inference:** conclusions from evidence, labelled, separated
   from sourced fact.
 - **Unknowns:** what could not be established, what would establish it.

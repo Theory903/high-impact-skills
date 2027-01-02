@@ -1,53 +1,164 @@
 ---
 name: high-impact-feature-strategy
-description: "Decide whether a feature or AI initiative merits investment. Use before committing to build, buy, partner, pilot, defer or retire a capability. Compare demand evidence, feasibility, adoption, cash exposure, cost to serve and operational risks. Not for PRDs and delivery once approved (use high-impact-product-management)."
+description: Decide whether a feature or capability should exist at all, its smallest useful version, or whether to pilot, defer, buy/partner, or kill/retire it — demand evidence versus feasibility, adoption, cost to serve, and opportunity cost. Use for "should we build an AI assistant at all?", build-vs-buy for one capability, and feature kill/keep calls before commitment. Not for roadmap, PRD, milestones, or delivery once approved, use high-impact-product-management; not for requirements/FRD/process rules, use high-impact-business-analysis; not for positioning, moats, or market entry, use high-impact-business-strategy; not for capital allocation or killing a whole product line, use high-impact-thinking-ceo.
 ---
 
 # High-Impact Feature Strategy
 
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
+[output-formats](../../shared/output-formats.md) ·
+[anti-rework](../../shared/anti-rework.md) (standing gate) · approval gates:
+[fast-cheap-routing](../../shared/fast-cheap-routing.md). Neighbours:
+[product-management](../high-impact-product-management/SKILL.md) ·
+[business-analysis](../high-impact-business-analysis/SKILL.md) ·
+[business-strategy](../high-impact-business-strategy/SKILL.md) ·
+[thinking-ceo](../high-impact-thinking-ceo/SKILL.md).
+
 ## First decision
-Lead with a decision and its strongest uncertainty. Separate customer demand from technical feasibility. Offer the lowest-cost credible experiment that can change the recommendation and specify what result would stop it. See [Build, pilot or stop a proposed feature](references/decision-guide.md) for edge cases and worked examples.
 
-## Think it through
-Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
-
-1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
-2. **Evidence.** Look at the real usage, requests, lost deals and support load before forming a view. Know which parts you saw and which you assume.
-3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
-4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
-5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
-
-**What the request may hide:** A feature request is one person's guess at a solution. Find the job, how they cope today and what that costs them.
-
-**Shortest path here:** Look for a way to deliver the outcome without building: existing functionality, a setting, a manual service or a partner. If demand is unproven, test it before funding the build.
-
-Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
-
-- **Junior, is it right?** The user, problem, evidence, cost and success measure are stated, and guesses are marked.
-- **Senior, will it hold?** Adoption, cannibalisation, support and running cost, edge customers, and what the team will not do instead.
-- **Staff, is it the right thing?** Does this strengthen the product or only add to it? Would we still choose it in a year, and what is the plan to retire it?
-
-## Bring in support
-This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
-
-| Support | Call it when |
-|---|---|
-| `high-impact-financial-analysis` | Cost, payback or cash decides it |
-| `high-impact-data-science` | Usage data or an experiment can settle demand |
-| `high-impact-ux-design` | The need or usability is unproven |
-| `high-impact-system-design` | Feasibility is the main risk |
-| `high-impact-product-management` | The decision is to go ahead |
-
-Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+Lead with a decision — invest, pilot, hold, reject, or retire — plus its
+strongest uncertainty. Separate customer demand ("will anyone change
+behaviour for this?") from technical feasibility ("can we build it?"); a
+feasible feature nobody adopts is still a no. Name the lowest-cost credible
+experiment that could change the recommendation, and the result that stops
+it, before any build estimate is treated as a commitment.
 
 ## Working rules
-Think like a real company deciding where to spend scarce resources. A feature is a value-delivery and operational investment, not a UI or API checklist. Standalone skill: use [feature page index](references/page-index.md), [business case and feature deep-dive](references/feature-business-case.md), [failure and validation cases](references/failure-validation.md). No other custom skill required. Ask material unknowns once after inspecting evidence; proceed with explicit hypotheses and decision ranges if reversible. Do not fabricate research, feasibility, economics, timelines or market adoption.
 
-1. **Understand the job:** who pays/uses/approves, trigger, existing alternative/manual path, current evidence, frequency/severity, desired outcome and strategic fit. Separate problem, proposed feature, hypothesis and commitment.
-2. **Model the company:** product/market/segment, pricing/margin, channel, retention/churn, service model, operational constraints, existing modules, customer-specific vs general need, data/ownership/security/legal and platform boundaries.
-3. **Explore options:** no-build, improve process, use existing functionality, manual/pilot, integrate/buy/partner, build minimum coherent feature, full platform. Compare value, feasibility, usability, viability, ethics, opportunity cost, time-to-value, reversibility and evidence. Do not build because competitor has it.
-4. **Quantify:** incremental revenue/retention/cost savings (avoid double counts and unsupported attribution), one-time build/migration, variable inference/API/storage/cloud/support/ops, fixed team/capacity, tax/contract/working-capital where relevant, downside/base/upside, break-even and cash/runway. Compare alternatives and risk; keep assumptions and formulas explicit. Never turn speculative upside into guaranteed ROI.
-5. **Specify:** segment and use cases/non-goals, UX journeys, actor/role/access, state/decisions, data/provenance, integrations, functional/NFR, security, privacy, failure/cancel/retry, human review, acceptance, instrumentation and operational owner. Choose smallest coherent end-to-end solution. Prototype/pilot honestly; do not substitute mock for production.
-6. **Decide/execute:** decision memo with invest/pilot/hold/reject/retire and why, stage gates, capacity/owner, dependencies, roll-out/rollback, go-to-market/pricing/enablement, scope and evidence. Monitor adoption and outcomes vs guardrails; iterate or sunset when value unsupported. Do not invent commitments, sign-off or test results.
+### 1. Understand the job, not the request
 
-For high-stakes claims, tax/legal/finance and current product/market facts verify official authoritative sources and professional review when needed. Do not claim licensed advice or authorize spending/deployment. Respect privacy, fair use of data, genuine human oversight, truthful product claims and user consent.
+- A feature request is one person's guess at a solution. Find who pays, who
+  uses, who approves; the trigger; how they cope today and what that costs;
+  frequency and severity; desired outcome; strategic fit.
+- Separate four things explicitly: problem, proposed feature, hypothesis,
+  commitment. Conflating hypothesis with commitment is the commonest failure
+  mode here — it turns a guess into a roadmap promise.
+- Evidence before opinion: real usage, requests, lost deals, support load.
+  Mark which parts you saw and which you assume. Ask material unknowns once,
+  after inspecting evidence; proceed on labelled hypotheses if reversible.
+
+### 2. Model the company it lands in
+
+- Segment, pricing/margin, channel, retention/churn, service model,
+  constraints, existing modules touched.
+- One loud customer's workflow is a services decision, not automatically a
+  product feature; price it as such.
+- Data ownership, security, legal, platform boundaries are feasibility
+  inputs — especially for AI features touching client data.
+
+### 3. Explore options, including not building
+
+- Always compare: do nothing, improve the process, use existing
+  functionality or a setting, manual/concierge pilot, integrate/buy/partner,
+  build the minimum coherent feature, build the full platform.
+- Compare on value, feasibility, usability, viability, ethics, opportunity
+  cost, time-to-value, reversibility, and evidence strength. "Competitor has
+  it" is not evidence of demand; it is evidence a competitor spent money.
+- Shortest complete path wins: fewest moving parts that fully solves the
+  problem including failure cases. Short never means dropping a check that
+  protects people, money, or data.
+
+### 4. Quantify honestly
+
+- Incremental revenue/retention/cost saving without double-counting or
+  unsupported attribution; one-time build/migration; variable cost to serve
+  (inference, API, storage, cloud, support, ops); fixed team capacity;
+  downside/base/upside, break-even, cash and runway effect.
+- Assumptions and formulas explicit; speculative upside never presented as
+  guaranteed ROI. State what the team will *not* do instead — opportunity
+  cost named, not implied.
+
+### 5. Specify the smallest coherent version
+
+- Segment, use cases/non-goals, actor/access, state, data/provenance,
+  integrations, functional/non-functional needs, failure/cancel/retry,
+  human review, acceptance, instrumentation, owner.
+- Smallest *coherent end-to-end* slice: a demo that cannot survive real
+  data/permissions proves nothing; a mock is not production evidence.
+- Define adoption and outcome metrics plus guardrails (support load, cost to
+  serve, cannibalisation) before launch, with a review date.
+
+### 6. Decide, stage-gate, and be willing to kill
+
+- Decision memo: invest/pilot/hold/reject/retire and why, stage gates,
+  capacity and owner, dependencies, rollout/rollback, pricing/enablement.
+- **KILL rules (starting points, tune per product):** pilot adoption below
+  the pre-agreed threshold at the review date, cost-to-serve above the
+  modelled ceiling for two consecutive periods, or support load rising with
+  no retention signal — each triggers iterate-or-sunset, not silent
+  continuation. A feature with no owner and no review date is already dead;
+  say so.
+- Retirement is a first-class outcome: migration path, notice, data export,
+  what replaces it. Would we still choose this in a year? If not, plan the
+  exit now.
+
+### Failure modes
+
+- Building because it is buildable, fashionable (AI-shaped), or requested by
+  the loudest voice; demand evidence skipped.
+- Smallest version cut so thin it cannot prove or disprove the hypothesis —
+  an inconclusive pilot that funds the full build anyway.
+- Success measured in shipped output or signups, not adopted behaviour;
+  cannibalisation and support cost uncounted.
+- No kill criteria agreed upfront, so sunk cost decides.
+
+## Worked example
+
+Input: "Should we build an AI assistant into our invoicing product at all?"
+Decision path: job = owners chasing late payments (evidence: support tickets
++ churn interviews, assumed frequency labelled); options compared — reminder
+templates (existing), concierge pilot where staff draft chasers with an LLM
+for 10 accounts, full in-product assistant. Quantified: inference cost small,
+support/review cost dominant; break-even needs retention lift in pilot
+cohort. Output shape: recommendation *pilot, do not build yet*; smallest
+version = human-reviewed draft chasers for one segment; experiment = 4-week
+concierge pilot, success = ≥30% of drafts sent unedited (starting-point
+threshold) and faster payment vs matched control; kill = below threshold or
+review time exceeds manual baseline; owner, review date, next step named.
+Bad version: "AI is the future, competitors shipped it, build the assistant,
+measure engagement later." Good version: demand tested before build funded,
+kill result specified in advance.
+
+## Gates
+
+- Approval before: committing build capacity, signing buy/partner terms,
+  promising the feature to customers, or retiring a feature customers use.
+- No invest decision without demand evidence (or a labelled experiment to get
+  it), cost-to-serve estimate, named owner, and kill/review criteria.
+- Do not fabricate research, feasibility, economics, timelines, or adoption;
+  do not authorise spending or deployment — recommend, with evidence.
+
+## Verification
+
+- Re-check: user, problem, evidence, cost, success measure stated; guesses
+  marked. Adoption, cannibalisation, support/running cost, edge customers,
+  and displaced work considered.
+- At review date, compare adoption/outcome/guardrails against the pre-agreed
+  thresholds — not against a story invented afterwards. Report misses plainly.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| [high-impact-product-management](../high-impact-product-management/SKILL.md) | Decision is go — roadmap/PRD/milestones/delivery now lead |
+| [high-impact-business-analysis](../high-impact-business-analysis/SKILL.md) | Rules, roles, or workflow detail decide feasibility |
+| [high-impact-lazy-smart](../high-impact-lazy-smart/SKILL.md) | Reuse/existing-functionality path might avoid the build |
+| [high-impact-thinking-cpo](../high-impact-thinking-cpo/SKILL.md) | Board-style check: is this the right product bet at all |
+| [high-impact-startup](../high-impact-startup/SKILL.md) | Whole-company validation, not one feature, is the question |
+| high-impact-financial-analysis † | Payback/cash modelling decides it (indexed, no v2 folder) |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): live demand/usage/cost evidence from this product > books below > opinion. No standards body governs feature bets — say so, never invent one. Books: Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan, *Competing Against Luck* (2016) — frame demand as a job in a circumstance, not a demographic/feature request; Marty Cagan, *Inspired* (2nd ed., 2017) — separate value/usability/feasibility/viability risk, test riskiest first; Eric Ries, *The Lean Startup* (2011) — smallest experiment that can falsify the hypothesis, not a thin inconclusive MVP; Teresa Torres, *Continuous Discovery Habits* (2021) — opportunity mapping/assumption tests when evidence is anecdote-thin. Cite the source actually used for a load-bearing claim; re-verify editions/claims live.
+
+## Top 1% vs average
+
+Average builds what was requested/loudest and measures shipped output; top 1% prices no-build/buy/concierge, pre-commits kill thresholds, measures adopted behaviour + cost-to-serve. Average pilot is designed to succeed (friendly users, movable bar); top 1% pilot can fail cheaply, disconfirming result named before it runs. Average roadmap slot = commitment; top 1% every bet carries owner, review date, displaced work, retire path.
+
+
+## Output format
+
+Decision first (invest/pilot/hold/reject/retire) + strongest uncertainty.
+Then: job and evidence (seen vs assumed), options compared incl. no-build,
+smallest coherent version, quantified downside/base/upside with assumptions,
+experiment and kill thresholds, owner/review date, gates pending, next step.

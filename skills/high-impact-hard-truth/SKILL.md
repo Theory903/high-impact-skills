@@ -78,6 +78,10 @@ Push back hard when: irreversible, expensive, evidence contradicts a load-bearin
 | high-impact-personas | Challenge should come through role lenses |
 | high-impact-data-science-hardcore | Probabilities/base rates need rigour |
 
+## Worked example (hypothetical)
+
+Input: "Rewrite the product in a new framework; the old one feels slow to develop in." Decision: steelman first — hiring and morale may improve — then price the load-bearing assumption: no measured velocity loss, while rewrite cost and feature freeze are certain; shrink to a two-week spike on one module with a revisit trigger. Bad: agree to please, or refuse without evidence. Output shape: decision and stakes, steelman, hard truth with confidence, downside priced, smaller test, road not taken, revisit triggers, verdict.
+
 ## Output format
 
 ```text

@@ -1,6 +1,6 @@
 ---
 name: high-impact-startup
-description: Build a venture-backed or venture-scale startup in the YC tradition — make something people want, talk to users, smallest lovable MVP, weekly growth and retention over vanity metrics, default alive or dead, runway and burn, co-founder fit and vesting basics, and fundraising concepts such as SAFEs and dilution. Use when founding, validating, or deciding whether to persist, pivot, or raise. Not for a solo service or lifestyle business, use high-impact-one-person-business; not for company-level strategy and portfolio choices, use high-impact-business-strategy; not for choosing what to build next in an existing product, use high-impact-feature-strategy.
+description: Build a venture-backed or venture-scale startup in the YC tradition — make something people want, talk to users, smallest lovable MVP, weekly growth and retention over vanity metrics, default alive or dead, runway and burn, co-founder fit and vesting basics, and fundraising concepts such as SAFEs and dilution. Use when founding, validating, or deciding whether to persist, pivot, or raise. Not for a solo service or lifestyle business, use high-impact-one-person-business; not for company-level strategy and portfolio choices, use high-impact-business-strategy; not for choosing what to build next in an existing product, use high-impact-feature-strategy; not for incorporation, contracts or legal compliance execution, use high-impact-legal-compliance.
 ---
 
 # High-Impact Startup
@@ -71,6 +71,46 @@ Who wants this, how badly, what evidence (paying/returning/complaining when it b
 | high-impact-one-person-business | The honest model is solo and profitable, not venture-scale |
 | high-impact-business-strategy | Choices span products, markets, or company direction |
 | high-impact-grilling | The founding assumption itself needs hostile testing |
+
+## Worked example (hypothetical)
+
+Input: waitlist signups growing, but weekly active users flat and runway shrinking. Decision: signups are vanity; talk to retained users, find the intense use case, cut scope to the smallest lovable version, and set a dated pivot criterion against default-alive arithmetic. Bad: fundraise on the waitlist graph. Output shape: persist/pivot/raise/stop verdict, demand evidence, growth and cohort retention, runway and default-alive read, pivot criteria, risks, this week's user contact.
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): retained-user and
+revenue behaviour > founder canon below > survivorship stories. Official/
+primary: Y Combinator Startup School/library materials and YC SAFE document
+templates (templates, not legal advice; jurisdiction and terms need counsel);
+Paul Graham, "Default Alive or Default Dead?" (2015) — the runway test this
+skill applies, practitioner essay. Books: Eric Ries, *The Lean Startup*
+(2011) — build-measure-learn, pivot/persevere; Steve Blank, *The Four Steps to
+the Epiphany* — customer development before company building; Brad Feld and
+Jason Mendelson, *Venture Deals* (editioned) — term-sheet mechanics beyond
+valuation. Paper: Saras Sarasvathy on effectuation, *Academy of Management
+Review* (2001) — expert founders reasoning from means/affordable loss under
+uncertainty; complements, not replaces, demand evidence.
+
+## Top 1% vs average
+
+Average fundraises on waitlist/press, hires ahead of retention, and copies
+winner biographies; top 1% talks to a narrow acute-problem group, ships the
+smallest lovable version, and knows default-alive arithmetic monthly. Average
+pivot = new idea when bored; top 1% pivot criteria (result + date) are written
+before the test, and mechanisms are copied, not biographies.
+
+## Staff-level check: hiring and support operations
+
+- [ ] Hire only against a milestone the runway funds: scorecard (outcomes,
+  must-haves, disqualifiers) written pre-interview; no hire to fix unclear ICP,
+  unproven retention or founder avoidance of sales/support.
+- [ ] Support has a named owner/rotation (founder included early), response
+  expectation, and a complaint/churn log reviewed weekly; support load is read
+  as product signal, not just cost to deflect.
+- [ ] Onboarding, access, IP/confidentiality paperwork and a named second/checker
+  for critical functions exist before start date; burn/runway recomputed per hire.
+- [ ] Feedback loop support->product and sales-loss->positioning has owner and
+  cadence. Hiring/support gaps found here gate the next raise/hiring plan.
 
 ## Output format
 

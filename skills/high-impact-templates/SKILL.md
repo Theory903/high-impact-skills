@@ -98,6 +98,10 @@ Minimum slots; extend per domain, never below the decision supported.
 | high-impact-quality-floor / benchmark | Template output quality is in doubt |
 | high-impact-roles | Template ownership/RACI across a team |
 
+## Worked example (hypothetical)
+
+Input: client reports keep returning for missing risks and next actions. Decision: frame before content — build the report template with required slots for question, method, findings, uncertainty, and decision, plus one worked example and one anti-example, then fill-check before drafting. Bad: remind everyone to "be thorough" each time. Output shape: deliverable and consumer, template name and version, slots in order, defaults and constraints, example pointers, fill-check result, build order.
+
 ## Output format
 
 ```text

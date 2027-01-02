@@ -95,6 +95,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-writing | Answer pages |
 | high-impact-distribution | First visits and links |
 
+## Worked example (hypothetical)
+
+Input: traffic flat; founder wants fifty new blog posts. Decision: start from Search Console evidence — harvest long question queries already earning impressions at weak CTR, fix titles and intent match on proven pages, and refresh before expanding. Bad: publish volume against invented keyword demand. Output shape: harvest opportunity, query/page table with impressions, position and CTR versus expected, diagnosis, next action, measured versus assumed, verification date.
+
 ## Output format
 
 Audit/report ([output-formats](../../shared/output-formats.md)): harvest opportunity; table

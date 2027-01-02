@@ -2,7 +2,8 @@
 
 Shared thinking method for every skill in this pack. Presentation
 rules live in [output-formats.md](output-formats.md); this file
-governs how conclusions are reached before they are shown.
+governs how conclusions are reached before they are shown. Source
+weight: [source-of-truth.md](source-of-truth.md).
 
 ## 1. Classify the task
 
@@ -43,6 +44,15 @@ Rules:
   A one-hour check that kills a bad plan beats a week of polish.
 - Distrust evidence that only confirms the preferred answer; look
   for the observation that would prove it wrong.
+- **Source check** (external claims, per
+  [source-of-truth.md](source-of-truth.md)): rank each source —
+  primary/official > peer-reviewed > canonical books >
+  reputable practitioner > blogs/social (leads only); prefer the
+  primary over any summary; re-verify volatile facts (prices,
+  APIs, law, policy) live and date them; label strength
+  verified / plausible / unproven; note thin or contested
+  evidence, consider counter-evidence, and name what would change
+  the conclusion. Never invent a citation to fill a gap.
 
 ## 3. Generate paths, including do-nothing
 
@@ -100,6 +110,10 @@ Decide whether to interrogate the request or execute it:
 - Evidence contradicts the request's premise.
 - The action is irreversible, public, or spends someone else's money.
 - Consent, legality, or safety is unclear.
+- Stakes are high and a load-bearing claim has no source, or only
+  a weak one (blog/social/single practitioner): grill, or bring
+  in research/grounding support, before proceeding — do not
+  proceed on an unproven claim in a verified voice.
 - The same request has failed before for an unnamed reason.
 
 Grilling means asking the few questions whose answers change the

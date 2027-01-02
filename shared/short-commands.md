@@ -131,6 +131,10 @@ Rules:
 |---|---|---|
 | `/hi numbers <case>` | financial-analysis | Unit economics, forecast, assumptions labelled |
 | `/hi books <entry>` | accounting | Journals, reconciliation, hygiene |
+| `/hi legal <matter>` | legal-compliance | Issue-spot, term table, hire-lawyer gate |
+| `/hi tax <matter>` | tax | GST/TDS/IT prep, verify current law, hire-CA gate |
+| `/hi social <campaign>` | social-ads | Content/ads execution, KILL rules, spend gate |
+| `/hi 3d <asset>` | 3d-modeling | Blender→glTF, render-inspect-fix, licence check |
 | `/hi cfa <company>` | finance-cfa | Statement analysis, valuation, thesis, downside |
 | `/hi ca <question>` | finance-ca | Ind AS/GST/TDS/audit concepts, verify law |
 | `/hi cs <matter>` | finance-cs | Board, filings, registers, governance |

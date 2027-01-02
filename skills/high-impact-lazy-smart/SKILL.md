@@ -111,6 +111,10 @@ Name the trade-off: saved now, possible cost later, trigger for the proper fix â
 | high-impact-user-memory | Reuse should follow the user's own style and past patterns |
 | high-impact-pattern-recognition | Deciding what actually repeats enough to componentise |
 
+## Worked example (hypothetical)
+
+Input: third admin page needs the same table, filters, and export as the previous two. Decision: climb the reuse ladder â€” extract the existing table into a component with a named contract, states, tests, and catalogue entry, instead of copy-pasting a third variant that triples every future fix. Bad: clone the page and promise to unify later. Output shape: repetition count, ladder rung chosen and why, component contract, MVP-to-production seams, deleted or automated work, false-economy check, next consumer.
+
 ## Output format
 
 ```text

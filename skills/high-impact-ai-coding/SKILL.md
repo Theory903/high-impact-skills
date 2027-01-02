@@ -49,6 +49,10 @@ Decide whether an LLM is the right tool at all, and what failure costs. Determin
 | high-impact-security | Tool scope, injection surface, or data exposure needs review |
 | high-impact-backend-scaling | Request volume, queues, or throughput become the bottleneck |
 
+## Worked example (hypothetical)
+
+Input: add an LLM drafter for support replies inside an existing helpdesk. Decision: deterministic code owns retrieval, permissions, and sending; the model only drafts into a typed schema, tools are read-only, every draft needs human approval, and a fixed eval set with refusal and injection cases gates prompt changes. Bad: a mega-prompt with send access and vibes-based testing. Output shape: contract, tools and scopes, context budget, cost/latency ceilings, eval results, fallbacks, tracing, not-run list.
+
 ## Output format
 
 ```text

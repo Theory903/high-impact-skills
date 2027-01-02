@@ -144,6 +144,10 @@ Graph storage makes "why believe this / what changed / what else affected" queri
 | high-impact-security | Memory store access, leakage, poisoning risk |
 | high-impact-lazy-smart | Style/profile should become templates/components to cut rework |
 
+## Worked example (hypothetical)
+
+Input: user twice corrected report tone and table format. Decision: store the preference with provenance — source, date, scope, confidence — as a style rule with the corrected example, apply it next report, and keep it correctable and deletable rather than silently hardening it into identity. Bad: save "likes short reports" with no source. Output shape: soul principles in force, style rules applied with evidence counts, preferences used, perspective check, graph writes, privacy and deletion path.
+
 ## Output format
 
 ```text

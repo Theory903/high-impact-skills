@@ -43,6 +43,10 @@ Pick the simplest pattern that fits, in this order: single agent → prompt chai
 | high-impact-security | Tool/data access per agent |
 | high-impact-quality | Checker design and proof gates |
 
+## Worked example (hypothetical)
+
+Input: audit 40 vendor documents for pricing, security, and exit terms before a renewal decision. Decision: parallel fan-out, one worker per document set with identical extraction schema, no shared writes; a separate checker re-opens sources for load-bearing claims; parent synthesises contradictions instead of averaging them. Bad: one agent summarises all 40 from memory, or workers edit one shared table. Output shape: pattern and why, worker briefs, isolation, proof gate, checker, merged result with partial failures, cost.
+
 ## Output format
 
 ```text

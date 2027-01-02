@@ -126,6 +126,10 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-security | Client data, access, credentials |
 | high-impact-rag-evals | Retrieval quality inside the slice |
 
+## Worked example (hypothetical)
+
+Input: a clinic wants AI scheduling across all branches after an impressive demo. Decision: observe the real booking workflow first, then ship the smallest adopted slice — reminder drafting inside the existing system for one branch — with an adoption bar agreed before launch and the champion trained to teach session two. Bad: roll out everywhere on demo enthusiasm. Output shape: workflow and baseline, audit findings, slice and integration, adoption metrics, scope and price, handover plan, risks, next step.
+
 ## Output format
 
 Plan/report ([output-formats](../../shared/output-formats.md)): workflow + baseline,

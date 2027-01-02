@@ -123,6 +123,10 @@ Misses become new rows in [routing-evals](../../evals/routing-evals.md); repeate
 | high-impact-live-evals | Routing quality itself is being judged over time |
 | high-impact-subagent-prompting | Dispatch becomes parallel delegation with contracts |
 
+## Worked example (hypothetical)
+
+Input, raw: "clients angry, site slow, maybe run ads?? renewals Friday." Decision: stated request is ads; real problem is churn risk before Friday renewals, with slowness a possible cause — route `distribution`/retention diagnosis as lead, `frontend-performance` bounded support, medium confidence, runner-up `marketing` if renewals prove healthy; grill only the missing renewal numbers. Bad: dispatch ads because that was the literal ask. Output shape: problem, signals, route with confidence, tier and gates, dispatch, self-check, log line.
+
 ## Output format
 
 ```text

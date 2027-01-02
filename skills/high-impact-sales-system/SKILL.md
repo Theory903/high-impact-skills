@@ -88,6 +88,10 @@ Name the broken stage before adding activity: no named accounts, no replies, rep
 | high-impact-marketing-hardcore | Channel economics, CAC payback, KILL thresholds decide |
 | high-impact-market-research | Problem/willingness to pay unproven |
 
+## Worked example (hypothetical)
+
+Input: clinics opening new locations might need scheduling help. Decision: research a small named batch, verify the signal and consent basis, let AI draft and check while a human sends, and qualify toward a paid pilot with buyer-owned next steps. Bad: blast a scraped list with automated follow-ups. Output shape: broken stage with measured conversion, stage table with counts and median days, source and consent, gates pending, kill thresholds, next buyer step.
+
 ## Output format
 
 Broken stage + measured conversion, then table stage|count|conversion|median days. State source/consent, signal, batch size, gates pending, KILL thresholds, risks, next buyer-owned step/owner/date.

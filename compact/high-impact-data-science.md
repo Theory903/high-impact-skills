@@ -1,0 +1,23 @@
+---
+name: high-impact-data-science
+source: ../skills/high-impact-data-science/SKILL.md
+---
+# high-impact-data-science (compact; full wins)
+PURPOSE: routine analysis/reporting answering business question — SQL, KPI definitions, dashboards, cohort/funnel reporting, exploratory analysis, simple baseline forecasts/models. USE weekly metrics, dashboard builds, "what do numbers say", descriptive reporting team acts on.
+NOT-FOR: causal claims/A-B validity/power/adversarial high-stakes checking->high-impact-data-science-hardcore; ML training pipelines->high-impact-ml-coding; funnel economics CAC/LTV scale->high-impact-marketing-hardcore.
+SHARED: reasoning-protocol, output-formats, kra-kpi-metrics, fast-cheap-routing gates (../shared/).
+PF: [ ] decision+actor+result-that-changes-action EXPECT none=>decoration, say so STOP; row unit, population, timeframe, timezone, metric definition repeatable BEFORE calculating; dashboard disputes=definition disputes
+FRAME: descriptive|predictive here routinely; causal=>hand hardcore, NEVER descriptive evidence+confident language. Definition+denominator+exclusions+comparison written BEFORE build; "active users" no window/action != metric. Count+plot BEFORE modelling; correct query/baseline often answers; complexity ONLY beats baseline decision-sized.
+INSPECT: schema/lineage/collection, units/date boundaries/timezone/missing/duplicates/balance. Row counts reconcile each join + totals vs trusted billing/counters/known report BEFORE interpreting; unreconciled != reportable. Duplicates: recording error vs really happened twice e.g. charged twice=>finding != cleaning. Raw preserved; cleaning/exclusion/imputation+rationale recorded; NEVER silent drop.
+QUERY/MODEL: simple first SQL/cohort/rules/baseline last-period/moving-average/trend; fancier vs baseline held-out|later data, keep ONLY decision-sized gain. Predictive features decision-time ONLY, post-outcome=leakage; time data split by time NEVER random. Pinned supported versions, native SQL/vectorised; seeds/splits/params/data version recorded rerun=same. Uncertainty range+sample+not-covered; no invented precision, illustrative labelled.
+DASHBOARD: definition+denominator+timeframe+last-updated ON face; needs meeting to interpret=failed. Comparison prev period|target|cohort; definitions stable or versioned visibly. Segment plan/channel/region/new-vs-returning where average misleads, name headline driver. Decision cadence design weekly="what changed where"; extra cuts 1 click away != front page.
+COMMUNICATE: answer+decision numbers first, method/cuts/caveats after; units=>consequences. Limits+null/unsuccessful reported, null honest saves month. NEVER fabricate data/scores/citations/production; cannot answer=>defensible limited result+data that would.
+FAIL: definition drift trend=artefact (re-derive last period today definition); denominator games base hidden/switched; average lies mix shift check segments; leakage-flattered model; dashboard graveyard no owner/review (starting point quarterly) or retire.
+EX: weekly signups+activation dashboard -> signup excl test domains, activation first project <=7d, timezone pinned, signup-week cohorts, reconcile billing 2 sample weeks. BAD daily same-day activation no definitions recent=collapse illusion GOOD cohort+definitions+reconciled+channel driver+action.
+GATES !WARN G/APPR publish external|change shared metric definition|upload sensitive data external. No dashboard w/o reconciled totals+definitions face. Causal language gated hardcore design OR descriptive wording.
+CHK: [ ] rerun raw->final identical, joins reconcile; hand spot-check records source->output
+     [ ] units/dates/denominators/exclusions=written definition; segments sum headline
+SUP: high-impact-data-science-hardcore (causal/experiment scrutiny); high-impact-marketing-hardcore (funnel economics/CAC-LTV/spend); high-impact-financial-analysis (result->money unit economics/investment); high-impact-ml-coding (trained model pipelines/drift); high-impact-backend-scaling (volume/latency limits).
+OUT: answer first -> table/chart spec definition/denominator/timeframe/reconciliation; method brief, segments, uncertainty/limits, decision supported owner+date.
+SRC: NIST/SEMATECH e-Handbook (method/uncertainty); scikit-learn CV docs (leakage); Tukey EDA 1977 (look first); Hastie et al. ESL 2e 2009 (model assessment); McElreath Statistical Rethinking 2e 2020 (DAG/priors); Wasserstein & Lazar ASA p-values 2016 (effect>threshold). Verify live, cite; shared/source-of-truth.md.
+TOP1: average chart-of-averages, no denominator, 'significant'; top definition/denominator/cohort pinned, reconciled, uncertainty+segments, flip condition, causal language gated.

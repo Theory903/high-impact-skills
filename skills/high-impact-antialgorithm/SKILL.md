@@ -47,6 +47,10 @@ Decide whether this is a place where distinctiveness pays. Naming, hooks, featur
 | high-impact-marketing | The distinctive idea must become positioning and campaigns |
 | high-impact-grilling | It is unclear distinctiveness pays here at all |
 
+## Worked example (hypothetical)
+
+Input: name an invoicing tool whose owner approves every reminder tone before it sends. Average answer: "SmartInvoice AI — get paid faster," true of every rival, so discard it. Replacement from the true detail: "Approved Chase," promising firm reminders that never embarrass the owner in front of clients. Competitor test: a fully automatic chaser cannot ship that promise unchanged. Output shape: average answer, why discarded, replacement, source detail, competitor test, kill-list, parts kept standard.
+
 ## Output format
 
 ```text

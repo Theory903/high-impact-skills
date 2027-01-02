@@ -1,6 +1,6 @@
 ---
 name: high-impact-roles
-description: All-roles operating system — founder, product, design, engineering, data, marketing, sales, support, finance, and operations responsibilities with RACI, decision rights and DRIs, handoff briefs and definitions of done, meeting and weekly operating cadence, hiring scorecards and interview loops, escalation paths, and solo-operator role-switching. Use when work crosses functions and ownership, handoffs, or cadence are the problem, or when one person must run every function deliberately. Not for product strategy and roadmapping alone, use high-impact-product-management; not for analysing a business problem or process, use high-impact-business-analysis; not for solo business model and revenue design, use high-impact-one-person-business; not for reviewing an artefact through professional lenses, use high-impact-personas.
+description: All-roles operating system — founder, product, design, engineering, data, marketing, sales, support, finance, and operations responsibilities with RACI, decision rights and DRIs, handoff briefs and definitions of done, meeting and weekly operating cadence, hiring scorecards and interview loops, escalation paths, and solo-operator role-switching. Use when work crosses functions and ownership, handoffs, or cadence are the problem, or when one person must run every function deliberately. Not for product strategy and roadmapping alone, use high-impact-product-management; not for analysing a business problem or process, use high-impact-business-analysis; not for solo business model and revenue design, use high-impact-one-person-business; not for reviewing an artefact through professional lenses, use high-impact-personas; not for employment-law or legal compliance, use high-impact-legal-compliance.
 ---
 
 # High-Impact Roles
@@ -96,6 +96,47 @@ Failure mode: unlabelled role-switching. Fix structurally:
 | high-impact-one-person-business | Solo model, offer, and revenue design |
 | high-impact-personas | An artefact needs review through role lenses |
 | high-impact-grilling | Ownership claims need pressure-testing |
+
+## Worked example (hypothetical)
+
+Input: launch slipped because everyone assumed someone else owned pricing approval. Decision: map outcomes to one DRI each, write decision rights with approval thresholds, define handoff briefs and definitions of done, and put the weekly review on a named owner. Bad: add a status meeting with no decider. Output shape: ownership verdict, role map, decision rights, handoffs, cadence, escalation path, first change with owner and review date.
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): this team's own
+hiring/outcome records > sources below > management folklore. Official:
+employment, privacy and workplace law of the operating jurisdiction via the
+regulator, verified live (route to high-impact-legal-compliance; never state
+a rule from memory). Books: Andrew S. Grove, *High Output Management* (1983)
+— managerial leverage, indicators, meetings as production; Laszlo Bock,
+*Work Rules!* (2015) — structured hiring/people systems from one large
+employer, practitioner evidence, transfer is an assumption; Geoff Smart and
+Randy Street, *Who: The A Method for Hiring* (2008) — scorecard-first hiring.
+Paper: Frank L. Schmidt and John E. Hunter, "The Validity and Utility of
+Selection Methods in Personnel Psychology", *Psychological Bulletin* (1998)
+— meta-analytic case for structured interviews/work samples over unstructured
+chat; check later literature before quoting coefficients.
+
+## Top 1% vs average
+
+Average adds meetings and headcount to unowned work and hires on unstructured
+impressions; top 1% names one DRI per outcome, writes decision rights and
+definitions of done, and hires against a pre-written scorecard with
+independent written scores. Average support is a cost queue; top 1% support is
+a defect/demand sensor with an owner feeding product weekly.
+
+## Staff-level check: hiring and support operations
+
+- [ ] Hiring: scorecard before sourcing; interviewers own rows, score
+  independently in writing before discussion; work sample/structured questions
+  over chat; references/backchannels only with consent; decision owner named.
+- [ ] Onboarding: first-period outcomes, buddy/second, access and definition of
+  done for week one; 30/60/90 review against the scorecard, not vibes.
+- [ ] Support ops: queue owner, coverage/second, internal response expectation,
+  escalation path to engineering/product, known-issues/rollback notes per release.
+- [ ] Loops closed: support->product, sales-loss->marketing/product, finance
+  unit-economics drift — each with owner, cadence and last-run date. A loop
+  with no recent output is deleted or re-owned, not kept as theatre.
 
 ## Output format
 

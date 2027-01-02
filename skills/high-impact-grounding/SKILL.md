@@ -5,7 +5,7 @@ description: Grounding and verification of outputs — every load-bearing claim 
 
 # High-Impact Grounding
 
-Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md).
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · [source-of-truth](../../shared/source-of-truth.md) (hierarchy, strength labels, enforcement gate) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md).
 
 ## First decision
 
@@ -18,12 +18,13 @@ Decide what this text will cost if it is wrong: a private note, a client deliver
 3. **Check date, source, and author.** Who said it, when, and in what capacity? A statistic from an old period, a vendor's own marketing, or an anonymous post each carry different weight — and the text must not present them as more than they are.
 4. **Recompute every number.** Redo the arithmetic, check units, denominators, base rates, and percentage points vs percent. Confirm the number in the text is the number the source gives, for the period and population the text claims.
 5. **Identifiers are copied, never recalled.** Names, URLs, email addresses, account/order numbers, dates, and titles are copied character for character from the source. A plausible-looking identifier written from memory is a defect, not a detail.
-6. **Label uncertainty honestly.** Mark claims verified (evidence in hand), observed (sampled or anecdotal), assumed (belief or analogy), or unknown. Never let an assumption ride in the same confident voice as a verified fact.
+6. **Label uncertainty honestly.** Mark claims verified (evidence in hand), observed (sampled or anecdotal), assumed (belief or analogy), or unknown; external claims also carry source-of-truth strength — verified / plausible / unproven — by tier. Never let an assumption ride in the same confident voice as a verified fact.
 7. **Refuse to fill gaps.** When evidence is missing, the output says so in place — "not verified", "no source found" — rather than smoothing over with invented detail.
-8. **Check the citation supports the sentence.** A real link to a real page that does not contain the claim is still ungrounded. Open it, find the supporting passage, or downgrade the claim.
+8. **Check the citation exists and supports the sentence.** The checker — not the author — opens every cited source: it resolves, is the work named (author, date, edition, DOI, page, quote all real, none invented), sits at the tier claimed, and contains the supporting passage. A real link to a real page that does not contain the claim is still ungrounded. Any failure: downgrade or cut the claim.
 9. **Hunt the AI tells.** Generated text invents citations, blends two sources into one, upgrades correlation to causation, and states precise numbers with no provenance.
 10. **Keep the audit trail.** Record claim → source → verdict for every load-bearing claim, so another person can re-check the work without redoing it. Verdicts: supported, unsupported, contradicted, or unverifiable.
 11. **Fix by downgrading, not decorating.** An unsupported claim is removed, hedged to match its evidence, or sent back for research. Adding "reportedly" or a vague attribution to a claim nobody made is laundering, not grounding.
+12. **Enforcement:** volatile facts (prices, APIs, law, policy, versions) re-verified live and dated, or marked unproven; thin/contested evidence and counter-evidence shown, with what would change the verdict. High stakes + unsupported load-bearing claim = verdict *not safe*: grill the owner or bring in high-impact-research support; approval to ship anyway must name those claims (Gates).
 
 ## Gates — stop and get explicit approval
 
@@ -35,6 +36,7 @@ Decide what this text will cost if it is wrong: a private note, a client deliver
 
 - Produce the audit table and confirm every load-bearing claim has a row; count supported vs unsupported vs contradicted.
 - Spot-check identifiers against sources character for character, including URLs actually resolving to the cited page.
+- Confirm every citation exists as cited (no invented DOI/quote/page/edition) and its passage supports its sentence; record tier + strength per claim.
 - Recompute numbers independently from source inputs, not from the draft's own intermediate figures.
 - Confirm uncertainty labels survive into the final text, not just the audit — the reader sees the same honesty the checker saw.
 
@@ -48,11 +50,15 @@ Decide what this text will cost if it is wrong: a private note, a client deliver
 | high-impact-marketing-hardcore | Marketing claims need their economics verified too |
 | high-impact-grilling | The draft's premise itself may not survive questioning |
 
+## Worked example (hypothetical)
+
+Input: pitch draft claiming "cuts costs 40%" and "10,000 users." Decision: audit each load-bearing claim against retrieved evidence; the 40% traces to one pilot without denominator, and users are signups, not actives — relabel both with source, date, and strength, or cut them before sending. Bad: keep confident wording because arithmetic checks out. Output shape: verdict, claim-by-claim audit table, recomputed numbers, identifiers checked, uncertainty labels, gaps, next action.
+
 ## Output format
 
 ```text
 Verdict: safe to publish/send, safe after fixes, or not safe — why
-Audit table: claim | source | verdict | fix applied or needed
+Audit table: claim | source (tier) | strength | verdict | fix applied or needed
 Numbers: recomputed values, units/denominators checked
 Identifiers: names/URLs/numbers confirmed character for character
 Uncertainty: claims labelled observed / assumed / unknown

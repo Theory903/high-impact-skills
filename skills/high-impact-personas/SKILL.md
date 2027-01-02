@@ -110,6 +110,10 @@ endorsement.
 | high-impact-roles | Review findings must become owned responsibilities |
 | high-impact-one-person-business | A solo operator is wearing every hat reviewed |
 
+## Worked example (hypothetical)
+
+Input: review a fundraising pitch before sending it. Decision: seat three archetypes only — accelerator partner on retention, venture partner on market and moat, sceptical customer on switching — each citing evidence or naming gaps, ending with a flip condition and blind spot; owner records the call. Bad: ten voices in costumes reaching bland consensus. Output shape: decision and owner, panel rationale, per-persona verdict and challenge, disagreements weighed by evidence, owner decision, next proof.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

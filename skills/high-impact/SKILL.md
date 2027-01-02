@@ -285,6 +285,10 @@ wrong send, runaway spend, data harm): stop harm, preserve evidence,
 notify owner, then diagnose. Memory items (never waived): approval gates,
 evidence gate, anti-rework, checker ≠ builder, least privilege.
 
+## Worked example (hypothetical)
+
+Input: "Build an AI agent to chase late invoices, launch next week." Decision: classify build/serve; customer unnamed, outcome unmeasured, client contact and spend are irreversible, so no coding lead yet — grill first, with `startup`/`distribution` support only if a named pilot emerges. Bad: assign `ai-coding` and start building. Output shape: type, customer, outcome, reversibility, evidence, one lead plus bounded support, gates, kill criteria, next action.
+
 ## Reel-refined routing rules
 
 - **Install-count anti-pattern:** never install skills by count (50 at once) or stack conflicting taste packs; pick by job, one at a time, audited.

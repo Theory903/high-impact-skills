@@ -55,6 +55,10 @@ Name the commitment under review, what it costs if wrong, and how reversible it 
 | high-impact-finance-cs | Corporate validity, approvals, or diligence gaps are in question |
 | high-impact-marketing-hardcore | Funnel or campaign economics carry the downside |
 
+## Worked example (hypothetical)
+
+Input: sign a two-year exclusive reseller deal for a large upfront payment. Decision: pre-mortem finds the credible failure is channel lock-in while direct demand grows; downside case prices lost margin and exit cost, so shrink to a one-year non-exclusive test with performance clauses and a dated kill trigger. Bad: accept because the upfront cash solves this quarter. Output shape: verdict, commitment and reversibility, pre-mortem, downside/base/upside, bear case, kill criteria, cheapest protections, next step.
+
 ## Output format
 
 ```text

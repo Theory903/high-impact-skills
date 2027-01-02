@@ -48,6 +48,10 @@ Read the constraints before choosing anything: input size and shape, time and me
 | high-impact-codebase-refactor | Restructuring code without changing behaviour |
 | high-impact-security | Adversarial input is an attack surface, not just a test case |
 
+## Worked example (hypothetical)
+
+Input: deduplication over two million events is the hot path and timing out. Decision: profile before optimising; the hotspot is repeated hashing of large payloads, so hash once, keep a brute-force oracle in tests, and prove equivalence with property tests over duplicates, empties, and adversarial ordering. Bad: micro-tune loops by guesswork. Output shape: constraints and target complexity, approach with invariants, correctness coverage, profiled before/after, memory behaviour, not-run regimes, risks.
+
 ## Output format
 
 ```text

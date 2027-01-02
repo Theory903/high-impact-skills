@@ -106,6 +106,10 @@ Claims need your numbers or labelled public evidence; creator-reported ROAS is m
 | high-impact-templates | Proven pattern graduates into a template |
 | high-impact-grounding | Pattern claims entering a report/pitch |
 
+## Worked example (hypothetical)
+
+Input: buyers keep saying "too expensive" in sales calls. Decision: log instances with date, context, and outcome; check the base rate of price objections in won deals too, then predict — if price is the real blocker, a smaller paid pilot converts; if not, objections move to timing. Bad: cut price on impression. Output shape: stream and decision, patterns with instance counts and base rates, mechanism, prediction, counter-evidence, index updates, review date.
+
 ## Output format
 
 ```text

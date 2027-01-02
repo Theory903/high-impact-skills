@@ -49,6 +49,10 @@ Decide what beats the baseline, and by how much, before training anything. Defin
 | high-impact-backend-scaling | Serving throughput or latency is the constraint |
 | high-impact-security | Training data or model access carries exposure risk |
 
+## Worked example (hypothetical)
+
+Input: churn model reports excellent accuracy in notebooks. Decision: suspect leakage — a feature encodes post-churn contact; rebuild splits by time, beat a simple baseline on held-out data, report per-slice results, and cap GPU spend before any registry promotion. Bad: tune hyperparameters on the leaked split. Output shape: ship decision and threshold, baseline, data lineage and leakage checks, tracked experiments, cost versus cap, slice table, serving and drift plan.
+
 ## Output format
 
 ```text

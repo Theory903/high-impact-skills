@@ -7,7 +7,9 @@ description: Reference-first pattern finding for every role and skill — before
 
 Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
 [output-formats](../../shared/output-formats.md) ·
-[reference-sources](../../shared/reference-sources.md). Research = "what is true?"; reference =
+[reference-sources](../../shared/reference-sources.md) ·
+[source-of-truth](../../shared/source-of-truth.md) (canonical hierarchy + enforcement gate).
+Research = "what is true?"; reference =
 "what pattern fits my forces?" Borrow the shape, never text/code/assets without licence.
 
 ## First decision
@@ -20,9 +22,11 @@ search.
 
 1. **Frame it.** "How do teams like mine handle X under forces F?" Forces first; they filter every
    candidate.
-2. **Source hierarchy:** official docs/standards; papers/preprints with method; pattern
-   catalogues/reference architectures; reputable practice blogs with production detail; vendor
-   material (labelled); forums/social only as leads. Per-domain starts:
+2. **Source hierarchy** ([source-of-truth](../../shared/source-of-truth.md)): primary/official
+   docs & standards; peer-reviewed/academic (preprints labelled, not peer-reviewed); canonical
+   books/pattern catalogues/reference architectures; reputable practitioner writing with
+   production detail (vendor material labelled, incentive shown); blogs/forums/social only as
+   leads. Official docs first for APIs/laws/prices. Per-domain starts:
    [reference-sources](../../shared/reference-sources.md).
 3. **Recency/version.** Record date, version, current-tooling fit. Fast areas (AI frameworks, APIs,
    tax/company law) expire in months; flag undatable guidance.
@@ -37,6 +41,13 @@ search.
 8. **Flag stale/conflicting guidance:** show both, weigh tier/recency/production evidence, state
    which you follow and what would change it.
 9. **Stop at saturation or deadline** (step-1 budget); state which.
+10. **Enforcement:** label borrowed claims verified / plausible / unproven; never invent
+    citations, DOIs, quotes, page numbers, or editions; volatile facts (API/law/price/version)
+    re-verified live and dated; thin/contested guidance and counter-evidence (documented
+    failures) shown, with what would change the choice. High stakes + pattern resting on
+    blogs/social, vendor-only, or no source = stop: grill the forces/owner or bring in
+    high-impact-grounding to audit citations; adopt only as plausible/unproven + spike, never
+    as proven.
 
 ## Per-role reference map
 
@@ -108,6 +119,7 @@ Always one failure-first query; success-only results = marketing.
 - Licence/attribution checked for anything reused.
 - One failure-first search run and its findings addressed.
 - Borrowed claims cited; inference and untested parts labelled.
+- Citations verified to exist and support their claims (checker ≠ author where stakes are high); strength labelled per claim.
 - Decision record written with a revisit trigger.
 
 ## Bring in support
@@ -121,6 +133,10 @@ Always one failure-first query; success-only results = marketing.
 | high-impact-grilling | Forces or outcome are contested or unmeasurable |
 | high-impact-unique-algorithm | Deliberately diverging from the standard pattern |
 
+## Worked example (hypothetical)
+
+Input: design idempotent payment retries from scratch. Decision: search official docs and standards first, compare two or three proven patterns on forces — duplicate delivery, ordering, audit — adapt the winner to local constraints, and spike the smallest kill-test before committing. Bad: invent a retry scheme, or copy a blog recipe unchecked. Output shape: pattern chosen and adaptation, problem and forces, candidates compared with dated sources, anti-pattern check, spike result, citations, next step.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):
@@ -128,7 +144,7 @@ Default ([output-formats](../../shared/output-formats.md)):
 ```text
 Decision: pattern chosen (adapted how), in one or two sentences
 Problem + forces: what must hold, constraints that filter patterns
-Candidates compared: pattern | source (tier, date) | fit to forces | cost/risk
+Candidates compared: pattern | source (tier, date) | strength | fit to forces | cost/risk
 Anti-pattern + failure check: known failure shapes tested, result
 Adaptation: what changes for our context; licence/attribution notes
 Stale/conflicting guidance: flagged, and how weighed

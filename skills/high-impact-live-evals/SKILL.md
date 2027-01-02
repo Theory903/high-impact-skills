@@ -100,6 +100,10 @@ Next: single change to test, or gate to tighten
 - Confirm blinding held (no labels, randomised order logged), no golden case leaked into prompts or tuning, and sampled data was redacted before it reached any judge or store.
 - State what the eval cannot see: uncovered segments, untested failure modes, judge agreement limits. An eval with no stated blind spot is being oversold.
 
+## Worked example (hypothetical)
+
+Input: support-agent replies "feel worse" after a prompt change. Decision: freeze a golden set from real tickets, score old and new blind with anchored rubric dimensions, keep grounding as a veto, calibrate the judge against two human scorers, and ship only if the regression gate passes. Bad: compare a few hand-picked chats and average scores. Output shape: decision first, veto failures before averages, scores tied to evidence, judge method and human agreement, one named next change.
+
 ## Output format
 
 Use the eval report format above: decision first, veto failures before averages, every score tied to evidence, judge method and human agreement stated, and one named next change — never a bare score with no decision attached.

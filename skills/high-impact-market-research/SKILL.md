@@ -50,6 +50,10 @@ Name the decision the research must settle — build or not, enter which segment
 | high-impact-grilling | The segment or problem definition itself may be wrong |
 | high-impact-grounding | A finished sizing or pitch deck needs claims audited |
 
+## Worked example (hypothetical)
+
+Input: "The market is huge, so build for all freelancers." Decision: size bottom-up instead — reachable accounts in one segment times realistic ACV, with sources and a range — then test willingness to pay behaviourally with a paid pilot before treating survey enthusiasm as demand. Bad: cite a top-down headline number. Output shape: verdict with confidence, sizing inputs and range, ranked segments, competitor teardown including do-nothing, willingness-to-pay evidence, unknowns, cheapest killing experiment.
+
 ## Output format
 
 ```text

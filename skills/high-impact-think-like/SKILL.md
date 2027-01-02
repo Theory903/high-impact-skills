@@ -117,6 +117,10 @@ In order:
 | high-impact-unique-algorithm | The surviving mechanism must diverge from competitors |
 | high-impact-grilling | The problem is unformed and the user must be interrogated first |
 
+## Worked example (hypothetical)
+
+Input: support queues keep growing despite adding agents. Decision: restate simply — arrivals versus completions — name the invariant that backlog grows whenever arrivals exceed completions, test extremes, and rebuild the easy solution: cut arrival causes or raise completion quality, not headcount alone. Bad: borrow a famous thinker's voice as authority. Output shape: mind chosen and blind spot, simple restatement, invariant, thought experiment, easy candidate, hard test, rebuilt solution with limits.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

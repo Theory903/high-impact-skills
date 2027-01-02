@@ -47,6 +47,10 @@ Classify the claim before touching data: descriptive (what happened), predictive
 | high-impact-grilling | The decision premise itself needs interrogating first |
 | high-impact-backend-scaling | Instrumentation or event volume limits the data |
 
+## Worked example (hypothetical)
+
+Input: "Users who got the onboarding email activate more, so email causes activation; scale it." Decision: claim is causal but assignment was self-selected — motivated users opened mail; check balance and pre-trends, then run a randomised holdout sized from baseline variance before scaling, reporting the interval, not a point. Bad: compare openers with non-openers and quote the gap. Output shape: claim type, headline with interval, design and assumptions, data checks, sensitivity, rival explanation, decision.
+
 ## Output format
 
 ```text

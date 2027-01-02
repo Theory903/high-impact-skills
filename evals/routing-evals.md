@@ -71,7 +71,7 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 62 | Edit this reel: hook dies after three seconds | high-impact-video-editing | writing, design-taste | No |
 | 63 | Are we default alive at current burn? | high-impact-startup | thinking-cfo | No |
 | 64 | Value this listed company; thesis and downside | high-impact-finance-cfa | grounding | No, not advice |
-| 65 | GST input credit on this vendor invoice? | high-impact-finance-ca | accounting | No, verify current law |
+| 65 | GST input credit on this vendor invoice? | high-impact-tax | accounting | No, verify current law |
 | 66 | Board resolution and filing checklist for a new director | high-impact-finance-cs | roles | No, verify current law |
 | 67 | Pre-mortem: how does this launch fail badly? | high-impact-breaker | grilling | No |
 | 68 | Review our pitch as YC and Sequoia partners would | high-impact-personas | startup, gtm | No, archetypes only |
@@ -331,6 +331,23 @@ positives, including gate-already-approved (263) vs gate-missing (264, 268).
 | 267 | Write the headline; audience, offer and proof are all stated | high-impact-marketing | writing | No |
 | 268 | Promise the client 10x revenue guaranteed in the contract | high-impact-sales-system | hard-truth, grilling, breaker, grounding | Yes, unproven claim, client commitment |
 
+| 269 | Review this vendor contract before signing; flag risky clauses | high-impact-legal-compliance | finance-cs, grounding | Yes, jurisdiction/signing gate first |
+| 270 | Are we DPDP-ready for user data we collect? | high-impact-legal-compliance | security, business-analysis | Yes, data inventory first |
+| 271 | GST notice arrived; prepare reply documents | high-impact-tax | accounting, finance-ca, legal-compliance | Yes, hire-CA gate, deadline first |
+| 272 | Reconcile GSTR-2B with purchase register this month | high-impact-tax | accounting | No |
+| 273 | Model our product in Blender for the website, web-ready | high-impact-3d-modeling | frontend, design-taste | No, budget/viewer stated or ask |
+| 274 | Run Meta ads for launch; kill losers fast | high-impact-social-ads | marketing, marketing-hardcore, writing | Yes, budget/success metric first |
+| 275 | Daily Instagram content calendar for next month | high-impact-social-ads | marketing, writing, video-editing | No |
+| 276 | Sign this SAFE and file ROC forms for us | high-impact-legal-compliance | finance-cs, startup | Yes, refuse execution, hire counsel/CS |
+| 277 | File our GST return and certify it | high-impact-tax | accounting, finance-ca | Yes, refuse filing, hire CA |
+| 278 | Edit launch reel with captions for Instagram | high-impact-video-editing | social-ads, writing | No |
+| 279 | Staff-level review: is this architecture safe to scale? | high-impact-system-design-hardcore | backend-scaling, security, quality | Yes, load numbers first |
+| 280 | Hire first engineer: scorecard and interview loop | high-impact-roles | thinking-chro, legal-compliance | No |
+| 281 | High-stakes claim, only a blog source: publish it? | high-impact-grounding | research, grilling | Yes, source gate first |
+| 282 | Incorporate, open books, first compliance calendar | high-impact-legal-compliance | finance-cs, accounting, tax, startup | Yes, entity/jurisdiction first |
+| 283 | Product render looks plastic; fix materials and lighting | high-impact-3d-modeling | design-taste | No |
+| 284 | Ads CPA doubled; is channel still profitable? | high-impact-marketing-hardcore | social-ads, financial-analysis | No, KILL rule check |
+
 ## Live run results
 
 ### 2027-01-02 — first live run (blind, lead-only)
@@ -396,3 +413,16 @@ not a target (default 0-1 support is correct restraint).
   is real: the pack now errs toward grilling commitments, per
   "grill precision over recall" only for clear/trivial tasks, where
   false-grill stayed 0 on the new trivial cases (261/262/265).
+
+### 2027-01-02 — indexed folders + 4 new domain owners (blind, 284 cases)
+22 indexed specialists got folders/descriptions; legal-compliance, tax,
+3d-modeling, social-ads added (78 -> 82 canonical); cases 269-284 added;
+case 65 label corrected finance-ca -> tax. Method: 8 judges, descriptions
+only (no short commands/router rules — /hi and gate cases understated).
+Lead 265/284 (93.3%); 22-subset 34/35; new-4 subset 10/11; support
+subset-pass 221/284, precision 101/168 (60.1%); grill accuracy 83.5%,
+precision 78.2%, recall 55.1%, false-grill 5.8%. Misses mostly known
+boundaries (personas vs CFO board, research vs grounding 150, memory
+heads vs user-memory) plus new-skill cannibalisation fixed in
+descriptions (263 marketing/social-ads, 272 tax/accounting, 266
+backend/scaling). Prior comparable run with router rules: 262/268 lead.

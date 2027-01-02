@@ -1,6 +1,6 @@
 ---
 name: high-impact-finance-ca
-description: CA-tradition accounting and tax discipline for India — Ind AS versus AS applicability, books and reconciliations, GST concepts (input tax credit, place of supply), TDS/TCS concepts, audit evidence, materiality and internal controls, tax-planning boundaries, compliance-calendar discipline, and documentation for notices. Use when organising Indian accounts, preparing for audit, or mapping a compliance obligation before acting on it. Not for routine bookkeeping/journal entries, use high-impact-accounting; not for valuing securities or portfolios, use high-impact-finance-cfa; not for company-law meetings, registers, or governance, use high-impact-finance-cs; not for generic operating analysis, use high-impact-financial-analysis; not for marketing spend economics, use high-impact-marketing-hardcore. General information only — not tax advice, not accounting advice for a specific entity, and not legal advice.
+description: CA-tradition accounting and tax discipline for India — Ind AS versus AS applicability, books and reconciliations, GST concepts (input tax credit, place of supply), TDS/TCS concepts, audit evidence, materiality and internal controls, tax-planning boundaries, compliance-calendar discipline, and documentation for notices. Use when organising Indian accounts, preparing for audit, or mapping a compliance obligation before acting on it. Not for routine bookkeeping/journal entries, use high-impact-accounting; not for valuing securities or portfolios, use high-impact-finance-cfa; not for company-law meetings, registers, or governance, use high-impact-finance-cs; not for generic operating analysis, use high-impact-financial-analysis; not for marketing spend economics, use high-impact-marketing-hardcore; not for return-by-return tax filing preparation, use high-impact-tax; not for contracts or general legal compliance, use high-impact-legal-compliance. General information only — not tax advice, not accounting advice for a specific entity, and not legal advice.
 ---
 
 # High-Impact Finance — CA Tradition (India)
@@ -89,6 +89,49 @@ Identify the entity, period, and obligation: preparing books, closing accounts, 
 | high-impact-financial-analysis | Management reporting and operating decisions use the numbers |
 | high-impact-breaker | Controls, fraud risk, or a tax position needs red-teaming |
 | high-impact-security | Financial data access, segregation, or system controls are in scope |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): statute/notification
+text and portal records outrank every commentary below. Official: MCA
+(Ind AS/AS applicability notifications, company filings), ICAI (accounting
+standards and Standards on Auditing guidance), CBIC and the GST portal
+(GST law, notifications, returns, credit data), Income Tax Department and its
+e-filing/TRACES portals (direct tax, TDS/TCS records), India Code/e-Gazette for
+authoritative Act and notification text. Books (editioned — check current
+edition and Finance Act coverage before relying): V.S. Datey, *GST Ready
+Reckoner* (Taxmann) — GST provision/case-law reference; Vinod K. Singhania and
+Monica Singhania, *Students' Guide to Income Tax including GST* (Taxmann) —
+direct-tax structure. Commentary explains; it never proves a current rate,
+threshold or due date. No academic source substitutes for the statute here.
+
+## Top 1% vs average
+
+Average copies last year's file, rates and treatments forward and forces
+returns to balance; top 1% re-settles applicability from entity facts and
+current notifications each period, traces every return figure ledger-to-source,
+ages unreconciled items publicly, and documents positions contemporaneously so
+a notice is answered from records, not reconstructed. Average treats GST as a
+rate; top 1% manages the credit chain and supplier-reporting mismatches.
+
+## Hire-a-licensed-human gate
+
+Stop and engage a qualified chartered accountant (plus counsel where a legal
+question is embedded) before: filing/signing/certifying anything; an audit or
+assurance opinion; replying to a notice, summons or audit query; taking an
+aggressive or untested tax position; restructuring or transaction tax sign-off.
+This skill's deliverable at that point is a traceable preparation pack —
+facts, reconciliations, provision map, open items — never the opinion itself.
+
+## Staff-level review checklist
+
+- [ ] Framework applicability re-derived from current MCA criteria, not assumed.
+- [ ] Bank/receivables/payables/inventory/statutory ledgers reconciled, ageing shown.
+- [ ] GST credit conditions and supplier-reporting match checked; TDS/TCS mapped
+  payment-type by payment-type from official sources, dated.
+- [ ] Materiality basis documented; control override paths walked, not admired.
+- [ ] Every rate/threshold/due date carries official source + accessed date or
+  an explicit unverified label. Any gap = hold, do not file around it.
 
 ## Output format
 

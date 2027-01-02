@@ -1,76 +1,82 @@
 ---
 name: high-impact-frontend
-description: "Deliver a complete web feature spanning routes, UI, state and API integration. Use for full frontend builds, full-stack vertical slices and multi-page frontend refactors. Prefer a focused specialist for isolated framework selection, cache bugs, component work or profiling. Not for a single component (use high-impact-frontend-ui); a single cache bug (use high-impact-frontend-state)."
+description: Deliver a complete web page or feature end to end — routes, UI wiring, client state, API integration, and acceptance from entry click to saved data. Use for "build this page/feature", vertical slices, and multi-page frontend refactors where the web interface is the whole outcome. Not for a single component or dialog focus trap (high-impact-frontend-ui), a stale-data/cache bug alone (high-impact-frontend-state), SSR vs CSR or structure choices (high-impact-frontend-architecture), a measured 6s page (high-impact-frontend-performance), onboarding-flow/journey design (high-impact-ux-design), or a change crossing database, workers, and UI (high-impact-coding leads).
 ---
 
 # High-Impact Frontend
 
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · [anti-rework](../../shared/anti-rework.md) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md). Neighbours: [frontend-ui](../high-impact-frontend-ui/SKILL.md) · [frontend-state](../high-impact-frontend-state/SKILL.md) · [frontend-architecture](../high-impact-frontend-architecture/SKILL.md) · [frontend-performance](../high-impact-frontend-performance/SKILL.md) · [ux-design](../high-impact-ux-design/SKILL.md).
+
 ## First decision
-Choose the most consequential user action and verify it from entry through persistence. For a prototype request keep simulation explicit. For integrated delivery locate the live contract before building behavior. See [End-to-end acceptance for a web feature](references/decision-guide.md) for edge cases and worked examples.
 
-## Think it through
-Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
-
-1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
-2. **Evidence.** Look at the real running app, user journey and API response before forming a view. Know which parts you saw and which you assume.
-3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
-4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
-5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
-
-**What the request may hide:** "Build this page" means someone must complete a task. Find the action that matters and what happens when it fails.
-
-**Shortest path here:** Get one real journey working from click to saved data, then widen it. Reuse the project's components, client and patterns before adding any.
-
-Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
-
-- **Junior, is it right?** The page works with real data on phone and desktop, with loading, empty and error states.
-- **Senior, will it hold?** Slow or failed requests, permissions, back and refresh, double submit, keyboard use and long content.
-- **Staff, is it the right thing?** Does this need a new page at all? Is the contract right for both sides, and does this leave one way of doing things or two?
-
-## Bring in support
-This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
-
-| Support | Call it when |
-|---|---|
-| `high-impact-frontend-state` | Data is stale, racing or cached wrongly |
-| `high-impact-frontend-ui` | Component, layout or accessibility work dominates |
-| `high-impact-frontend-performance` | A page is slow or needs browser release checks |
-| `high-impact-backend` | The API contract is missing or wrong |
-| `high-impact-ux-design` | The journey itself is unclear |
-
-Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+Name the most consequential user action and prove it from entry through persistence: who acts, on what data, what success looks like, what failure must not lose. "Build this page" hides a task someone must complete; find that task first. If the request is a prototype, keep simulation explicit and labelled. If it is integrated delivery, locate the live API contract before building behaviour — a page wired to an imagined contract is rework scheduled in advance. If the real problem turns out to be one component, one cache, one rendering choice, or the journey itself, hand the lead to that specialist instead of absorbing it.
 
 ## Working rules
-Deliver actual working UI and API behavior, not just a pretty mock, fabricated data, lint pass or scaffold. Optimize total product complexity: correctness, accessibility, user experience, maintainability, latency, bundle/runtime cost and deployment. Follow user design/assets and project instructions. Respect existing stack unless evidence justifies controlled migration. Use current maintained compatible versions, not automatically latest; verify official documentation, support policies, license and integration compatibility for actual library decisions.
 
-## Scope and specialist routing
+### Scope the slice before coding
 
-Read project instructions, lockfile, runtime and framework configuration, route and feature trees, API contracts, component library, data flows, tests and deployment. Identify current ownership and real requirement. For focused tasks load only applicable specialist names; find them in installed skill catalog or personal skills checkout by frontmatter. Do not assume calling a skill spawns an agent.
+- Inspect before asking: project instructions, lockfile, framework/runtime config, route and feature trees, API contracts, component library, existing data flows, tests, deployment. Reuse the stack, package manager, tokens, and patterns already present; a new tool needs evidence, not preference.
+- Write the slice in one line: route(s), actor, action, data read/written, states (loading, empty, error, permission, partial failure), and the acceptance check. Anything outside that line is a non-goal until agreed.
+- Ask only when a missing fact changes architecture, contract, security, cost, or an irreversible choice (public SEO vs authenticated app, offline need, tenant rules, no API contract). Present a recommended default with trade-offs. For reversible styling or local component choices, pick the sensible native default, state the assumption, and build.
+- Trace the full path once: UI action → state/schema → authenticated request → backend validation and tenant policy → persistence or async side effect → response/event → UI cache, error, and recovery. Authorisation is authoritative on the backend, never in the UI; client validation improves experience, it does not substitute for server validation.
+- Keep one canonical contract where generation exists (e.g. a generated client from a versioned schema). Hand-duplicated transport types and validation rules drift; drift becomes the bug report.
 
-| Task | Specialist |
+### Build the thinnest complete journey
+
+- Get one real journey working click-to-saved-data first, then widen. Prefer native HTML/CSS/JS and framework primitives, existing components and client, feature-owned files, typed props, and pure derived data before adding abstractions.
+- Every visible action must work: navigation, validation, retry/cancel, double-submit protection, back/refresh behaviour, permission denial, and recovery that preserves user intent. Mocks belong only in clearly designated tests or demo fixtures, never passed off as integrated behaviour.
+- Respect the existing stack unless evidence justifies a controlled migration; use current maintained compatible versions, not automatically the latest. Verify official docs, support, licence, and compatibility for any library actually adopted.
+- Optimise total complexity — correctness, accessibility, experience, maintainability, latency, bundle cost, deployment — not the prettiest single file. Delete duplicate logic, unstable effects, wrappers, and stale paths you touch; leave one way of doing a thing, not two.
+- For repo-wide requests, inventory routes/components/features/hooks/stores/APIs/styles/tests in scope and track reviewed-clean / fixed-verified / blocked. Formatting is not semantic coverage.
+
+### Failure modes
+
+- **Pretty mock shipped as product:** fabricated data, inert buttons, client-only permission checks. Fix: real endpoint or an explicit prototype label, checked in the browser.
+- **Happy-path only:** slow/failed requests, expired session, long content, and double submit untested. Fix: the senior pass below is part of done, not polish.
+- **Two contracts:** UI types copied by hand from the API and already diverged. Fix: generate, or delete one copy and validate at the boundary.
+- **Scope swallowing:** absorbing a state bug, a redesign, and a migration into "the page". Fix: name the specialist slice, hand it over, keep this lead on the journey.
+
+### Worked example
+
+Input: "Build the invoices page." Decision: consequential action is not viewing a list, it is marking an invoice paid without double-charging or losing the action on failure; contract checked first (existing endpoint, idempotency key supported), slice = list + detail + mark-paid, non-goals = editing and exports. Bad: polished table on mock data, button that toasts "Done". Good: real data, pending state on the row only, failed request keeps the invoice unpaid with retry, refresh shows server truth. Output shape: journey + states delivered, contract used, browser checks run, what is still mock or unverified.
+
+## Gates
+
+- Approval before: new framework/library or paid tooling, contract changes other teams depend on, migration, publish/deploy, or anything irreversible.
+- No "done" claim without the journey exercised against real data (or an explicitly labelled fixture) and the failure states above.
+- Stop and re-scope if the API contract is missing or contradicts the brief; building on a guessed contract needs the owner's explicit sign-off.
+
+## Verification
+
+- Junior: page works with real data on phone and desktop widths, with loading, empty, and error states.
+- Senior: slow/failed requests, permissions, back/refresh, double submit, keyboard-only completion, long content, zoom. Check on a real device or the closest available browser/viewport set; say which.
+- Staff: does this need a new page at all, is the contract right for both sides, does it leave one pattern or two?
+- Run configured lint/format/type/build/tests and relevant end-to-end checks on the final source; report actual results, skips, and inaccessible environments. No hidden failures, no fabricated claims.
+
+## Bring in support
+
+| Support skill | Call it when |
 |---|---|
-| Stack choice, page rendering, routing, module boundaries, BFF or micro-frontends | high-impact-frontend-architecture |
-| State, server cache, query keys, API clients, forms, auth integration, offline and real-time | high-impact-frontend-state |
-| Design system, components, CSS, responsiveness, tables, visual and accessibility | high-impact-frontend-ui |
-| Runtime performance, browser security, testing, SEO, observability and release | high-impact-frontend-performance |
-| Whole-repo semantic refactor | high-impact-codebase-refactor |
-| Branch simplification, contracts and DSA | high-impact-control-flow / high-impact-system-design |
-| Backend APIs, tenant auth, transactions and queues | high-impact-backend |
-| Final cross-stack typing, tests and quality | high-impact-quality |
+| [high-impact-frontend-ui](../high-impact-frontend-ui/SKILL.md) | Component, layout, or accessibility work dominates the slice |
+| [high-impact-frontend-state](../high-impact-frontend-state/SKILL.md) | Data is stale, racing, or cached wrongly |
+| [high-impact-frontend-architecture](../high-impact-frontend-architecture/SKILL.md) | Rendering mode, boundaries, or stack choice is the open question |
+| [high-impact-frontend-performance](../high-impact-frontend-performance/SKILL.md) | A page is measurably slow or needs a performance budget |
+| [high-impact-ux-design](../high-impact-ux-design/SKILL.md) | The journey or flow itself is unclear |
+| [high-impact-coding](../high-impact-coding/SKILL.md) | The change crosses database, workers, and UI — it leads, this supports |
+| [high-impact-backend](../high-impact-backend/SKILL.md) | The API contract is missing or wrong |
 
-Use [Frontend Problem Index](references/frontend-problem-index.md) for symptom-to-pattern matching. For full-stack, trace UI route/action → state/schema → authenticated request → backend validation/tenant policy → persistence/async side effects → response or event → UI cache, error and recovery. Keep business authorization authoritative in backend, not UI. Keep one canonical shared contract where appropriate (e.g. generated OpenAPI client from versioned backend schema); never manually duplicate transport types and drift-prone validation rules when generation is available. Client validation improves UX but never substitutes for backend validation.
+## Output format
 
-## Clarify or proceed
+Lead with the journey delivered and whether it is real or prototype. Then: slice and non-goals, contract used, states covered, verification actually run (devices/browsers, tests, failure cases), gates pending, remaining risk, next step with owner.
 
-1. Inspect existing project and user brief first; don't ask for information already inferable from sources. Reuse framework, package manager, deployment, component patterns and design tokens.
-2. Ask only if missing information materially changes architecture, contract, security, scope, costs or irreversible decisions. Present a short recommended default and alternatives with tradeoffs. Examples: public SEO vs authenticated SPA; supported browsers/mobile/offline; regulatory/tenant constraints; independent release needs/teams; hosting/runtime constraints; API contract not available; user's design/branding not inferable; migration or third-party paid tooling approval.
-3. For reversible styling, local component choices, familiar existing libraries or clear constraints, choose sensible native defaults, state assumptions briefly, implement. If blocked on one decision, continue independent work. Do not ask a menu of what to do next during active implementation.
-4. When truly greenfield, compare at most the viable candidates against explicit weighted criteria: requirements, team skill, ecosystem/maintenance, SSR/SEO, bundle/runtime, deploy/operations, accessibility and interoperability. Choose one with reasons and rejection criteria. Avoid automatic framework upgrades, multiple overlapping tools or switching proven code purely for preference.
+## Source map (verify live, cite in output)
 
-## Execution and definition of done
+Hierarchy and citation rules: [source-of-truth](../../shared/source-of-truth.md). Verify live before citing version, threshold, or API behaviour; name the source next to the decision it settles, not as a bibliography dump.
 
-- Define user journeys and acceptance cases; implement real data, navigation, actions, validation, empty/loading/error/permission/partial-failure states, retry/cancel semantics and responsive layouts. Use mocks only in clearly designated tests/demo fixtures and never pass them off as integrated behavior.
-- Prefer native HTML/CSS/JS and framework primitives before abstractions. Feature-owned files, typed props, pure derived data, well-scoped state and existing design system; eliminate duplicate logic, unstable effects, wrappers and stale paths. Use type-safe contracts and precise errors. Optimize actual bottlenecks not decorative file edits.
-- For repo-wide requests inventory all authored routes/components/features/hooks/stores/APIs/styles/tests/config in scope, track reviewed-clean/fixed-verified/blocked, work through safe findings with regression tests; formatting does not count as semantic coverage.
-- Validate user journeys in browser where available at relevant viewport sizes, keyboard and assistive semantics, real API integration, network failure, auth and route handling. Run configured lint/format/type/build/tests and appropriate E2E on final source; no hidden failures or fabricated claims. Assess performance with measurements as warranted.
-- Report stack decisions, concrete changes, actual verification, inaccessible environments and remaining risk. Do not publish/deploy without authorized scope.
+- Official/standards: MDN Web Docs (Mozilla) — FOR native HTML/CSS/JS semantics, browser support, and whether a platform primitive already does the job before adding a library. WHATWG HTML Living Standard — FOR element/form behaviour and parsing when MDN and a framework disagree. W3C WCAG 2.2 (Recommendation, Oct 2023) — FOR the accessibility acceptance bar (target AA unless the brief says otherwise). web.dev Core Web Vitals (Google) — FOR load/interaction/stability budgets on the delivered journey; re-check thresholds live. The chosen framework's own docs (e.g. React/Next.js) — FOR routing, data-fetching, and rendering APIs in the version actually installed, never from memory.
+- Books: Jeremy Keith, *Resilient Web Design* (2016) — FOR progressive-enhancement order: content and core task first, enhancement layered on. Heydon Pickering, *Inclusive Components* (2019) — FOR component patterns that stay operable by keyboard and assistive tech. Adam Silver, *Form Design Patterns* (2018) — FOR form structure, validation, and error recovery on the consequential action.
+- Academic/HCI: Jakob Nielsen & Rolf Molich, "Heuristic Evaluation of User Interfaces", ACM CHI 1990 — FOR a pre-ship heuristic pass when no user test is possible; label it inspection, not user evidence.
+
+## Top 1% vs average
+
+Average ships screens: happy path wired to assumed data, states invented later, accessibility and speed as a final audit. Top 1% ships a proven journey: live contract located before behaviour, one real click-to-saved path working first, loading/empty/error/permission/partial states designed with the slice, native semantics before ARIA or libraries, and acceptance evidence (devices, failure cases, double-submit, back/refresh) reported honestly — prototype vs real never blurred. The tell: average asks "does it render?"; top 1% asks "can the named user finish, recover, and trust what was saved?"

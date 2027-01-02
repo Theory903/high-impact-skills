@@ -1,6 +1,6 @@
 ---
 name: high-impact-thinking-cfo
-description: CFO thinking kit — cash-is-truth discipline, runway and burn, unit economics, budgeting and forecast variance, pricing and margin structure, fundraising and dilution trade-offs, controls, audit readiness, and scenario planning. Use for board-style review of whether a plan is fundable, survivable, and honestly costed. Not for investment, tax, or accounting treatment — this is not financial advice — use high-impact-finance-cfa or high-impact-finance-ca; not for role-play personas, use high-impact-personas; not for generic role definitions, use high-impact-roles; not for founder strategy end-to-end, use high-impact-startup; not for product prioritisation, use high-impact-product-management.
+description: CFO thinking kit — cash-is-truth discipline, runway and burn, unit economics, budgeting and forecast variance, pricing and margin structure, fundraising and dilution trade-offs, controls, audit readiness, and scenario planning. Use for board-style review of whether a plan is fundable, survivable, and honestly costed. Not for investment, tax, or accounting treatment — this is not financial advice — use high-impact-finance-cfa or high-impact-finance-ca; not for role-play personas, use high-impact-personas; not for generic role definitions, use high-impact-roles; not for founder strategy end-to-end, use high-impact-startup; not for product prioritisation, use high-impact-product-management; not for tax filing/planning execution, use high-impact-tax; not for contracts or legal compliance, use high-impact-legal-compliance.
 ---
 
 # High-Impact Thinking — CFO
@@ -112,6 +112,57 @@ optimistic in one direction, and commitments made outside approval.
 | high-impact-thinking-chro | Headcount plans drive burn, bands, or equity cost |
 | high-impact-startup | The question is founder strategy beyond finance |
 | high-impact-grilling | The plan's core financial assumption needs stress-testing |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): bank/ledger truth
+and signed commitments > models below > benchmarks. Standards: the applicable
+accounting framework (Ind AS/AS via high-impact-finance-ca) for reported
+numbers; COSO *Internal Control — Integrated Framework* for control design.
+Books: Richard Brealey, Stewart Myers, Franklin Allen and Alex Edmans,
+*Principles of Corporate Finance*, 14th ed. (McGraw Hill, 2022 — check
+current edition) — NPV, capital structure, working capital; Tim Koller,
+Marc Goedhart and David Wessels (McKinsey & Company), *Valuation:
+Measuring and Managing the Value of Companies*, 8th ed. (Wiley, 2025) —
+growth/returns/value-driver discipline; Karen Berman and Joe Knight with
+John Case, *Financial Intelligence: A Manager's Guide to Knowing What the
+Numbers Really Mean*, revised ed. (Harvard Business Review Press, 2013) —
+reading statements as cash stories. Papers: Michael C. Jensen and William
+H. Meckling, "Theory of the Firm: Managerial Behavior, Agency Costs and
+Ownership Structure", *Journal of Financial Economics* 3(4), 1976,
+pp. 305–360 — why approval limits and incentives are finance controls;
+Stewart C. Myers and Nicholas S. Majluf, "Corporate Financing and
+Investment Decisions When Firms Have Information That Investors Do Not
+Have", *Journal of Financial Economics* 13(2), 1984, pp. 187–221 — why
+raise timing/terms signal under asymmetric information. Theory
+prices choices; it never replaces reconciled cash.
+
+## Top 1% vs average
+
+Average presents a precise model on unreconciled cash and calls austerity or
+growth the strategy; top 1% reconciles profit to bank movement first, prices
+each commitment's cash shadow and downside trigger before approval, and tracks
+its own forecast bias by driver. Average CFO vetoes risk or waves it through;
+top 1% names the binding constraint and the pre-agreed response, then lets the
+owner decide with the cost visible.
+
+## Hire-a-licensed-human gate
+
+CFO thinking is not advice. Engage qualified humans before: audit/assurance
+opinions or external reporting sign-off (chartered accountant/auditor); tax
+positions or filings (CA/tax adviser, high-impact-tax/finance-ca); debt,
+guarantee, fundraising or equity documents (legal counsel); personal investment
+advice (licensed adviser). This skill prepares the cash truth, options and
+triggers; licensed humans own opinions, filings and signatures.
+
+## Staff-level review checklist
+
+- [ ] Cash/burn/runway tied to bank and ledger, dated; one-offs split from recurring.
+- [ ] Commitment register complete: who can commit, up to what, what is already signed.
+- [ ] Unit economics recomputed from raw inputs; realised price after discounts/refunds.
+- [ ] Forecast bias by driver vs last periods; variance split price/volume/mix/timing.
+- [ ] Downside/severe triggers pre-agreed with owners; working-capital absorption
+  per unit of growth shown. Precision without reconciliation = FAIL.
 
 ## Output format
 
