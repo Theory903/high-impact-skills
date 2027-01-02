@@ -4,7 +4,9 @@ description: >-
   Pressure-test a plan, feature, pilot, campaign, or business decision
   before committing to it. Use when the customer, outcome, or evidence is
   vague; when the work is expensive, public, or hard to reverse; or when a
-  solution has been assumed before the problem is stated. Asks one round
+  solution has been assumed before the problem is stated; unstated
+  trigger information (numbers, constraints, ICP, metric, consent,
+  rollback) counts as absent. Asks one round
   of frontier questions, each with a recommended answer, and ends with
   measurable stop rules. Not for: small reversible tasks with clear
   evidence, executing work that has already been decided, factual lookups,

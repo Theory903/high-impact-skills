@@ -3,7 +3,7 @@ name: high-impact-grilling
 source: ../skills/high-impact-grilling/SKILL.md
 ---
 # high-impact-grilling (compact; full wins)
-PURPOSE: pressure-test plan/feature/pilot/campaign/business decision pre-commit; 1 frontier round recommended answers, measurable stop rules. USE customer/outcome/evidence vague|expensive/public/hard-reverse|solution assumed before problem.
+PURPOSE: pressure-test plan/feature/pilot/campaign/business decision pre-commit; 1 frontier round recommended answers, measurable stop rules. USE customer/outcome/evidence vague|expensive/public/hard-reverse|solution assumed before problem; unstated trigger info (numbers|constraints|ICP|metric|consent|rollback)=absent.
 NOT-FOR: small reversible clear evidence, executing decided work, factual lookups, interrogating outside decision.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates, anti-rework (../shared/); reuse/MVP high-impact-lazy-smart.
 STANCE: customers>building, proof>claims, G/APPR before irreversible. Grill plan, never person.

@@ -78,7 +78,7 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 
 | Skill | One-line purpose | Tendency | Chains |
 |---|---|---|---|
-| high-impact-coding † | Writing and changing code day to day | Lead | 2, 8 |
+| high-impact-coding † | Writing/changing code day to day; lead when a change crosses layers (DB to UI), else narrowest specialist | Lead | 2, 8 |
 | high-impact-codebase-refactor † | Restructuring existing code without changing behaviour; removing duplication across services | Lead | 2 (when fault is structural) |
 | high-impact-control-flow † | Untangling branching, state, and execution paths | Support | 2 |
 | high-impact-backend † | APIs, services, data access, server-side logic (not idempotency/reconciliation under load — backend-scaling) | Lead | 1, 3, 6, 8 |
@@ -164,7 +164,7 @@ adviser, or a practising company secretary where the law requires one.
 
 | Skill | One-line purpose | Tendency | Chains |
 |---|---|---|---|
-| high-impact-writing † | Clear docs, posts, proposals, explanations, short-form edits, client-email craft and send decision | Support | 4, 5, 7, 8, 14, 16 |
+| high-impact-writing † | Clear docs, posts, proposals, explanations, short-form edits, client-email craft and send decision; campaign headline/copy leads with marketing, writing supports | Support | 4, 5, 7, 8, 14, 16 |
 | [high-impact-video-editing](skills/high-impact-video-editing/SKILL.md) | Edit for retention and clarity: hook, pacing, captions, exports | Lead | 16 (launch assets) |
 
 ## C-suite thinking kits

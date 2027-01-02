@@ -179,6 +179,20 @@ Grilling is skipped — explicitly, with the reason noted — when the task is
 small, reversible, and already evidenced (a reproduced bug, a scoped
 chore, a draft). Do not grill to delay; do not skip grilling to please.
 
+Trigger information not stated in the request counts as absent, never as
+satisfied: no load numbers, constraints, ICP, segment, budget, success
+metric, capacity, consent, or rollback plan named means grill first.
+Strategy, GTM/pricing, market-sizing, org-design, architecture-at-scale,
+pilot, and parallel-agent requests therefore grill by default unless the
+request itself states the constraints/numbers. A missing approval gate
+on spend/publish/client commitment/send is a grill; a gate already
+approved is proceed. Refusals, safety audits, retrospectives, style
+exercises, and hard-truth challenges are not grills — decide and act.
+Analysis/diagnosis inside a named seat or domain with a stated scope
+(runway forecast, capacity plan, compensation bands, market teardown
+with segment named) is work, not a commitment: proceed; grill only the
+commitment/choice that follows from it.
+
 ## 4b. Anti-rework gate (standing)
 
 Cut all rework, always. Before consequential work starts, run the

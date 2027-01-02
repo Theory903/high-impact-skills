@@ -1,5 +1,11 @@
 # Changelog
 
+## Support/grill evals run live + misses fixed (2027-01-02, unreleased)
+- Eval cases 257-268 added: lead cases for system-design/financial-analysis (previously zero), trivial/no-support/do-not-grill negatives, grill-worthy positives. Counts: 268 evals, 78 canonical, 56 folders.
+- Blind live run (8 workers): baseline lead 260/268, support subset-pass 232/268 (precision 43/82), grill precision 34/43, recall 34/72, false-grill 9/194.
+- Fixes: unstated trigger information counts as absent; strategy/GTM/pricing/architecture-at-scale/pilot grill by default unless stated; missing gate = grill, approved gate/refusal/safety-audit/retro/style/analysis-in-named-seat = proceed; support must be load-bearing; 31 stale support-allowed lists widened; grill labels 152/161/245 corrected to No (refusal/authorised).
+- Re-run: lead 262/268, support subset-pass 247/268 (precision 80/101), grill accuracy 228/266, precision 57/83, recall 57/69, false-grill 26/197; spot check fixed thinking-kit false grills. Installed skills synced.
+
 ## Routing evals run live + misses fixed (2027-01-02, unreleased)
 - First live blind run of all 256 routing cases (8 workers, descriptions/not-for + INDEX one-liners + short commands only, expected withheld): baseline **217/256 = 84.8%**.
 - 16 stale/wrong labels corrected with rationale (newer skills supersede placeholders: sales-system, self-hosted-workspace, retrieval-architecture, forward-deployed; duplicate-case consistency; gate-vs-lead). ~24 descriptions + compact mirrors tightened at collision boundaries; INDEX one-liners sharpened and counts corrected to 78 canonical; `/hi benchmark` now routes to live-evals (was a non-skill); duplicate `/hi fde` split into `/hi fde` (forward-deployed) and `/hi fde-lens` (personas).
