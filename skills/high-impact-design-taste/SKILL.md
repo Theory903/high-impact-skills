@@ -102,3 +102,14 @@ Audit/decision format: lead with the ranked design job and the verdict, then fin
 - **One taste skill, not seven.** Stack: one taste/redline skill + DESIGN.md (project taste file) + one component system + one motion library + screenshot-and-critique loop. Extra taste repos create aesthetic conflict and perf/a11y cost.
 - Justified-different beats different: replacement ideas cite a project-specific detail (see antialgorithm).
 - **Palette sampled from source, not invented (reel 44).** When a page is built around film, photography, or a product, sample colours from the source frames/assets themselves and interpolate background/text contrast per scene; an invented palette beside real imagery reads as a sticker, a sampled one reads as one world. Record the sampled values in DESIGN.md so they survive the session.
+- **Translate adjectives into directives before building (reel 46).** "Premium/modern/clean" tells a model nothing — it returns the average (purple gradient, emoji, three cards). Convert every taste adjective into named system terms with values in DESIGN.md first:
+
+  | Adjective | Directives to specify |
+  |---|---|
+  | Premium | Visual hierarchy (one focal point), 12-column grid, explicit type scale, one accent colour, generous whitespace |
+  | Modern | Current platform patterns, restrained radius/shadow, system type or one grotesque, dark/light decided deliberately |
+  | Clean | Fewer elements, alignment grid visible in spacing rhythm, limited palette/typefaces, no decorative gradients |
+  | Bold | Scale contrast, one saturated accent, oversized type — not more colours or effects |
+  | Playful | Rounded radii, springy micro-interactions, illustration voice — with hierarchy intact |
+
+  No adjective ships untranslated: if a directive cannot be checked in a screenshot, it is not yet a directive.
