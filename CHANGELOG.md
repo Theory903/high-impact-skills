@@ -1,5 +1,10 @@
 # Changelog
 
+## Missing reel skills added (2027-01-02, unreleased)
+- Five genuinely missing reel-derived skills created as original best versions (+ compact, short commands, evals 247-256, router collision rules, INDEX/README): self-hosted-workspace (item 29), retrieval-architecture (item 28), forward-deployed (item 35), workflow-automation (n8n/agent-department reels), sales-system (items 39/32, ethical).
+- Evaluated, not duplicated: video-studio (video-editing covers toolchain/programmatic), GTM system (gtm), first-100 (distribution), security layers (security), Search Console harvest (seo), company brain (memory-heads + agent-orchestration), one-person agent business (exists).
+- Counts: 78 canonical = 1 router + 77 specialists; 56 v2 folders; 256 routing evals.
+
 ## Power audit + standing reels loop (2027-01-02, unreleased)
 - Weakest skills strengthened with failure-mode taxonomies, worked examples, pass/fail checklists, labelled starting-point thresholds and anti-patterns (+ compact): rag-evals (518→1,346 words), security (569→1,316), research (601→1,272), system-design-hardcore (691→1,461).
 - C-suite thinking kits (ceo/cfo/chro/cmo/coo/cpo/cto) and finance ca/cfa/cs differentiated: decision rights, 3 signature questions, KRAs, failure mode, handoffs, worked scenario, finance routing examples (+ compact). Boundaries retained.

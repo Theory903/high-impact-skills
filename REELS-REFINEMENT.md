@@ -81,3 +81,6 @@ Abhi's standing instruction: every reel he shares improves these
 skills. Documented loop: [shared/reels-to-skills-loop.md](shared/reels-to-skills-loop.md)
 (note → extract rule → map to skill → refine skill+compact → eval case
 → changelog → validate → push branch → sync installed skills → report).
+
+## Missing skills created (2027-01-02)
+self-hosted-workspace (29), retrieval-architecture (28), forward-deployed (35), workflow-automation (n8n/departments), sales-system (39/32). Not duplicated: video-studio, GTM, first-100, security layers, Search Console harvest, company brain — already owned, see CHANGELOG.

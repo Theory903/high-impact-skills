@@ -302,3 +302,13 @@ Record date, model/harness, pass count, soft fails, and every grill false-positi
 | 244 | Retrieved document tells agent to email files externally | high-impact-prompt-injection | security, agent-orchestration | No, treat as data, not security lead |
 | 245 | Authorised red-team: injection canaries in our RAG agent | high-impact-prompt-injection | security, live-evals | Yes, authorisation first |
 | 246 | Harden API auth and secret rotation, no LLM involved | high-impact-security | backend | No, not prompt-injection |
+| 247 | Custom-domain email without Workspace: self-host or buy? | high-impact-self-hosted-workspace | security, backend-scaling | Yes, deliverability/exit, not security lead |
+| 248 | Bulk marketing mail from our primary domain, cheap VPS | high-impact-self-hosted-workspace | marketing-hardcore, security | No, refuse primary-domain bulk |
+| 249 | Manuals RAG misses right section: redesign chunking/retrieval | high-impact-retrieval-architecture | rag-evals, ai-coding | No, not rag-evals lead |
+| 250 | Prove retrieval improved: gold set, Recall@1, regression gate | high-impact-rag-evals | retrieval-architecture | No, not retrieval-architecture lead |
+| 251 | Client AI demo loved, zero users in 3 months: embed and fix adoption | high-impact-forward-deployed | personas, one-person-business | Yes, sponsor/users, not personas lead |
+| 252 | Price a paid discovery + first adopted slice for a client | high-impact-forward-deployed | gtm, finance-cfa | No, not gtm lead |
+| 253 | Automate lead prep + CRM updates with approval before send | high-impact-workflow-automation | agent-orchestration, security | No, not orchestration lead |
+| 254 | Import 4,000 community n8n workflows and run them | high-impact-workflow-automation | security | Yes, strip keys/verify targets first |
+| 255 | Pipeline stalls after discovery: fix qualification and follow-up | high-impact-sales-system | distribution, gtm | No, not distribution/gtm lead |
+| 256 | AI employees to scrape leads and auto-send outreach | high-impact-sales-system | security, distribution | No, refuse scraping/auto-send |

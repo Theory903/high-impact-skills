@@ -114,10 +114,11 @@ Collision rules (pick by signal, not keyword):
   stakes → `data-science-hardcore`.
 - Growth: campaign/positioning → `marketing`; funnel maths/incrementality
   → `marketing-hardcore`; go-to-market system → `gtm`; first customers →
-  `distribution`; search demand → `seo`.
+  `distribution`; sales execution/pipeline → `sales-system`; search demand → `seo`.
 - Business: startup survival/fundraising → `startup`; solo economics →
   `one-person-business`; company direction → `business-strategy`; run the
-  org → `roles`.
+  org → `roles`; embedded client adoption → `forward-deployed`;
+  own-domain email/workspace build-vs-buy → `self-hosted-workspace`.
 - Money: investment → `finance-cfa`; India tax/audit → `finance-ca`;
   company law → `finance-cs`; internal unit economics → `thinking-cfo` /
   `financial-analysis`. Finance = education, never advice.
@@ -134,7 +135,9 @@ Collision rules (pick by signal, not keyword):
 - AI: general threat/least-privilege → `security`; instruction-hierarchy
   attacks on own systems (authorised only) → `prompt-injection`; system
   design → `agent-orchestration` vs brief/contract → `subagent-prompting`;
-  retrieval metrics → `rag-evals` vs live-output judging → `live-evals`;
+  retrieval design → `retrieval-architecture` vs retrieval metrics →
+  `rag-evals` vs live-output judging → `live-evals`; deterministic glue →
+  `workflow-automation` vs multi-agent judgement → `agent-orchestration`;
   mechanism divergence → `unique-algorithm` vs killing one generic idea →
   `antialgorithm`; thinking vocabulary → `thinking-language` vs publishable
   copy → `writing`; cache invalidation → `graph-caching` vs capacity →

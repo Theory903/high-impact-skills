@@ -118,6 +118,11 @@ Rules:
 | `/hi growth-maths <funnel>` | marketing-hardcore | CAC/LTV/payback, saturation, holdout |
 | `/hi seo-harvest <site>` | seo | Question queries, CTR vs position, answer pages |
 | `/hi customers <n>` | distribution | First-customers order, consent-safe outreach |
+| `/hi sales <pipeline>` | sales-system | Signal outreach, discovery, pipeline, paid pilot |
+| `/hi fde <client>` | forward-deployed | Smallest adopted slice, adoption proof, handover |
+| `/hi retrieval <corpus>` | retrieval-architecture | Chunking, hybrid, rerank, structure-aware design |
+| `/hi workflow <process>` | workflow-automation | Glue vs judgement, idempotency, approval nodes |
+| `/hi self-host <service>` | self-hosted-workspace | Build-vs-buy, deliverability, backup/exit test |
 | `/hi write <thing>` | writing | Final copy, one true thing, ready to send |
 
 ## Money and data

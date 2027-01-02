@@ -1,8 +1,8 @@
 # Index: every skill in the pack
 
-Canonical total: **73 skills = 1 router + 72 specialists.**
+Canonical total: **78 skills = 1 router + 77 specialists.**
 
-- **51 folders live in this v2 pack** (`skills/`): the router plus 50 v2
+- **56 folders live in this v2 pack** (`skills/`): the router plus 55 v2
   specialists. These link to their `SKILL.md`.
 - **22 specialists are indexed but not in the v2 folder** (marked `†`):
   they exist in the wider pack and are named in [README.md](README.md) and
@@ -89,6 +89,7 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 | [high-impact-security](skills/high-impact-security/SKILL.md) | Threat thinking, least privilege, secrets, prompt-injection defence | Support; co-lead on exposure | 2, 6, 9 |
 | [high-impact-hardcore-coding](skills/high-impact-hardcore-coding/SKILL.md) | Algorithms, complexity, concurrency, profiling, proof by tests | Lead | 2 (hot-path faults) |
 | [high-impact-lazy-smart](skills/high-impact-lazy-smart/SKILL.md) | Reuse ladder, components/templates, MVP→prod seams, delete/automate, optimise after proof | Lead | 1, 21 |
+| [high-impact-self-hosted-workspace](skills/high-impact-self-hosted-workspace/SKILL.md) | Own-domain email/calendar/drive build-vs-buy, deliverability, exit | Lead | 6 |
 
 ## Frontend and experience
 
@@ -120,6 +121,8 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 | [high-impact-graph-caching](skills/high-impact-graph-caching/SKILL.md) | Graph cache, dependency invalidation, semantic verify | Support | 6, 9 |
 | [high-impact-memory-heads](skills/high-impact-memory-heads/SKILL.md) | Episodic/semantic/procedural memory, forget policies | Lead/Support | 3, 6 |
 | [high-impact-user-memory](skills/high-impact-user-memory/SKILL.md) | User style profile, soul, perspective, graph memory with provenance | Lead/Support | 21, all |
+| [high-impact-retrieval-architecture](skills/high-impact-retrieval-architecture/SKILL.md) | Corpus/chunking/hybrid/rerank/structure-aware retrieval design | Lead | 9 |
+| [high-impact-workflow-automation](skills/high-impact-workflow-automation/SKILL.md) | Deterministic glue, idempotency, approval nodes, safe workflow imports | Lead | 6 |
 
 ## Product and business
 
@@ -133,6 +136,7 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 | [high-impact-startup](skills/high-impact-startup/SKILL.md) | Venture-scale startup: users, retention, default alive/dead, fundraising basics | Lead | 13, 14 |
 | [high-impact-roles](skills/high-impact-roles/SKILL.md) | All-roles operating system: RACI, DRIs, handoffs, cadence, hiring loops | Support | 8 (solo role-switching) |
 | [high-impact-personas](skills/high-impact-personas/SKILL.md) | Structured persona review by role archetypes (see below) | Lead | 13, 14, 17 |
+| [high-impact-forward-deployed](skills/high-impact-forward-deployed/SKILL.md) | Embedded client delivery: smallest adopted slice, adoption proof, handover | Lead | 8 |
 
 ## Growth, GTM, and money
 
@@ -144,6 +148,7 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 | [high-impact-distribution](skills/high-impact-distribution/SKILL.md) | Channels, partnerships, repeatable reach, first customers | Either | 4, 5, 8, 12, 13, 16 |
 | [high-impact-gtm](skills/high-impact-gtm/SKILL.md) | ICP, positioning, pricing/packaging, motion, launch sequencing | Lead | 16 |
 | [high-impact-market-research](skills/high-impact-market-research/SKILL.md) | Bottom-up TAM/SAM/SOM, segmentation, willingness-to-pay tests | Support | 13, 16 |
+| [high-impact-sales-system](skills/high-impact-sales-system/SKILL.md) | Ethical sales execution: signal outreach, discovery, pipeline, paid pilots | Lead | 4, 16, 22 |
 | high-impact-financial-analysis † | Unit economics, forecasts, investment cases | Support | 7, 8, 14, 15 |
 | high-impact-accounting † | Books, reconciliation, financial hygiene | Support | 7, 8, 14, 15 |
 | [high-impact-finance-ca](skills/high-impact-finance-ca/SKILL.md) | CA tradition (India): books, GST/TDS concepts, audit evidence, controls | Support | 14, 15 |
@@ -203,4 +208,4 @@ forward-deployed engineer (FDE), growth marketer, sceptical customer.
 | C-suite thinking kits | 7 |
 | **Total** | **73 (1 router + 72 specialists)** |
 
-Of these, 51 folders are in this v2 pack; the 22 `†` rows above are indexed from the wider pack (no folder here).
+Of these, 56 folders are in this v2 pack; the 22 `†` rows above are indexed from the wider pack (no folder here).

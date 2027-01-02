@@ -64,24 +64,24 @@ The pack is built around a few operating rules:
 ## Skill map
 
 Canonical list (purpose, lead/support tendency, chain membership):
-[INDEX.md](INDEX.md) — **73 skills = 1 router + 72 specialists**; 51 folders
+[INDEX.md](INDEX.md) — **78 skills = 1 router + 77 specialists**; 56 folders
 in this v2 pack, 22 indexed from the wider pack (`†` in INDEX). All names
 prefixed `high-impact-` except the router. Grouped summary:
 
 | Group (count) | Covers | Start here when |
 |---|---|---|
 | Router and decisions (12) | `high-impact` router, grilling, research, grounding, antialgorithm, breaker, auto, think-like, reference, templates, pattern-recognition, hard-truth | Sorting any task; deciding before building |
-| Building software (12) | coding, refactor, control-flow, backend (+scaling), system design (+hardcore), quality, sprints, security, hardcore-coding, lazy-smart | Building/fixing/proving software |
+| Building software (13) | coding, refactor, control-flow, backend (+scaling), system design (+hardcore), quality, sprints, security, hardcore-coding, lazy-smart, self-hosted-workspace | Building/fixing/proving software |
 | Frontend and experience (7) | frontend (+ui/state/architecture/performance), ux-design, design-taste | Interfaces, flows, visual judgement |
-| AI systems (14) | agent-orchestration, rag/live evals, ai/ml-coding, data-science (+hardcore), prompt-injection, subagent-prompting, unique-algorithm, thinking-language, graph-caching, memory-heads, user-memory | LLM features, agents, models, evals |
-| Product and business (8) | feature-strategy, product-management, business-analysis/strategy, one-person-business, startup, roles, personas | What to build, pilots, solo/startup operation |
-| Growth, GTM, and money (11) | marketing (+hardcore), seo, distribution, gtm, market-research, financial-analysis, accounting, finance-ca/cfa/cs | Customers, channels, pricing, numbers |
+| AI systems (16) | agent-orchestration, retrieval-architecture, rag/live evals, ai/ml-coding, data-science (+hardcore), prompt-injection, subagent-prompting, unique-algorithm, thinking-language, graph-caching, memory-heads, user-memory, workflow-automation | LLM features, agents, models, evals |
+| Product and business (9) | feature-strategy, product-management, business-analysis/strategy, one-person-business, startup, roles, personas, forward-deployed | What to build, pilots, solo/startup operation |
+| Growth, GTM, and money (12) | marketing (+hardcore), seo, distribution, gtm, sales-system, market-research, financial-analysis, accounting, finance-ca/cfa/cs | Customers, channels, pricing, numbers |
 | Communication and media (2) | writing, video-editing | Copy, docs, launch video |
 | C-suite thinking kits (7) | thinking-ceo/-cto/-cpo/-cmo/-coo/-cfo/-chro | One-seat board-style review (archetypes, never impersonations) |
 
-Chains 1–21 (feature, bug, pilot, launch, SEO, agents, board, square, AI/ML,
+Chains 1–22 (feature, bug, pilot, launch, SEO, agents, board, square, AI/ML,
 research, growth, startup, fundraise, finance, GTM, persona board, think-like,
-reference, frame/pattern/hard-truth, lazy-smart): [GUIDE.md](GUIDE.md).
+reference, frame/pattern/hard-truth, lazy-smart, reels-to-skills): [GUIDE.md](GUIDE.md).
 Short triggers (`/hi grill`, `/hi board`, `/hi ship-check`, …):
 [shared/short-commands.md](shared/short-commands.md). Role contracts:
 [shared/agents-index.md](shared/agents-index.md); other shared references
