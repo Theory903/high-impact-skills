@@ -1,5 +1,7 @@
 # Changelog
 
+- Reel 44 refinement: scroll-scrubbed film-site pattern — progressive frame loading, non-linear scroll→time holds, single-shader effects/chroma-key text, procedural Web Audio (frontend); palette sampled from source frames (design-taste); reference-frame continuity + bidirectional no-cuts/shake/flicker constraints (video-editing); build-don't-save artefact rule (antialgorithm), + compacts; eval case 286 added (286 cases).
+
 - Reel 43 refinement (follow-up commit): data-story explainer format (video-editing), whose-number scope check (grounding), compete-with-the-habit + price/format localisation (startup), + compacts; eval case 285 added (285 cases).
 
 ## Source maps completed 82/82 (2027-01-02, unreleased)

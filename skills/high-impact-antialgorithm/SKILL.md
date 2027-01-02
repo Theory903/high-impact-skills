@@ -22,7 +22,8 @@ Decide whether this is a place where distinctiveness pays. Naming, hooks, featur
 7. **Taste is restraint.** Remove elements until it breaks, then add back exactly one. Distinctiveness usually comes from what was refused — fewer features, fewer words, fewer colours — not from piling novelty on a generic base.
 8. **One sharp thing beats five quirky things.** Pick the single non-average move the audience will remember and let the rest be clean and standard.
 9. **Check it survives contact.** Say the name aloud, read the hook to a stranger, imagine the feature in a support ticket. If the distinctive idea needs explaining to be understood, it is cleverness, not clarity — simplify until it lands unaided.
-10. **Never trade correctness for difference.** Facts, safety, accessibility, legal wording, and technical soundness are not creative surfaces. Being memorably wrong is still wrong.
+10. **Build, don't save (reel 44).** Saved inspiration is where distinctive ideas go to die: a bookmarked clip, screenshot, or reference changes nothing. Convert it into a built artefact inside the session — a page, prototype, hook, or test — while the specific detail that made it striking is still visible. The artefact, however rough, is the kill-list entry you can actually judge; the save folder is not.
+11. **Never trade correctness for difference.** Facts, safety, accessibility, legal wording, and technical soundness are not creative surfaces. Being memorably wrong is still wrong.
 
 ## Gates — stop and get explicit approval
 

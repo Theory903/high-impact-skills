@@ -80,3 +80,11 @@ Hierarchy and citation rules: [source-of-truth](../../shared/source-of-truth.md)
 ## Top 1% vs average
 
 Average ships screens: happy path wired to assumed data, states invented later, accessibility and speed as a final audit. Top 1% ships a proven journey: live contract located before behaviour, one real click-to-saved path working first, loading/empty/error/permission/partial states designed with the slice, native semantics before ARIA or libraries, and acceptance evidence (devices, failure cases, double-submit, back/refresh) reported honestly — prototype vs real never blurred. The tell: average asks "does it render?"; top 1% asks "can the named user finish, recover, and trust what was saved?"
+
+## Reel-refined rules: scroll-scrubbed film sites (reel 44)
+
+- **Frame sequence, not video element, when scroll is the playhead.** Extract frames (e.g. ffmpeg to WebP, ~12fps is often enough) and draw by scroll progress; a `<video>` seeked by scroll stutters and cannot scrub reverse cleanly.
+- **Progressive frame loading:** load every 8th frame first so scrubbing works near-instantly at coarse steps, then fill the gaps in the background; never block first interaction on the full sequence. Budget total frames/bytes up front and state the fallback (poster frame, reduced sequence) for slow networks and `prefers-reduced-motion`.
+- **Non-linear scroll→time mapping:** map scroll progress through an easing curve with flat holds on the moments that matter and steep passes between them, so each scroll gesture lands on a moment instead of sliding uniformly. Linear mapping is the average answer.
+- **One shader for effects:** a single fragment shader can carry chroma-keyed text (drawn only where the background colour allows, so foreground occludes type), colour washes, and velocity blur — cheaper and more coherent than stacked DOM/canvas effects. Zero animation libraries is a feature when platform primitives suffice.
+- **Procedural audio cuts asset weight:** synthesise ambient/UI sound live with Web Audio where the sound is texture, not content; zero audio files, no licence surface. Start only after a user gesture, and keep a mute path.
