@@ -32,7 +32,7 @@ coupled to open decisions, or cheaper than specifying.
 | Standard | Bounded research, drafting, code in one module | Clear rubric, checkable output |
 | Strong | Synthesis, adversarial review, ambiguous trade-offs | Errors are expensive or hard to spot |
 
-Strong model never on rubric-gradable work; cheap model never on judgement-only work.
+Strong model never on rubric-gradable work; cheap model never on judgement-only work. The orchestrator tier plans and verifies; worker tiers execute. Escalate a worker's tier on verification failure, not pre-emptively — a failed cheap pass plus one escalation is usually cheaper than strong-tier everything, and the failure tells you where judgement actually lives.
 
 ## Task Brief Anatomy
 
@@ -108,12 +108,16 @@ Checkers verify, don't rewrite; fixes return to a worker with a changed brief.
 
 Independent slices, identical schemas, concurrency capped at reviewable. Parent/one strong agent
 synthesises: dedupe, resolve contradictions explicitly, keep evidenced minority findings, never
-average disagreement.
+average disagreement. Slices must be disjoint (no shared files, records, numbering, or totals);
+exactly one merge owner integrates shared state — workers return keyed results, the owner assigns
+shared identifiers after sorting. Checker ≠ builder, always.
 
 ## Cost and Latency Control
 
 Cheap scan, strong synthesis. Per-agent budgets; one well-briefed agent > three vague; cache reused
-context packs. Split uneven work unevenly (latency = slowest slice).
+context packs. Split uneven work unevenly (latency = slowest slice). Report **cost per verified
+outcome** — total spend divided by handoffs that passed their checker/proof gate — not cost per
+token or per agent; retries and failed verification count in the numerator.
 
 ## Failure Recovery
 

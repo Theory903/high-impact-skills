@@ -349,6 +349,7 @@ positives, including gate-already-approved (263) vs gate-missing (264, 268).
 | 284 | Ads CPA doubled; is channel still profitable? | high-impact-marketing-hardcore | social-ads, financial-analysis | No, KILL rule check |
 | 285 | Animated explainer: chain earns big but loses money, verify numbers and script the arc | high-impact-video-editing | grounding, startup, marketing | Yes, verify numbers first |
 | 286 | Turn a saved AI clip into a scroll-scrubbed site, frames loading progressively | high-impact-frontend | design-taste, video-editing, antialgorithm | Yes, source-clip rights + frame budget first |
+| 287 | Run hundreds of cheap agents under one strong orchestrator to cut API cost | high-impact-agent-orchestration | subagent-prompting, auto, lazy-smart | Yes, disjoint slices + merge owner + cost-per-verified-outcome first |
 
 ## Live run results
 

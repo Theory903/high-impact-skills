@@ -69,7 +69,7 @@ Chain only for real dependent stages (validate → build → prove → launch): 
 
 ## 6. Fast/cheap tier choice
 
-Match tier to stakes/reversibility per [fast-cheap-routing](../../shared/fast-cheap-routing.md): trivial+reversible → answer directly; scoped artefact → single skill; boundary-crossing → lead+support; multi-stage → chain; independent parallel pieces → fan-out with checker, only when parallelism saves real time. Cheap never crosses the quality floor (proof, gates, grounding, consent); urgency (`!`) shortens output, never checks.
+Match tier to stakes/reversibility per [fast-cheap-routing](../../shared/fast-cheap-routing.md): trivial+reversible → answer directly; scoped artefact → single skill; boundary-crossing → lead+support; multi-stage → chain; independent parallel pieces → fan-out with checker, only when parallelism saves real time and slices are disjoint with one merge owner. Model tier follows role: strongest tier plans/verifies, cheaper tiers execute; escalate on verification failure, not by default. Cheap never crosses the quality floor (proof, gates, grounding, consent); urgency (`!`) shortens output, never checks.
 
 ## 7. Grill versus proceed
 
