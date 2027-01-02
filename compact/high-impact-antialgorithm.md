@@ -4,7 +4,7 @@ source: ../skills/high-impact-antialgorithm/SKILL.md
 ---
 # high-impact-antialgorithm (compact; full wins)
 PURPOSE: escape most-average first idea in naming/hooks/features/design/architecture; name generic, discard explicit, replace from true project detail, competitor test. USE: output interchangeable.
-NOT-FOR: visual judgement/polish->high-impact-design-taste; prose craft/structure->high-impact-writing; factual/technical correctness (standard usually right).
+NOT-FOR: existing page look/hierarchy/polish->high-impact-design-taste; one-off creative, no stakes->none; prose craft/structure->high-impact-writing; factual/technical correctness (standard usually right).
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: 1 sharp non-average move; rest clean/standard. Distinctiveness only where it pays.
 PF: [ ] distinctiveness pays here? naming/hooks/features/positioning/visible-design=YES; safety/compliance/security/payments/boring-infra=NO EXPECT NO->stop, ship standard well, novelty=liability

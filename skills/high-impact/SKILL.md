@@ -114,10 +114,11 @@ Collision rules (pick by signal, not keyword):
   stakes → `data-science-hardcore`.
 - Growth: campaign/positioning → `marketing`; funnel maths/incrementality
   → `marketing-hardcore`; go-to-market system → `gtm`; first customers →
-  `distribution`; search demand → `seo`.
+  `distribution`; sales execution/pipeline → `sales-system`; search demand → `seo`.
 - Business: startup survival/fundraising → `startup`; solo economics →
   `one-person-business`; company direction → `business-strategy`; run the
-  org → `roles`.
+  org → `roles`; embedded client adoption → `forward-deployed`;
+  own-domain email/workspace build-vs-buy → `self-hosted-workspace`.
 - Money: investment → `finance-cfa`; India tax/audit → `finance-ca`;
   company law → `finance-cs`; internal unit economics → `thinking-cfo` /
   `financial-analysis`. Finance = education, never advice.
@@ -134,7 +135,9 @@ Collision rules (pick by signal, not keyword):
 - AI: general threat/least-privilege → `security`; instruction-hierarchy
   attacks on own systems (authorised only) → `prompt-injection`; system
   design → `agent-orchestration` vs brief/contract → `subagent-prompting`;
-  retrieval metrics → `rag-evals` vs live-output judging → `live-evals`;
+  retrieval design → `retrieval-architecture` vs retrieval metrics →
+  `rag-evals` vs live-output judging → `live-evals`; deterministic glue →
+  `workflow-automation` vs multi-agent judgement → `agent-orchestration`;
   mechanism divergence → `unique-algorithm` vs killing one generic idea →
   `antialgorithm`; thinking vocabulary → `thinking-language` vs publishable
   copy → `writing`; cache invalidation → `graph-caching` vs capacity →
@@ -144,6 +147,8 @@ Collision rules (pick by signal, not keyword):
 - Visual polish → `design-taste`. Quality floor: benchmark-compare vs
   `../../examples/benchmark-examples.md`; unique-but-worse is rejected.
   Git technique: [../../shared/git-workflow.md](../../shared/git-workflow.md).
+  Automation picks/install order: [../../shared/automation-stack.md](../../shared/automation-stack.md) — audit before install, re-verify licences.
+  Reel/link shared → run [../../shared/reels-to-skills-loop.md](../../shared/reels-to-skills-loop.md): extract rule, refine owning skill + compact, eval case, changelog, push branch.
   Routing weight by stakes (instant/single/lead+support/chain/fan-out):
   [../../shared/fast-cheap-routing.md](../../shared/fast-cheap-routing.md) —
   cheap models scan, strong synthesise; proof/gates/grounding never crossed.
@@ -173,6 +178,20 @@ Grilling is mandatory when any of these hold:
 Grilling is skipped — explicitly, with the reason noted — when the task is
 small, reversible, and already evidenced (a reproduced bug, a scoped
 chore, a draft). Do not grill to delay; do not skip grilling to please.
+
+Trigger information not stated in the request counts as absent, never as
+satisfied: no load numbers, constraints, ICP, segment, budget, success
+metric, capacity, consent, or rollback plan named means grill first.
+Strategy, GTM/pricing, market-sizing, org-design, architecture-at-scale,
+pilot, and parallel-agent requests therefore grill by default unless the
+request itself states the constraints/numbers. A missing approval gate
+on spend/publish/client commitment/send is a grill; a gate already
+approved is proceed. Refusals, safety audits, retrospectives, style
+exercises, and hard-truth challenges are not grills — decide and act.
+Analysis/diagnosis inside a named seat or domain with a stated scope
+(runway forecast, capacity plan, compensation bands, market teardown
+with segment named) is work, not a commitment: proceed; grill only the
+commitment/choice that follows from it.
 
 ## 4b. Anti-rework gate (standing)
 
@@ -265,3 +284,9 @@ evidence, gate pending): stop, state, escalate. Emergency (leaked secret,
 wrong send, runaway spend, data harm): stop harm, preserve evidence,
 notify owner, then diagnose. Memory items (never waived): approval gates,
 evidence gate, anti-rework, checker ≠ builder, least privilege.
+
+## Reel-refined routing rules
+
+- **Install-count anti-pattern:** never install skills by count (50 at once) or stack conflicting taste packs; pick by job, one at a time, audited.
+- **Customers gate:** build requests with no named customer/user get routed to startup/distribution/grilling before coding skills.
+- **Lead-magnet check:** comment-to-get-it sources route to research/reference to find the public source first.

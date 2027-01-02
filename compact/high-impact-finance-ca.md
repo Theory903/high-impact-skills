@@ -4,7 +4,7 @@ source: ../skills/high-impact-finance-ca/SKILL.md
 ---
 # high-impact-finance-ca (compact; full wins)
 PURPOSE: CA-tradition India accounting/tax: Ind AS vs AS, books/reconciliations, GST ITC/place-of-supply, TDS/TCS, audit evidence, materiality/controls, tax-planning boundary, compliance calendar, notice documentation. USE organise Indian accounts|audit prep|map obligation pre-act.
-NOT-FOR: securities/portfolio valuation->high-impact-finance-cfa; company-law meetings/registers/governance->high-impact-finance-cs; generic operating analysis->high-impact-financial-analysis; marketing spend->high-impact-marketing-hardcore.
+NOT-FOR: routine bookkeeping/journal entries->high-impact-accounting; securities/portfolio valuation->high-impact-finance-cfa; company-law meetings/registers/governance->high-impact-finance-cs; generic operating analysis->high-impact-financial-analysis; marketing spend->high-impact-marketing-hardcore.
 !WARN general information ONLY, !=tax/accounting-specific-entity/legal advice. Law changes Finance Acts/notifications/circulars; applicability entity/turnover/facts. Verify current official Income Tax Department/CBIC/MCA/ICAI BEFORE act; recommend qualified chartered accountant filings/opinions/representation; never state rate/threshold/due-date from memory.
 LIM: rates/thresholds/due-dates from memory=0; official source+date or unverified label; filing/opinion/representation=>qualified CA.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
@@ -22,6 +22,12 @@ PF: [ ] entity+period+obligation books|close|notice|transaction; framework+tax n
 11 document for notice: contemporaneous why position/provision+guidance/approver/source location; reply exact question, reconcile filed returns, concede errors clean !=compound.
 12 separate lenses accounting|tax|cash different authorities; provision prudent books/disallowed tax/costs cash possible, state lens each conclusion.
 GATES !WARN G/APPR explicit: file/sign/submit return/form/reply entity name or certify figures; aggressive/untested tax position, backdate/alter records; respond departmental notice/summons/audit query; share books/returns/client financial data external.
+SIGNATURE: RIGHTS framework/accounting/tax options mapped entity facts, evidence+reconciliation, compliance calendar; NOT certify/file (gated qualified CA), value securities, validate corporate-act approval; can STOP treatment lacking facts/source docs.
+SQ: Source document proves figure which, ledger->return trace gapless? Accounting|tax|cash lens which, asker knows differ? Law/notification/entity-facts changed since last period what, copy unsafe why?
+KRA: unreconciled age+value; return-figure traceability coverage; GST/TDS-TCS mismatches open; calendar verified official due-date sources; notice-ready docs completeness. No borrowed benchmarks, trend+ageing signal.
+FAIL: return-filling memory+last-year file rates/thresholds/treatments copied law/facts moved. HANDOFF: cfa clean reconciled statements+adjustments/reasons; cs figures/filings agree registers/minutes; thinking-cfo cash impact/timing positions.
+ROUTE: ITC claim+evidence -> CA; supplier stock cheap -> CFA; allotment validly approved/recorded -> CS; new service GST + board approval -> CA tax half, CS approval half.
+SCENARIO: books credit != supplier reporting -> mismatches supplier/period, invoice/receipt/payment vs current official, hold/reverse unsupported per qualified advice, fix vendor-onboarding control. !WARN verify current law, qualified CA filing/opinion.
 CHK: [ ] figures trace ledgers->source, untraceable listed; framework/registration/provision current official+accessed dates
      [ ] GST credit vs supplier reporting+books; TDS/TCS credits vs departmental statements reconcile
      [ ] rates/thresholds/due-dates official source|explicit unverified label; qualified CA recommended filing/opinion/representation

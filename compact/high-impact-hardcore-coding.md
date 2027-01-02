@@ -6,7 +6,7 @@ source: ../skills/high-impact-hardcore-coding/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-hardcore-coding/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md) [fast-cheap-routing](../shared/fast-cheap-routing.md)
 PURPOSE: algorithms|data-structures|performance-critical correctness under adversarial inputs.
 USE: hard part=algorithm|hot-path|correctness proof.
-NOT-FOR: day-to-day features->high-impact-coding; architecture->high-impact-system-design; capacity scaling->high-impact-backend-scaling; restructuring->high-impact-codebase-refactor.
+NOT-FOR: unprofiled make-it-faster->high-impact-lazy-smart (profile first); day-to-day features->high-impact-coding; architecture->high-impact-system-design; capacity scaling->high-impact-backend-scaling; restructuring->high-impact-codebase-refactor.
 LIM: constraints pick algorithm class (n=100 elegant != n=10^7 safe; overkill at small n=wasted complexity); simple-meets-constraints+margin -> ship simple.
 PF: [ ] input size+shape EXPECT stated; [ ] time|memory|latency limits EXPECT numbers; [ ] allowed wrongness EXPECT stated; [ ] target complexity EXPECT stated; constraints UNK -> measure|ask BEFORE optimising.
 ## NORMAL

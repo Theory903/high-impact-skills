@@ -1,6 +1,6 @@
 ---
 name: high-impact-seo
-description: Harvest existing search demand and improve visibility in classic and AI answers using Search Console evidence. Use when auditing queries, CTR, titles, question content, or AI-answer presence. Not for paid ads, link schemes, or inventing keyword volumes.
+description: Harvest existing search demand and improve visibility in classic and AI answers using Search Console evidence. Use when auditing queries, CTR, titles, question content, or AI-answer presence. Not for paid ads (high-impact-marketing-hardcore), link schemes, inventing keyword volumes, or GTM/channel strategy (high-impact-gtm).
 ---
 
 # High-Impact SEO
@@ -100,3 +100,9 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 Audit/report ([output-formats](../../shared/output-formats.md)): harvest opportunity; table
 query/page | impressions | position | CTR vs expected | diagnosis | next action.
 Measured/sampled/assumption separated; risks, not-run, verification date.
+
+## Reel-refined rules: citation and question harvest
+
+- **Being cited is position one.** Be crawlable, publish clear structured facts, original data worth citing, and earn mentions from trusted sources; acronyms (AEO/GEO/AIO) collapse to that job.
+- **Question-query harvest:** in Search Console, filter long question queries (e.g. 8+ words via regex), sort by impressions, prioritise high impressions + CTR under ~1% at positions 8–15; add the question verbatim as a heading on the ranking page and answer in the first two sentences. Useless without Search Console data; claimed click gains are unproven until measured.
+- Analyst before writer: evidence first, approval gate between analysis, strategy, writing, technical and outreach steps.

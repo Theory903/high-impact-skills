@@ -3,7 +3,7 @@ name: high-impact-graph-caching
 source: ../skills/high-impact-graph-caching/SKILL.md
 ---
 # high-impact-graph-caching (compact; full wins)
-PURPOSE: dependent-entry caches: entity/relation nodes, dependency-edge invalidation, version stamps, verified semantic caching, stampede protection, staleness metrics. USE derived-from-entities|1 write invalidates many|LLM-embedding similarity reuse.
+PURPOSE: dependent-entry caches: entity/relation nodes, dependency-edge invalidation, version stamps, verified semantic caching, stampede protection, staleness metrics. USE derived-from-entities|1 write invalidates many|LLM-embedding similarity reuse|proposed caching balances/permissions (refuse/bound).
 NOT-FOR: general scaling/pools/load-test->high-impact-backend-scaling; RAG retrieval/answer correctness->high-impact-rag-evals.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 STANCE: cache=2nd truth copy+expiry; every entry owner+source-of-truth+staleness budget+named invalidator ELSE scheduled old-value bug; smaller correctly-invalidated > larger hope-expires.

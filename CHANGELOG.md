@@ -1,5 +1,34 @@
 # Changelog
 
+## Support/grill evals run live + misses fixed (2027-01-02, unreleased)
+- Eval cases 257-268 added: lead cases for system-design/financial-analysis (previously zero), trivial/no-support/do-not-grill negatives, grill-worthy positives. Counts: 268 evals, 78 canonical, 56 folders.
+- Blind live run (8 workers): baseline lead 260/268, support subset-pass 232/268 (precision 43/82), grill precision 34/43, recall 34/72, false-grill 9/194.
+- Fixes: unstated trigger information counts as absent; strategy/GTM/pricing/architecture-at-scale/pilot grill by default unless stated; missing gate = grill, approved gate/refusal/safety-audit/retro/style/analysis-in-named-seat = proceed; support must be load-bearing; 31 stale support-allowed lists widened; grill labels 152/161/245 corrected to No (refusal/authorised).
+- Re-run: lead 262/268, support subset-pass 247/268 (precision 80/101), grill accuracy 228/266, precision 57/83, recall 57/69, false-grill 26/197; spot check fixed thinking-kit false grills. Installed skills synced.
+
+## Routing evals run live + misses fixed (2027-01-02, unreleased)
+- First live blind run of all 256 routing cases (8 workers, descriptions/not-for + INDEX one-liners + short commands only, expected withheld): baseline **217/256 = 84.8%**.
+- 16 stale/wrong labels corrected with rationale (newer skills supersede placeholders: sales-system, self-hosted-workspace, retrieval-architecture, forward-deployed; duplicate-case consistency; gate-vs-lead). ~24 descriptions + compact mirrors tightened at collision boundaries; INDEX one-liners sharpened and counts corrected to 78 canonical; `/hi benchmark` now routes to live-evals (was a non-skill); duplicate `/hi fde` split into `/hi fde` (forward-deployed) and `/hi fde-lens` (personas).
+- After fixes: two full blind re-runs at **251/256 = 98.0%** each, different miss sets; remaining misses are boundary-ambiguous (research/grounding single claim, trivial-vs-skill) and refusal-ownership cases. Details: evals/routing-evals.md "Live run results".
+- Installed Muse custom skills synced to match. Counts unchanged: 78 canonical, 56 folders, 256 evals.
+
+## Missing reel skills added (2027-01-02, unreleased)
+- Five genuinely missing reel-derived skills created as original best versions (+ compact, short commands, evals 247-256, router collision rules, INDEX/README): self-hosted-workspace (item 29), retrieval-architecture (item 28), forward-deployed (item 35), workflow-automation (n8n/agent-department reels), sales-system (items 39/32, ethical).
+- Evaluated, not duplicated: video-studio (video-editing covers toolchain/programmatic), GTM system (gtm), first-100 (distribution), security layers (security), Search Console harvest (seo), company brain (memory-heads + agent-orchestration), one-person agent business (exists).
+- Counts: 78 canonical = 1 router + 77 specialists; 56 v2 folders; 256 routing evals.
+
+## Power audit + standing reels loop (2027-01-02, unreleased)
+- Weakest skills strengthened with failure-mode taxonomies, worked examples, pass/fail checklists, labelled starting-point thresholds and anti-patterns (+ compact): rag-evals (518→1,346 words), security (569→1,316), research (601→1,272), system-design-hardcore (691→1,461).
+- C-suite thinking kits (ceo/cfo/chro/cmo/coo/cpo/cto) and finance ca/cfa/cs differentiated: decision rights, 3 signature questions, KRAs, failure mode, handoffs, worked scenario, finance routing examples (+ compact). Boundaries retained.
+- Routing evals 197-246 added (thin-coverage skills + 6 collision groups); every v2 skill now has ≥1 lead case, thin 13 have ≥3. Audit: POWER-AUDIT.md.
+- Description collisions fixed: seo, distribution, design-taste, one-person-business, security (prompt-injection routes to its dedicated skill).
+- shared/automation-stack.md: verified backend/marketing/agent picks, install order and guardrails from the automated-setup master plan; wired into router/INDEX/README.
+- Standing instruction documented: shared/reels-to-skills-loop.md (every reel → extract rule → refine skill+compact → eval → changelog → push branch); GUIDE chain 22; wired into router/README/INDEX/REELS-REFINEMENT. Counts unchanged: 73 canonical, 51 v2 folders, 246 routing evals, chains 1-22.
+
+## Reel refinement (2027-01-02, unreleased)
+- Cross-checked all 41 reels (plus item 42 noted) against the pack; added reel-refined rules to 20 skills + compact versions: customers/assets/moat/principle/credits (startup), first-100/signals/centre (distribution), GTM system (gtm), ad KILL rule + creative diversification (marketing-hardcore), citation + question harvest (seo), gates/logbooks/proof (agent-orchestration), monitor-reverse-explain + defence-in-depth + skill vetting + self-host trust (security), structure-aware retrieval (rag-evals), restraint stack (design-taste), toolbox/render loop (video-editing), recurring-file/blind-test (one-person-business), FDE lens (personas), payment state machine (backend-scaling), lead-magnet/claim hygiene (research/grounding), install-count + customers gate (router/auto), context-over-mega-prompts (ai-coding), company-brain gates (memory-heads), named second (roles).
+- Routing evals 185-196 added. Mapping: REELS-REFINEMENT.md. Counts unchanged: 73 canonical, 51 v2 folders.
+
 ## v2.0.0 — business powerhouse pack (unreleased, local)
 
 ### Added — lazy-smart, user memory, git workflow, anti-rework gate

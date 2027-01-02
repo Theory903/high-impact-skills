@@ -1,6 +1,6 @@
 ---
 name: high-impact-grounding
-description: Grounding and verification of outputs — every load-bearing claim tied to retrieved evidence, quote vs paraphrase rules, date/source/author checks, numeric recomputation, identifier exactness, uncertainty labels, and a claim-to-source audit trail. Use when checking a draft, report, email, or AI-generated text before it is published or sent. Not for doing the research itself, use high-impact-research; not for RAG retrieval metrics, use high-impact-rag-evals; not for code correctness, use high-impact-quality.
+description: Grounding and verification of outputs — every load-bearing claim tied to retrieved evidence, quote vs paraphrase rules, date/source/author checks, numeric recomputation, identifier exactness, uncertainty labels, and a claim-to-source audit trail. Use when checking a draft, report, email, or AI-generated text before it is published or sent. Not for doing the research itself, use high-impact-research; not for final client-email craft or the send decision, use high-impact-writing (grounding checks its claims); not for final client-email craft or the send decision, use high-impact-writing (grounding checks its claims); not for RAG retrieval metrics, use high-impact-rag-evals; not for code correctness, use high-impact-quality.
 ---
 
 # High-Impact Grounding
@@ -59,3 +59,7 @@ Uncertainty: claims labelled observed / assumed / unknown
 Gaps: what could not be verified and what would verify it
 Next: publish, fix listed items, or send back for research
 ```
+
+## Reel-refined rules: claim hygiene
+
+- Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.

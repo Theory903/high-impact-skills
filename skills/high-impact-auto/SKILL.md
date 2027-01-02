@@ -6,8 +6,8 @@ description: >-
   automatically identify the real problem, extract signals, match the
   best skill with stated confidence, auto-select lead plus bounded
   support, auto-assemble a chain when needed, choose the fast/cheap
-  tier, decide grill versus proceed, fall back cleanly when no skill
-  fits, self-check after execution and reroute if the wrong skill
+  tier, decide grill versus proceed, fall back cleanly when no skill fits
+  (an explicit 'no skill fits' request routes here, not to no-skill), self-check after execution and reroute if the wrong skill
   fired, and log the routing decision for evals. Not for a task the
   user already scoped to a named skill, use that skill directly; not
   for executing the work itself, the matched lead skill does that.
@@ -59,7 +59,7 @@ Drop confidence when input is second-hand, needed numbers are absent, or the req
 ## 4. Lead + support auto-selection
 
 - Exactly one lead owns outcome, sequencing, and final report.
-- Support only where a boundary is genuinely crossed: evidence (research/grounding), challenge (breaker/grilling), proof (quality/live-evals), money (finance/thinking-cfo), people (roles/personas). Default zero or one support; two is a smell, three means re-split the task.
+- Support only where a boundary is genuinely crossed: evidence (research/grounding), challenge (breaker/grilling), proof (quality/live-evals), money (finance/thinking-cfo), people (roles/personas). Default zero or one support; two is a smell, three means re-split the task. Support must be load-bearing for this task's actual boundary (the money check, the proof, the consent gate), not merely an adjacent topic — decorative support is a routing failure.
 - Checker is never the builder: whoever produces, a different skill or pass verifies.
 - Approval gates attach automatically when stakes markers appear: merge, publish, spend, client contact, access, data change.
 
@@ -73,7 +73,7 @@ Match tier to stakes/reversibility per [fast-cheap-routing](../../shared/fast-ch
 
 ## 7. Grill versus proceed
 
-Grill when: customer or outcome unnamed, requirements conflict, an irreversible choice hides inside a casual request, or confidence is low and stakes are high. Proceed when: reversible, evidence is present, defaults are safe, or the cost of asking exceeds the cost of a wrong first step that the self-check will catch. Grilling is one concise round with recommended answers, not an interview.
+Grill when: customer or outcome unnamed, requirements conflict, an irreversible choice hides inside a casual request, or confidence is low and stakes are high. Unstated trigger information (numbers, constraints, ICP, budget, metric, consent, rollback) counts as absent, so strategy/GTM/pricing/architecture-at-scale/pilot requests grill by default unless the request states them. Proceed when: reversible, evidenced, defaults safe, gate already approved, the work is a refusal/safety audit/retrospective/style exercise, or analysis inside a named seat/domain with stated scope (grill the commitment that follows, not the analysis). Grilling is one concise round with recommended answers, not an interview.
 
 ## 8. Fallback when no skill fits
 
@@ -140,3 +140,7 @@ Next: result, or the one question blocking dispatch
 ```
 
 Short command: `/hi auto <anything>` ([short-commands](../../shared/short-commands.md)).
+
+## Reel-refined auto rules
+
+- Raw tool/reel dumps: extract the customer, outcome and gate first; if none, dispatch to grilling/startup, not to installation. Engagement numbers never raise routing confidence.

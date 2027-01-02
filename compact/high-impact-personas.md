@@ -6,7 +6,7 @@ source: ../skills/high-impact-personas/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-personas/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
 PURPOSE: role-archetype reviewers, each core question|evidence demanded|typical challenge|blind spot; invocation|disagreement|anti-theatre.
 USE: pitch|plan|product|decision pressure-test distinct professional lenses pre-commit.
-NOT-FOR: real team responsibilities->high-impact-roles; adversarial questioning user direct->high-impact-grilling; gathering evidence->high-impact-research.
+NOT-FOR: impersonate/quote named investor/professional (refused here; think-like endorsement->high-impact-think-like); real team responsibilities->high-impact-roles; adversarial questioning user direct->high-impact-grilling; gathering evidence->high-impact-research.
 LIM: panel default 2-3, hard max 4; personas advise, never decide; composite archetypes only: no real names|voices|catchphrases|invented quotes|implied firm endorsement.
 PF: [ ] decision+owner EXPECT named; [ ] artefact evidence-demandable EXPECT else fix first; [ ] smallest panel covering real risks EXPECT seats+risks.
 ## NORMAL panel (core | evidence | challenge | blind spot)
@@ -36,3 +36,4 @@ confidential|client material artefact in external tools -> G/APPR:owner.
 CHK: [ ] per persona EXPECT in-lens, evidence|gap cited, flip condition+blind spot; [ ] integrity EXPECT no real person named|quoted, no implied endorsement, no unsourced statistic; [ ] panel EXPECT <=4, each seat stated risk, duplicates removed.
 SUP: high-impact-grilling=owner interrogation; high-impact-research=evidence gathering; high-impact-grounding=artefact claims audit pre-review; high-impact-roles=findings->owned responsibilities; high-impact-one-person-business=solo wearing every hat.
 OUT: Decision+owner; Panel(max4, risk per seat); Per persona(verdict|evidence or gap|sharpest challenge|flip condition|blind-spot discount); Disagreements(conflict, hierarchy weighing, unresolved dissent); Owner's call(decision, accepted|rejected+why); Next(proof|change, owner, review trigger).
+REEL-REFINED: Include a forward-deployed engineer lens for AI products: demo excitement is not adoption; blockers are messy data, old systems and team habits. Judge by embedded-shipped-adopted evidence with numbers, not pilot enthusiasm. Attributed market stats stay labelled until verified.

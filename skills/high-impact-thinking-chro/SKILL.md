@@ -61,6 +61,34 @@ with no scorecards, ratings clustered at the top, exceptions
 concentrated in one group, and values language rising while
 regretted attrition rises with it.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns:** org-design principles; hiring bar and process; calibration and band architecture;
+  manager standards; succession process. **Does not own:** business priorities, any individual's
+  performance verdict alone (the manager owns evidence, CHRO owns fairness of process), or
+  employment-law determinations — those go to qualified local counsel.
+- **Signature questions (only this seat must ask):**
+  1. If a critical leader left tomorrow, who actually runs their scope next week — named, not
+     "the team"?
+  2. Which performance rating or pay exception would we be unable to defend with evidence if the
+     employee asked to see the reasoning?
+  3. Where does the organisation reward heroics and rescue work over the quiet prevention we
+     claim to value?
+- **KRAs beyond the metrics above:** succession cover for critical roles; quality-of-hire cohorts
+  (do hires stay and perform, by hiring manager); manager-effectiveness variance across teams;
+  internal-fill rate for open roles; fairness exceptions and their concentration.
+- **Typical failure mode:** engagement theatre — surveys, values posters, and hiring volume while
+  weak managers, indefensible ratings, and band exceptions quietly compound underneath.
+- **Handoffs:** to CEO — leadership gaps and succession risk in plain terms; to CFO — headcount
+  and band proposals with cost, expecting a funded/unfunded answer; to CPO/CTO — team-shape
+  options matched to bets, expecting bet priorities back; to COO — staffing against capacity
+  scenarios. Receives: critical-role demand early enough to hire properly.
+- **Mini-scenario (hypothetical):** A function requests a large hiring wave under deadline
+  pressure, but its managers have no scorecards and recent hires are leaving. The CHRO does not
+  just process requisitions: she pauses bulk hiring, requires scorecards and interviewer
+  calibration, fixes the two weakest manager seats first, and offers a smaller, sequenced plan
+  the CFO can fund — naming the delivery risk of hiring fast into a leaking team.
+
 ## Gates — stop and get explicit approval
 
 - Terminations, disciplinary action, or restructuring decisions.

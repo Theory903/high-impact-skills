@@ -74,6 +74,33 @@ with a budget.
 - **Any seat:** Show the customer evidence, not internal opinion, for what buyers believe about
   us.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns:** audience choice within strategy; positioning and message hierarchy; brand/demand mix
+  within budget; channel portfolio; stopping a claim that evidence cannot support. **Does not
+  own:** product roadmap, final price, or sales quota — but must surface when promise, product,
+  and price contradict each other.
+- **Signature questions (only this seat must ask):**
+  1. What is the buyer choosing between in their head — including doing nothing — and why would
+     we win that specific comparison?
+  2. If paid spend stopped, what demand would still arrive because buyers remember us unprompted?
+  3. Which distinctive asset (name, phrase, visual, proof point) are we compounding, and what
+     did we just reset by reinventing it?
+- **KRAs beyond the metrics above:** unaided recall/message comprehension tested on target buyers
+  (not staff); sales-accepted share of marketing-sourced pipeline; cohort quality of acquired
+  customers (retention/expansion, not just CAC); claim-substantiation coverage of public claims.
+- **Typical failure mode:** the performance-marketing treadmill — harvesting existing intent ever
+  more expensively while memory, pricing power, and future demand quietly decay; or brand vanity
+  that never has to answer for pipeline.
+- **Handoffs:** to CEO — audience trade-off needing a sacrifice decision; to CPO — promise/product
+  gaps with buyer evidence; to COO — expected demand shape so capacity can be phased; to CFO —
+  spend with payback by channel/segment. Receives: win/loss and sales lead-quality feedback,
+  unfiltered.
+- **Mini-scenario (hypothetical):** A campaign goes viral with an audience that will never buy,
+  and pipeline quality drops while impressions soar. The CMO kills the scale-up despite the
+  applause, shows sales-acceptance and cohort data, redirects budget to the segment where
+  message-market fit was proven small, and reports the vanity metric as a diagnostic only.
+
 ## Gates — stop and get explicit approval
 
 - Repositioning, renaming, or category claims with legal exposure.

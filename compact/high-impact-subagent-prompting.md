@@ -4,7 +4,7 @@ source: ../skills/high-impact-subagent-prompting/SKILL.md
 ---
 # high-impact-subagent-prompting (compact)
 >NOTE Full prose wins. Shared: reasoning-protocol, output-formats.
-USE: task briefs/handoff contracts/checker prompts; delegating research/code/review/synthesis, parallel fan-out, grading output -> verifiable in-scope results.
+USE: task briefs/handoff contracts/checker prompts; delegating research/code/review/synthesis, parallel fan-out, checker-contract failures (checker graded own work; checker!=builder) -> verifiable in-scope results.
 NOT: agent architecture/routing/state machines -> agent-orchestration; LLM features in product code -> ai-coding.
 STANCE: brief=contract (outcome/boundaries/evidence/reality-disagrees). Subagent executes only brief; missing detail guessed silently. Write for competent stranger; ambiguity=unpriced risk to worker.
 LIM: fanout<=reviewable; least-privilege tools/access; irreversible/spend/external-send/scope-change -> ESC:parent G/APPR.

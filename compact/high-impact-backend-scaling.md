@@ -3,7 +3,7 @@ name: high-impact-backend-scaling
 source: ../skills/high-impact-backend-scaling/SKILL.md
 ---
 # high-impact-backend-scaling (compact; full wins)
-PURPOSE: scale working backend under load: FastAPI/Postgres pooling, queues/idempotency, Render autoscaling+caps, k6 own systems, observability, connection limits, rollback. USE: latency/throughput/connection-exhaustion/instance-limits. Assumes API works.
+PURPOSE: scale working backend under load: FastAPI/Postgres pooling, queues/idempotency, Render autoscaling+caps, k6 own systems, observability, connection limits, rollback. USE: latency/throughput/connection-exhaustion/instance-limits; payment state survives browser/session death (reconciliation). NOT double-charge bug->high-impact-backend. Assumes API works.
 NOT-FOR: API bugs/CRUD->high-impact-backend; architecture-from-scratch->high-impact-system-design; security hardening->high-impact-security.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: connections total < Postgres ceiling+headroom incl jobs/migrations/admin/deploys/background; load-test ONLY owned/authorised, never third parties.
@@ -25,3 +25,4 @@ CHK: [ ] same k6 scenario post-change vs baseline p95/p99/error/saturation, same
      [ ] prod metrics post-rollout vs pre-agreed rollback triggers; report actual cost change
 SUP: high-impact-system-design-hardcore (capacity/consistency trade-offs); high-impact-backend (behaviour bug under load).
 OUT: Bottleneck layer+evidence metrics-under-load | Baseline p50/p95/p99,error,saturation,instance/pool | Change scaled/tuned,new limits,cost delta | Connection maths instances x workers x pool vs ceiling | Load test k6 scenario/env before->after | Failure checks idempotency/timeouts/backpressure/instance-loss | Rollback how+metric triggers.
+REEL-REFINED: **Browser session is not the transaction.** Money flows: server-side state machine, idempotency keys, callback independent of redirect, ledger reconciliation, async settlement notification. A dead session must not kill or double a transaction. | Production engineering — idempotency, reconciliation, evals, safety — is the defensible skill; demos are common.

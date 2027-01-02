@@ -94,3 +94,72 @@ Rollout/rollback: migration steps, flags, abort trigger
 Unknowns: unmeasured inputs and untested failover, named plainly
 Next: smallest prototype or measurement that de-risks the design
 ```
+
+## Failure modes in depth
+
+| Mode | Early signal | Design counter-move |
+|---|---|---|
+| Hot partition | One shard/tenant/key takes disproportionate load; averages look fine | Per-key load distribution in estimates; salting/splitting/isolation; alarm on skew, not just total QPS |
+| Retry amplification | Timeout -> client retry -> queue growth -> more timeouts | Backoff + jitter + retry budgets + idempotency keys; shed load before queues saturate |
+| Cache stampede | Hot key expires; every request misses simultaneously | Locking/request coalescing, jittered TTL, stale-while-revalidate; cold-start plan |
+| Slow-not-down dependency | p99 latency climbs, threads/connections exhaust, no clean error | Timeouts, bulkheads (separate pools), circuit breaking, degraded mode per dependency |
+| Poison message | One malformed item redelivers forever, blocking ordering | Dead-letter after bounded attempts, quarantine + alert, replay tooling |
+| Split-brain failover | Two primaries accept writes during partition/promotion | Fencing/quorum/leases; promotion criteria written; failover tested, not assumed |
+| Clock skew | Ordering/expiry/lease logic breaks across nodes | Monotonic clocks for durations, logical ordering where it matters, skew bounds stated |
+| Partial deploy | Old and new versions run mixed schemas/protocols | Backward-compatible changes first, expand-then-contract migrations, versioned payloads |
+| Backfill self-DoS | Migration/backfill competes with production traffic | Rate-limited backfill, off-peak windows, abort trigger, progress checkpointing |
+| Cost blowup at peak | Egress/expensive-op tenant dominates bill, not request count | Per-tenant quotas + cost attribution; price peak, not just average |
+
+## Worked mini-example (illustrative arithmetic, assumptions labelled)
+
+URL shortener, assumed: 100M redirects/day (~1,160 avg read QPS; assume peak 5x avg =
+~5,800 read QPS), 1M new links/day (~12 write QPS avg). Record assumed 500 bytes incl.
+indexes: 1M x 500B = 0.5 GB/day, ~180 GB/year before replication; x3 replication ~540
+GB/year. Read:write ~100:1, so cache-first reads with the database as source of truth;
+strong consistency needed only for slug uniqueness (write path), eventual acceptable for
+click counters (batched increments, staleness bound named, e.g. minutes). Hot-key risk:
+one viral link — CDN/cache absorbs it; origin sees coalesced misses. What breaks first at
+10x: cache hit ratio and origin connection pool, not storage — so the design spends effort
+on stampede protection and pool sizing, not sharding. Verdict shape: one well-run database
+plus cache fits stated load; sharding now would be rent-free exoticism. Every number above
+is an assumption to replace with measured traffic, not a benchmark.
+
+## Checklist with pass/fail criteria
+
+- [ ] Estimates show avg and peak separately, read vs write, units checked, replication
+  overhead included. FAIL: single QPS number, no peak factor, storage without retention.
+- [ ] Invariant named; consistency chosen per data type with staleness bound where eventual.
+  FAIL: "eventually consistent" with no bound or no read-your-writes decision.
+- [ ] Shard key justified by dominant query; hot-key case analysed. FAIL: shard key chosen
+  by entity tidiness while dominant query cross-shards.
+- [ ] RPO/RTO stated; promotion trigger + split-brain prevention named; failover test
+  planned or explicitly untested. FAIL: "highly available" as an adjective.
+- [ ] Queues bounded with lag alarm, dead-letter, load-shedding decision pre-made.
+  FAIL: unbounded queue as shock absorber.
+- [ ] Every cache layer: TTL, invalidation trigger, stale window, stampede + cold-start plan.
+- [ ] Idempotency: retries/redelivery/timeout traced for money/send/book writes; dedup
+  retention stated. FAIL: exactly-once claimed from delivery semantics alone.
+- [ ] Cost per request/tenant at expected and peak; alternatives compared at same
+  load/reliability. FAIL: cheapest option priced at average, rival at peak.
+- [ ] Rollout/rollback: migration steps, flags, per-step verification, abort trigger.
+  FAIL: rollback = "redeploy previous version" after irreversible data change.
+- [ ] One read + one write traced end-to-end incl. cache miss, replica lag, redelivery.
+
+## Thresholds — starting points, not benchmarks
+
+Starting points to replace with measured limits: design headroom so peak sits comfortably
+below saturation of the scarcest resource (queueing delay grows nonlinearly near full
+utilisation — measure where your system bends); alarm on queue lag and per-key skew before
+user-visible latency; treat any untested failover as unavailable for planning until drilled.
+Availability/latency targets come from product need and cost, not copied nines: each extra
+nine is a budget decision, stated as one.
+
+## Anti-patterns
+
+- **Resume-driven architecture:** components chosen for novelty; each must pay rent vs
+  load/invariant or be cut.
+- **Average-load design:** sizing for mean QPS; peaks and hot keys are the design problem.
+- **Distributed by default:** microservices/sharding before one database is shown insufficient.
+- **Consistency hand-wave:** eventual everywhere, including balances/uniqueness/permissions.
+- **Queue as capacity:** buffering work the system can never drain; lag becomes silent data age.
+- **Untested resilience:** failover, rollback, and restore described but never exercised.

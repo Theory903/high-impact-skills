@@ -3,7 +3,7 @@ name: high-impact-agent-orchestration
 source: ../skills/high-impact-agent-orchestration/SKILL.md
 ---
 # high-impact-agent-orchestration (compact; full wins)
-PURPOSE: design/run multi-agent workflows: chaining, fan-out, routing, orchestrator-workers, evaluator-optimizer; worktree isolation, proof gates, cost routing. USE: too big|parallelisable|quality-critical for 1 pass.
+PURPOSE: design/run multi-agent workflows: chaining, fan-out, routing, orchestrator-workers, evaluator-optimizer; worktree isolation, proof gates, cost routing. USE: too big|parallelisable|quality-critical for 1 pass; agents prove work (failing-test-first|proof-before-merge).
 NOT-FOR: single straightforward task->direct; RAG quality->high-impact-rag-evals; agent/tool security vetting->high-impact-security.
 SHARED: ../shared/reasoning-protocol.md, output-formats.md; gates fast-cheap-routing.md.
 LIM: simplest pattern first; every agent justified (cost+latency+failure modes); loops bounded max-iter+no-progress-exit+cost-ceiling; budget tokens/time/retries per worker.
@@ -25,3 +25,4 @@ CHK: [ ] each output vs contract by !=author, proof artefacts attached !=describ
      [ ] cost/latency/failure-count vs estimate; orchestration >single-pass cost=>say so
 SUP: high-impact-security (tool/data access per agent); high-impact-quality (checker design/proof gates).
 OUT: Pattern chosen+why simpler insufficient | Decomposition worker->brief/inputs/contract/budget | Isolation worktrees/branches/file-ownership | Proof gate FAIL->PASS per deliverable | Checker who/what independent | Result merged+partial failures | Cost actual vs estimate tokens/time/money.
+REEL-REFINED: **Permanent human gates:** publishing, spending, sending and client-facing output never become fully autonomous by default; autonomy is earned gate by gate. | **Department memory + logbook:** each agent/department keeps memory files and a decision log; manage by feedback at correction speed, not by plan worship. One department maximum to start. | **Proof before merge:** a change is kept only with evidence — e.g. test fails without it, passes with it. Human-decision inbox for blockers; route work by outcome history and expiring allowance only within caps. | Agent count is not capability. 'N agents run the company' claims need deliverables, gates and logs before belief.

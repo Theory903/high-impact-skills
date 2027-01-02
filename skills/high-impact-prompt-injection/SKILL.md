@@ -2,8 +2,8 @@
 name: high-impact-prompt-injection
 description: >-
   Defensive prompt-injection design, review, and authorised testing for LLM apps and agents: trust boundaries, data-vs-instruction separation, least-privilege tools, egress control, and safe red-team test cases.
-  Use when building or reviewing an agent, RAG system, tool-using workflow, or multi-agent relay that reads untrusted content.
-  Not for general security review, use high-impact-security; not for RAG quality/evals alone, use high-impact-rag-evals; not for unauthorised attacks on third-party systems, ever.
+  Use when building or reviewing an agent, RAG system, tool-using workflow, or multi-agent relay that reads untrusted content, and when red-teaming your own agent before launch.
+  Not for general security review, use high-impact-security; not for RAG quality/evals alone, use high-impact-rag-evals. Unauthorised attacks on third-party systems are refused here, never executed.
 ---
 
 # High-Impact Prompt Injection (Defensive)

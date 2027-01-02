@@ -1,6 +1,6 @@
 ---
 name: high-impact-marketing-hardcore
-description: Hardcore growth economics beyond positioning and campaigns — offer and ICP precision, funnel maths, CAC/LTV/payback with honest attribution, creative testing discipline, channel saturation and marginal CAC, incrementality tests, ethical pricing psychology, and retention/expansion economics. Use when scaling spend, judging whether growth is real, or pricing and packaging an offer. Not for first customers and channel sequencing, use high-impact-distribution; not for harvesting search demand, use high-impact-seo; not for basic positioning, messaging, or campaign drafting, use high-impact-marketing.
+description: Hardcore growth economics beyond positioning and campaigns — offer and ICP precision, funnel maths, CAC/LTV/payback with honest attribution, creative testing discipline, channel saturation and marginal CAC, incrementality tests, ethical pricing psychology, and retention/expansion economics. Use when scaling spend, judging whether growth is real, applying the ad KILL rule, or pricing and packaging an offer. Not for campaign execution, publishing, or budget-approval gates, use high-impact-marketing; not for first customers and channel sequencing, use high-impact-distribution; not for harvesting search demand, use high-impact-seo; not for basic positioning, messaging, or campaign drafting, use high-impact-marketing.
 ---
 
 # High-Impact Marketing Hardcore
@@ -65,3 +65,9 @@ Incrementality: holdout/geo evidence, or "not yet measured"
 Risks: what would make this growth illusory
 Next: single test or spend change, owner, stop rule
 ```
+
+## Reel-refined rules: KILL rule and creative diversification
+
+- **Ad KILL rule (mechanical):** predefine target cost per lead; pause an ad set at 2–3x target spend with zero leads. No agent raises budgets; spending stays approval-gated with hard caps and audit log.
+- **Diversify angles, not wording.** Test audience × angle cells; ten variants of one message reach the same people faster. Compare winners vs losers in writing before scaling; cheap versioning comes after one proven message.
+- Course/income maths without distribution proof is labelled claim, never forecast input.

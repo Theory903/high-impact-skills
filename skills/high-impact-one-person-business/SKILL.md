@@ -1,6 +1,6 @@
 ---
 name: high-impact-one-person-business
-description: Run a solo service or product business with file-first deliverables, honest pricing, and compounding proof. Use when packaging offers, pricing, delivering client work, or turning finished work into pipeline. Not for hiring plans, fundraising, or multi-team operations.
+description: Run a solo service or product business with file-first deliverables, honest pricing, and compounding proof. Use when packaging offers, pricing, delivering client work, or turning finished work into pipeline. Not for hiring plans, fundraising, multi-team operations, or first-customer channel sequencing (high-impact-distribution).
 ---
 
 # High-Impact One-Person Business
@@ -111,3 +111,8 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 
 Plan/pitch/report format ([output-formats](../../shared/output-formats.md)): offer + deliverable,
 scope, tiers (illustrative pricing labelled), proof + consent status, risks, next.
+
+## Reel-refined rules: recurring file, blind test
+
+- Pick recurring work that ends in a file; mine job posts for repeated deliverables; teach agents via recorded checklists; blind-test output quality before selling; every edit becomes a rule.
+- Price on speed/outcome with illustrative tiers labelled as such; finished work is the pitch. Scale square → row → column only when quality holds. Distribution/trust remains the bottleneck.

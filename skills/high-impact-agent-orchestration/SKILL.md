@@ -1,6 +1,6 @@
 ---
 name: high-impact-agent-orchestration
-description: Design and run multi-agent workflows — prompt chaining, parallel fan-out, routing, orchestrator-workers and evaluator-optimizer loops, with worktree isolation, proof gates and cost routing. Use when a task is too big, parallelisable, or quality-critical for one agent pass. Not for a single straightforward task, do it directly; not for RAG quality measurement, use high-impact-rag-evals; not for security vetting of agents/tools, use high-impact-security.
+description: Design and run multi-agent workflows — prompt chaining, parallel fan-out, routing, orchestrator-workers and evaluator-optimizer loops, with worktree isolation, proof gates and cost routing. Use when a task is too big, parallelisable, or quality-critical for one agent pass, and when agents must prove their work (failing-test-first, proof-before-merge gates). Not for a single straightforward task, do it directly; not for RAG quality measurement, use high-impact-rag-evals; not for security vetting of agents/tools, use high-impact-security.
 ---
 
 # High-Impact Agent Orchestration
@@ -54,3 +54,10 @@ Checker: who/what verified, independent of builders
 Result: merged output + partial failures, if any
 Cost: actual vs estimate (tokens/time/money)
 ```
+
+## Reel-refined rules: departments, logbooks, proof
+
+- **Permanent human gates:** publishing, spending, sending and client-facing output never become fully autonomous by default; autonomy is earned gate by gate.
+- **Department memory + logbook:** each agent/department keeps memory files and a decision log; manage by feedback at correction speed, not by plan worship. One department maximum to start.
+- **Proof before merge:** a change is kept only with evidence — e.g. test fails without it, passes with it. Human-decision inbox for blockers; route work by outcome history and expiring allowance only within caps.
+- Agent count is not capability. 'N agents run the company' claims need deliverables, gates and logs before belief.

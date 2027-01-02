@@ -87,3 +87,11 @@ Pivot criteria: result and date that would force a change
 Risks: what kills this first, and what is not yet known
 Next: this week's user contact or build step, with owner
 ```
+
+## Reel-refined rules: customers, assets, principle
+
+- **Customers before building.** No roadmap expansion until 1–2 named real customers/pilots exist or a dated plan to get them; a paying client's complaint outranks any new tool.
+- **Pick by starting assets.** Rank ideas by what you already have: laptop+customers first, then deep tech, licence/regulated, physical assets, government/space. An idea needing assets you lack is deferred, not fantasised.
+- **Moat filter.** Score S/A/B/F before building; generic software/content a lab can copy is F-tier unless distribution, proprietary data, trust or workflow embedding lifts it.
+- **One deciding principle.** Write the single principle that resolves later choices (what you will not do); revisit only with evidence, not fashion. Survivorship warning: copy mechanisms, not biographies.
+- **Credits are runway.** Check startup credits/grants eligibility/expiry/company-domain requirements before paying list price; never let expiring credits choose the architecture.

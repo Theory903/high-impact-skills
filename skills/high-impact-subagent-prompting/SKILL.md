@@ -4,7 +4,8 @@ description: >-
   Write task briefs, handoff contracts, and checker prompts for subagents so
   delegated work returns verifiable, in-scope results. Use when delegating
   research, code, review, or synthesis to another agent, fanning work out in
-  parallel, or grading an agent's output. Not for designing agent
+  parallel, or fixing checker contracts (checker graded its own work;
+  checker must differ from builder). Not for designing agent
   architecture, routing, or state machines — use agent-orchestration. Not for
   building LLM features in product code — use ai-coding.
 ---

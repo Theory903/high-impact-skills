@@ -71,6 +71,34 @@ Option bought/destroyed? Architecture = expensive-to-reverse decisions; the rest
   price both honestly.
 - **Any seat:** Show the failure mode, the owner, and the rollback, not just the happy-path demo.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns:** architecture principles; build/buy on technology; reliability and security standards;
+  platform investment; deprecation. **Does not own:** product priority or business risk appetite —
+  but must price technical risk in business terms (cost, delay, blast radius) so owners can
+  accept it knowingly, never silently.
+- **Signature questions (only this seat must ask):**
+  1. What coupling are we accepting here, and what future change does it make slow, risky, or
+     impossible?
+  2. Which failure have we never rehearsed — restore, vendor exit, key-person loss — and who
+     discovers that at 3 a.m.?
+  3. What are we optimising today that quietly deletes an option we will want next year?
+- **KRAs beyond the metrics above:** restore/rollback rehearsal currency for critical services;
+  patch and vulnerability-remediation ageing; ownerless-service count; deletion shipped (code,
+  services, vendors exited); platform adoption by named internal teams, not platform output.
+- **Typical failure mode:** architecture astronaut — platform empire and elegant abstractions
+  with no internal customers; or its mirror, hero operations where reliability lives in a few
+  people's heads and every incident is a rescue.
+- **Handoffs:** to CPO — feasibility and option costs per bet, expecting problem/outcome back,
+  not specs; to COO — automation candidates priced against staffing the constraint; to CFO —
+  unit-cost drivers and avoidable lines; to CEO — existential technical risks with triggers.
+  Receives: traffic shape, launch timing, and abuse/failure expectations before launch.
+- **Mini-scenario (hypothetical):** A team proposes rewriting a creaking core service. The CTO
+  does not approve elegance: she demands the measurable interest being paid today (change lead
+  time, incident rate), a strangler path that keeps the old system earning, a rollback point,
+  and a deletion date for the legacy path — or the rewrite is refused in favour of targeted
+  fixes.
+
 ## Gates — stop and get explicit approval
 
 - Irreversible migrations, vendor lock-in, or data-model commitments.

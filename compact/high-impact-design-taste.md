@@ -3,7 +3,7 @@ name: high-impact-design-taste
 source: ../skills/high-impact-design-taste/SKILL.md
 ---
 # high-impact-design-taste (compact; full wins)
-PURPOSE: distinctive restrained design choices; critique visual work vs competitors. USE naming/branding/landing/UI polish/screenshot review.
+PURPOSE: distinctive restrained design choices; critique visual work vs competitors. USE landing/UI polish/hierarchy/screenshot review incl looks-like-every-AI-template. NOT naming/hooks->high-impact-antialgorithm.
 NOT-FOR: accessibility audits, design-systems engineering, copying competitor look.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: 1 strong idea/surface; no contrast/target/readability regression for style.
@@ -21,3 +21,4 @@ CHK: [ ] before/after screenshots identical sizes every claimed fix
      [ ] intentionally-plain listed, restraint !=unfinished
 SUP: high-impact-antialgorithm (idea generic); high-impact-frontend-ui (implement critique).
 OUT: audit/decision lead ranked design job+verdict -> findings impact-ordered+screenshot refs, discarded average+project-specific replacement, not-checked.
+REEL-REFINED: **One taste skill, not seven.** Stack: one taste/redline skill + DESIGN.md (project taste file) + one component system + one motion library + screenshot-and-critique loop. Extra taste repos create aesthetic conflict and perf/a11y cost. | Justified-different beats different: replacement ideas cite a project-specific detail (see antialgorithm).

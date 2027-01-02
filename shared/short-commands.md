@@ -79,7 +79,7 @@ Rules:
 | `/hi eval-live <output>` | live-evals | Blind rubric judging, drift, regression gate |
 | `/hi unique <thing>` | unique-algorithm | Map competitor default, diverge mechanism |
 | `/hi think-lang <domain>` | thinking-language | New terms/notation, glossary, test |
-| `/hi benchmark <output>` | quality-floor | Blind compare vs benchmark, pass/reject |
+| `/hi benchmark <output>` | live-evals | Blind compare vs benchmark, pass/reject |
 | `/hi cache-graph <system>` | graph-caching | Dependency invalidation, semantic cache verify |
 | `/hi memory <agent>` | memory-heads | Heads, write/read/forget, provenance |
 | `/hi lazy <thing>` | lazy-smart | Reuse ladder: delete/reuse/configure/extract before building |
@@ -118,6 +118,11 @@ Rules:
 | `/hi growth-maths <funnel>` | marketing-hardcore | CAC/LTV/payback, saturation, holdout |
 | `/hi seo-harvest <site>` | seo | Question queries, CTR vs position, answer pages |
 | `/hi customers <n>` | distribution | First-customers order, consent-safe outreach |
+| `/hi sales <pipeline>` | sales-system | Signal outreach, discovery, pipeline, paid pilot |
+| `/hi fde <client>` | forward-deployed | Smallest adopted slice, adoption proof, handover |
+| `/hi retrieval <corpus>` | retrieval-architecture | Chunking, hybrid, rerank, structure-aware design |
+| `/hi workflow <process>` | workflow-automation | Glue vs judgement, idempotency, approval nodes |
+| `/hi self-host <service>` | self-hosted-workspace | Build-vs-buy, deliverability, backup/exit test |
 | `/hi write <thing>` | writing | Final copy, one true thing, ready to send |
 
 ## Money and data
@@ -143,7 +148,7 @@ and opinions go to qualified professionals.
 | `/hi vc <pitch>` | personas: venture lens | Market, moat, why now, unit economics |
 | `/hi gpm <product>` | personas: Google-style PM | User metrics, scale, experiment design |
 | `/hi staff <design>` | personas: staff engineer | Reliability, complexity budget, failure modes |
-| `/hi fde <pilot>` | personas: FDE | Adoption in real workflow, friction hunt |
+| `/hi fde-lens <pilot>` | personas: FDE | Adoption in real workflow, friction hunt |
 | `/hi customer <offer>` | personas: sceptical customer | Why switch, why pay, why now — or walk |
 | `/hi ceo <decision>` | thinking-ceo | Capital allocation, sacrifice, kill/pivot |
 | `/hi cto <decision>` | thinking-cto | Build/buy, debt interest, error budgets |

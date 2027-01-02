@@ -1,6 +1,6 @@
 ---
 name: high-impact-backend-scaling
-description: Scale a working backend under load — FastAPI/Postgres connection pooling, queues and idempotency, Render autoscaling and its caps, k6 load tests on your own systems, observability, connection limits and rollback. Use when latency, throughput, connection exhaustion, or instance limits are the problem. Not for general API bugs or CRUD correctness, use high-impact-backend; not for choosing an architecture from scratch, use high-impact-system-design; not for security hardening, use high-impact-security.
+description: Scale a working backend under load — FastAPI/Postgres connection pooling, queues and idempotency, Render autoscaling and its caps, k6 load tests on your own systems, observability, connection limits and rollback. Use when latency, throughput, connection exhaustion, or instance limits are the problem, and when payment/transaction state must survive browser or session death (reconciliation after session loss). Not for a double-charge bug in a working service, use high-impact-backend; Not for general API bugs or CRUD correctness, use high-impact-backend; not for choosing an architecture from scratch, use high-impact-system-design; not for security hardening, use high-impact-security.
 ---
 
 # High-Impact Backend Scaling
@@ -54,3 +54,8 @@ Load test: k6 scenario, environment, before → after results
 Failure checks: idempotency, timeouts, backpressure, instance loss
 Rollback: how, and the metric triggers for using it
 ```
+
+## Reel-refined rules: payment-grade state
+
+- **Browser session is not the transaction.** Money flows: server-side state machine, idempotency keys, callback independent of redirect, ledger reconciliation, async settlement notification. A dead session must not kill or double a transaction.
+- Production engineering — idempotency, reconciliation, evals, safety — is the defensible skill; demos are common.

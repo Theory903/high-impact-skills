@@ -4,7 +4,7 @@ source: ../skills/high-impact-grounding/SKILL.md
 ---
 # high-impact-grounding (compact; full wins)
 PURPOSE: verify outputs load-bearing claims retrieved evidence, quote/paraphrase, date/source/author, numeric recompute, identifier exactness, uncertainty labels, claim-source audit. USE check draft/report/email/AI text pre-publish/send.
-NOT-FOR: research itself->high-impact-research; RAG metrics->high-impact-rag-evals; code correctness->high-impact-quality.
+NOT-FOR: research itself->high-impact-research; client-email craft/send decision->high-impact-writing; RAG metrics->high-impact-rag-evals; code correctness->high-impact-quality.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: depth=stakes cost-if-wrong private|client|public|sent; load-bearing first, verifying adjectives wrong-number ships=theatre.
 PF: [ ] stakes+load-bearing claims reader acts/repeats extracted EXPECT verify those first
@@ -26,3 +26,4 @@ CHK: [ ] audit table every load-bearing row, supported/unsupported/contradicted 
      [ ] uncertainty labels survive final text reader-visible, !=audit only
 SUP: high-impact-research (evidence gather); high-impact-rag-evals (retrieval quality); high-impact-quality (code artefact); high-impact-marketing-hardcore (marketing economics); high-impact-grilling (premise survival).
 OUT: Verdict safe publish/send|safe after fixes|not safe+why | Audit claim|source|verdict|fix | Numbers recomputed units/denominators | Identifiers confirmed character-for-character | Uncertainty observed/assumed/unknown | Gaps unverified+what verifies | Next publish|fix|research.
+REEL-REFINED: Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.

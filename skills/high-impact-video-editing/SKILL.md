@@ -124,3 +124,8 @@ Verification: rendered file watched where, frame/audio checks, fixes made
 Not checked: versions, platforms, or rights not yet confirmed
 Next: approval needed, or publish step with owner
 ```
+
+## Reel-refined rules: toolbox, render loop
+
+- Repos are a toolbox, not a studio: the skill is render → inspect → iterate. Verify exact repo/owner for every named tool; star counts in reels are claims.
+- Cheapest useful pair first (audio analysis + FFmpeg-class editing, local, no keys). Code-rendered video/versioning only after one proven message. High-privilege bridges (e.g. Blender MCP) audited, scoped, dry-run.

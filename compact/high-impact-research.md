@@ -6,7 +6,7 @@ source: ../skills/high-impact-research/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-research/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
 PURPOSE: deep research: decision-tied framing, primary-first hierarchy, independent triangulation, dated claims, contradictions, citation discipline, labelled inference synthesis.
 USE: decision needs evidence documents|data|web pre-commit.
-NOT-FOR: finished draft verification->high-impact-grounding; market campaign->high-impact-marketing; dataset statistics->high-impact-data-science-hardcore.
+NOT-FOR: finished draft verification->high-impact-grounding (vendor claim investigation=research); lead-magnet gate->find public source here, do not comment; market campaign->high-impact-marketing; dataset statistics->high-impact-data-science-hardcore.
 LIM: no finding could change plan -> stop; question answerable wrong: "Is X true, for whom, as of when?"
 PF: [ ] decision+answer-that-changes-it EXPECT named; [ ] frame EXPECT question|decision|deadline|stopping rule; compound split, own evidence each.
 ## NORMAL
@@ -30,3 +30,14 @@ publish findings OR send client final -> G/APPR:owner.
 CHK: [ ] links EXPECT support sentence, not topic only; [ ] key claims EXPECT primary OR 2 independent secondary, single-source flagged; [ ] dates EXPECT source|data|accessed present, not conflated; [ ] synthesis EXPECT source|inference|unknown marked; unmarkable=cut|research.
 SUP: high-impact-grounding=draft claims audit; high-impact-data-science-hardcore=dataset statistics; high-impact-grilling=question may be wrong; high-impact-marketing=findings->positioning|campaign; high-impact-rag-evals=private corpus retrieval.
 OUT: Answer(finding 1-2 sentences+confidence); Question+decision; Evidence table(claim|source tier,date|link|accessed); Contradictions(disagreement+weighing); Inference(labelled beyond sources); Unknowns(gaps|dead ends|single-source); Stopping rule(saturation|deadline, more-time change); Next(decision enabled OR one search worth doing).
+## FAIL-MODES
+echo triangulation (5 rewrites 1 release=1 source) -> trace origin; survivorship sampling -> search failures|shutdowns|post-mortems; recency theatre -> weight tier+method, date key only fast topics; denominator loss ("doubled" no base|population|period) -> extract w/ denominator or UNUSABLE; quote drift -> quote primary wording load-bearing; confirmation search -> paired counter-query failures|criticism|dissenters; paywall ghost -> cite only read, record dead end; synthesis creep -> 3-layer labels survive into final; stale "currently" -> accessed date + re-check fast claims pre-delivery.
+EX: adopt Tool X? split (1) integration Y (2) cost at volume (3) vendor viability. (1) docs+trial > comparison blogs: Y=beta, limits confirmed; (2) pricing page accessed-date vs stale review -> contradiction reported, page trusted; (3) aggregator/social only -> UNKNOWN, no plausible fill. Counter-search "X migration away|outage" finds omitted limitation. OUT: bounded pilot supported, full commit BLK on (3), stopping=deadline, next search named, confidence per sub-question.
+CHK+: [ ] decision+what-changes-it BEFORE search; FAIL no decision|no answer changes plan
+     [ ] load-bearing claim EXPECT owner|exact wording|date|evidence|exact link|accessed; FAIL homepage|search-page cite
+     [ ] independence EXPECT diff authors|data|methods; FAIL 1 origin counted many
+     [ ] counter-evidence searched+reported incl none-found; [ ] contradictions weighed tier|recency|method, never averaged
+     [ ] layers labelled final: sources|inference|unknown; [ ] dead ends recorded; [ ] stopping rule + more-time change
+LIM-START(starting points, not benchmarks): low-stakes reversible=1 primary OR 2 independent secondary/load-bearing claim; high-stakes|irreversible=primary+counter-search+G/CHK citations; saturation=2 rounds no new load-bearing claims|contradictions; "established"=primary+independent corroboration, "reported"=single-source, unknown stays unknown.
+ANTI: citation stuffing (links support topic not sentence); summary-of-summaries; expertise-by-engagement; false balance primary vs opinion; question drift (easier adjacent answered as asked); unbounded research (thoroughness=procrastination).
+REEL-REFINED: **Comment-gate = marketing signal.** Go straight to the public source (repo/guide/paper); never comment/DM for access when the source is public, and never treat gate engagement as quality evidence. | Label creator claims unproven (reply rates, agent counts, run rates, benchmarks) until primary evidence; verify repo identity — reels misspell owners and contradict star counts.

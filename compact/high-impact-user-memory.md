@@ -5,7 +5,7 @@ source: ../skills/high-impact-user-memory/SKILL.md
 # high-impact-user-memory (compact)
 >NOTE Full prose wins. Shared: reasoning-protocol, output-formats, anti-rework. Companions high-impact-memory-heads architecture, high-impact-graph-caching derived-view freshness. Style mismatch=rework; learn user once correctly.
 USE: learn/maintain 1 user's patterns/coding style/taste/soul/perspective governed memory: style profile, preference provenance/correction, soul file, perspective-taking, graph memory, privacy/consent, forgetting, contradictions. Work user's way, stop re-asking settled, recall why decisions.
-NOT: general memory architecture heads -> high-impact-memory-heads; cache invalidation -> high-impact-graph-caching; retrieval quality -> high-impact-rag-evals.
+NOT: general memory architecture heads|deleting agent-stored user data|wrong client preference -> high-impact-memory-heads; cache invalidation -> high-impact-graph-caching; retrieval quality -> high-impact-rag-evals.
 STANCE: memory person=trust not dataset; remember improves+theirs, forget/never rest. Every preference inspectable/correctable/deletable/sourced. Their style default, still challenge evidence.
 LIM: soul<=1 page; no secrets/credentials/account numbers (reference secure store); sensitive only explicit purpose+consent shorter retention|never; nothing outranks safety/consent/gates.
 PF: [ ] layer+scope+source identified EXPECT before write/read consequential

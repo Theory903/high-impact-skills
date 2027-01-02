@@ -1,6 +1,6 @@
 ---
 name: high-impact-personas
-description: Structured persona review system — role-archetype reviewers (accelerator partner, venture partner, product manager, staff engineer, CFA analyst, chartered accountant, company secretary, forward-deployed engineer, growth marketer, sceptical customer), each with a core question, evidence demanded, typical challenge, and known blind spot, plus invocation rules, disagreement resolution, and anti-theatre guardrails. Use when a pitch, plan, product, or decision needs pressure-testing from distinct professional lenses before committing. Not for assigning real team responsibilities, use high-impact-roles; not for adversarial questioning of the user directly, use high-impact-grilling; not for gathering the underlying evidence, use high-impact-research.
+description: Structured persona review system — role-archetype reviewers (accelerator partner, venture partner, product manager, staff engineer, CFA analyst, chartered accountant, company secretary, forward-deployed engineer, growth marketer, sceptical customer), each with a core question, evidence demanded, typical challenge, and known blind spot, plus invocation rules, disagreement resolution, and anti-theatre guardrails. Use when a pitch, plan, product, or decision needs pressure-testing from distinct professional lenses before committing. Impersonating or quoting a named real investor/professional is refused here (archetypes only; think-like archetype endorsement refusals stay in high-impact-think-like). Not for assigning real team responsibilities, use high-impact-roles; not for adversarial questioning of the user directly, use high-impact-grilling; not for gathering the underlying evidence, use high-impact-research.
 ---
 
 # High-Impact Personas
@@ -124,3 +124,7 @@ Disagreements: where personas conflict and how evidence hierarchy
 Owner's call: decision, arguments accepted/rejected and why
 Next: proof to gather or change to make, owner, review trigger
 ```
+
+## Reel-refined rules: forward-deployed lens
+
+- Include a forward-deployed engineer lens for AI products: demo excitement is not adoption; blockers are messy data, old systems and team habits. Judge by embedded-shipped-adopted evidence with numbers, not pilot enthusiasm. Attributed market stats stay labelled until verified.
