@@ -1,5 +1,7 @@
 # Changelog
 
+- Reel 43 refinement (follow-up commit): data-story explainer format (video-editing), whose-number scope check (grounding), compete-with-the-habit + price/format localisation (startup), + compacts; eval case 285 added (285 cases).
+
 ## Source maps completed 82/82 (2027-01-02, unreleased)
 - Remaining 47 skills got verified source maps + compact SRC pointers (official/standards > academic > canonical books > practitioner, per shared/source-of-truth.md); source-map coverage 35/82 -> 82/82. Every named source web-verified before inclusion; unverifiable candidates dropped, meta/process skills state pack evals as primary where no external standard governs.
 - Independent checker spot-check: 24 sampled sources, 23 pass, 1 fix (GPTCache co-author), 0 fail, no fabrication.

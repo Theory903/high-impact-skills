@@ -90,3 +90,4 @@ Next: publish, fix listed items, or send back for research
 ## Reel-refined rules: claim hygiene
 
 - Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.
+- **Whose number is it? (reel 43).** Entity total vs partner share, gross vs net, signups vs actives, period and denominator stated for every published figure. Mixing scopes across a comparison (JV total loss vs one partner's share) fabricates the trend even when each number is real.

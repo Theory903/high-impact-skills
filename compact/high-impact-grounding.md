@@ -31,3 +31,4 @@ OUT: Verdict safe publish/send|safe after fixes|not safe+why | Audit claim|sourc
 SRC: SKILL.md Source map (shared/source-of-truth primary; Crossref/W3C PROV-O > Booth-et-al/Bergstrom-West/Huff > Walters-Wilder/Ji-et-al); hierarchy shared/source-of-truth.md — verify live, cite in output.
 EX: pitch "cuts costs 40%, 10k users" -> 40%=1 pilot no denominator, users=signups not actives; relabel source/date/strength or cut pre-send; BAD keep wording, arithmetic ok. OUT verdict|claim audit|recomputed|identifiers|uncertainty|gaps|next.
 REEL-REFINED: Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.
+REEL43: state whose number (entity vs partner share, gross/net, denominator/period); mixed scopes fabricate trends from real numbers.

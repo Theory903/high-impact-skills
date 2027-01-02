@@ -135,3 +135,4 @@ Next: this week's user contact or build step, with owner
 - **Moat filter.** Score S/A/B/F before building; generic software/content a lab can copy is F-tier unless distribution, proprietary data, trust or workflow embedding lifts it.
 - **One deciding principle.** Write the single principle that resolves later choices (what you will not do); revisit only with evidence, not fashion. Survivorship warning: copy mechanisms, not biographies.
 - **Credits are runway.** Check startup credits/grants eligibility/expiry/company-domain requirements before paying list price; never let expiring credits choose the architecture.
+- **Compete with the habit, not the category (reel 43).** Name the existing substitute already doing the job (chai stall, spreadsheet, WhatsApp group) and beat it on its terms; localise price/format/menu to the market instead of transplanting a format and blaming the market.

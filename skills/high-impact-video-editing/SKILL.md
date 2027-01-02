@@ -217,3 +217,4 @@ Next: approval needed, or publish step with owner
 
 - Repos are a toolbox, not a studio: the skill is render → inspect → iterate. Verify exact repo/owner for every named tool; star counts in reels are claims.
 - Cheapest useful pair first (audio analysis + FFmpeg-class editing, local, no keys). Code-rendered video/versioning only after one proven message. High-privilege bridges (e.g. Blender MCP) audited, scoped, dry-run.
+- **Data-story explainer format (reel 43).** Counterintuitive number first, incumbent-substitute contrast (the habit already doing the job), adaptation arc, reversal punchline. Every on-screen number verified against primary reporting before render, stating whose number it is; a wrong headline stat kills the format's credibility.
