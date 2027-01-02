@@ -1,5 +1,10 @@
 # Changelog
 
+- Reel 47 refinement: stage-proof ladder (prove/fund pairs pre-seed→Series C+), prove-before-spend gate for any budget ask, geography/date/median caveats mandatory for round-size citations, founder-led→team-led transition as explicit stage risk (startup + compact); eval case 289 added (289 cases).
+- Reel 46 refinement: adjective→directive translation table (premium/modern/clean/bold/playful → named system terms with values in DESIGN.md, screenshot-checkable) in design-taste; motion budget + WebGL hero gate (purpose, perf budget, mobile/static fallback, reduced-motion) in frontend; + compacts; eval case 288 added (288 cases).
+
+- Reel 45 refinement: model-tiering by role (orchestrator plans/verifies, cheap workers execute, escalate on verification failure), compaction threshold tunable ~40%/~60% with state files written before compaction, cost-per-verified-outcome metric, parallelism guardrail (disjoint slices, one merge owner, checker ≠ builder) — agent-orchestration, subagent-prompting, auto + compacts; eval case 287 added (287 cases).
+
 - Reel 44 refinement: scroll-scrubbed film-site pattern — progressive frame loading, non-linear scroll→time holds, single-shader effects/chroma-key text, procedural Web Audio (frontend); palette sampled from source frames (design-taste); reference-frame continuity + bidirectional no-cuts/shake/flicker constraints (video-editing); build-don't-save artefact rule (antialgorithm), + compacts; eval case 286 added (286 cases).
 
 - Reel 43 refinement (follow-up commit): data-story explainer format (video-editing), whose-number scope check (grounding), compete-with-the-habit + price/format localisation (startup), + compacts; eval case 285 added (285 cases).

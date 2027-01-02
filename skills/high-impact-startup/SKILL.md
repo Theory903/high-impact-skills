@@ -136,3 +136,14 @@ Next: this week's user contact or build step, with owner
 - **One deciding principle.** Write the single principle that resolves later choices (what you will not do); revisit only with evidence, not fashion. Survivorship warning: copy mechanisms, not biographies.
 - **Credits are runway.** Check startup credits/grants eligibility/expiry/company-domain requirements before paying list price; never let expiring credits choose the architecture.
 - **Compete with the habit, not the category (reel 43).** Name the existing substitute already doing the job (chai stall, spreadsheet, WhatsApp group) and beat it on its terms; localise price/format/menu to the market instead of transplanting a format and blaming the market.
+- **Stage-proof ladder: prove, then fund (reel 47).** Each stage's money buys only what the previous proof de-risked:
+
+  | Stage | Prove first | Then fund |
+  |---|---|---|
+  | Pre-seed | Costly problem, named sufferers | Working pilot |
+  | Seed | Paying demand | Retention |
+  | Series A | Repeatable sales motion | Sales channel scale-up |
+  | Series B | Efficient growth (unit economics hold) | Capacity |
+  | Series C+ | Room to expand | Market expansion |
+
+  Gate for any budget ask, funded or bootstrapped: "what must be proven before spending on X, and what evidence would stop the spend?" Revenue and credits fund the next proof the same way. Two mandatory caveats when citing round sizes: geography/date/median — e.g. US median rounds (Q1 2025, KPMG Venture Pulse/PitchBook as credited) are not India, not current, and medians hide skew; verify live before use. Name the founder-led → team-led transition explicitly as a stage risk: what the founder personally sells/delivers must become a repeatable team motion before channel/capacity money makes sense.
