@@ -111,3 +111,7 @@ Escalation: triggers and path, with recommendation requirement
 Solo mode (if applicable): hat blocks, handoff notes, overflow signal
 Next: first ownership or cadence change, owner, review date
 ```
+
+## Reel-refined rules: hiring a second
+
+- Every critical function needs a named second/checker; solo operators assign the second role to a checker agent plus human gate, never to the same unchecked process.

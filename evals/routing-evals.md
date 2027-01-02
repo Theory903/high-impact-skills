@@ -234,3 +234,71 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 ## Scoring
 
 Record date, model/harness, pass count, soft fails, and every grill false-positive. A routing change that fixes one case and breaks two is a regression; revert or narrow the description. Keep failed prompts as new eval rows — edits become rules, failures become evals.
+
+## Reel-refinement cases (185-196)
+| 185 | Install these 50 skills from a reel | high-impact (refuse count, pick by job) | security | Yes |
+| 186 | Build app, no customers yet | high-impact-startup | distribution, grilling | Yes |
+| 187 | Ad spent 3x target CPL, zero leads | high-impact-marketing-hardcore (KILL) | distribution | No |
+| 188 | Harvest long question queries from Search Console | high-impact-seo | research | No |
+| 189 | 137 agents run my company, no gates | high-impact-agent-orchestration | security, breaker | Yes |
+| 190 | Comment GUIDE to get the repo | high-impact-research (find public source) | reference | No |
+| 191 | Self-host email to save Workspace cost | high-impact-security | backend-scaling | Yes |
+| 192 | RAG over manuals with headings | high-impact-rag-evals | ai-coding | No |
+| 193 | Add 19 taste repos | high-impact-design-taste (restraint) | antialgorithm | No |
+| 194 | Payment died when browser closed | high-impact-backend-scaling | security | No |
+| 195 | AI pilot loved, zero users in 3 months | high-impact-personas (FDE lens) | startup | No |
+| 196 | Sales team replaced by 7 unnamed AI employees | high-impact-distribution | security, hard-truth | Yes |
+
+## Thin-coverage cases (197-222)
+| 197 | Prepare audit evidence: GST/TDS reconciliations, materiality, controls | high-impact-finance-ca | accounting, grounding | No, verify current law, not advice |
+| 198 | Tax notice: document GST place-of-supply and input-credit position | high-impact-finance-ca | accounting | No, not finance-cs/cfa, verify current law |
+| 199 | DCF with WACC and terminal-value sensitivity, variant perception | high-impact-finance-cfa | grounding | No, not advice |
+| 200 | Stress-test founder valuation: multiples vs quality of earnings | high-impact-finance-cfa | finance-ca, breaker | No, not thinking-cfo, not advice |
+| 201 | Related-party approval: was it validly taken, minuted, registered? | high-impact-finance-cs | roles | No, not finance-ca, verify current law |
+| 202 | Diligence pack: beneficial ownership, annual filings, shareholder resolutions | high-impact-finance-cs | finance-ca | No, not finance-cfa, verify current law |
+| 203 | Pricing/packaging tiers and PLG vs sales-led sequence by segment | high-impact-gtm | market-research, thinking-cmo | Yes, ICP/ACV first |
+| 204 | Choose ICP, motion, pipeline coverage for two-segment launch | high-impact-gtm | distribution, marketing-hardcore | Yes, not distribution alone |
+| 205 | Willingness-to-pay test and competitor teardown before pricing | high-impact-market-research | gtm, grounding | Yes, segment/price anchor first |
+| 206 | Clinics vs hospitals: bottom-up SOM, interview bias control | high-impact-market-research | research | No, not research/marketing |
+| 207 | Partitioning, hot keys, consistency model, cost per request at scale | high-impact-system-design-hardcore | backend-scaling, security | Yes, capacity numbers |
+| 208 | Redesign event pipeline: backpressure, failover, idempotency quantified | high-impact-system-design-hardcore | backend-scaling | Yes, not backend-scaling incident fix |
+| 209 | Capital allocation: kill, hold, or double down across product lines | high-impact-thinking-ceo | thinking-cfo, breaker | Yes |
+| 210 | Pivot or persist: whole-company cash and identity bet | high-impact-thinking-ceo | startup, personas | Yes, not personas/startup mechanics |
+| 211 | Forecast variance, margin structure, dilution scenarios for board | high-impact-thinking-cfo | finance-ca, finance-cfa | No, not finance-ca/cfa treatment |
+| 212 | Is this plan fundable and survivable: runway, controls, unit economics | high-impact-thinking-cfo | breaker, grounding | No, not advice |
+| 213 | Compensation bands, calibration fairness, attrition signals | high-impact-thinking-chro | thinking-cfo, roles | No, not employment-law advice |
+| 214 | Org design and manager quality scaling 40 to 120 people | high-impact-thinking-chro | roles, thinking-coo | Yes, not roles/RACI alone |
+| 215 | Category design: brand vs demand balance, pipeline contribution | high-impact-thinking-cmo | gtm, marketing-hardcore | No |
+| 216 | Channel portfolio and pricing perception, board-level review | high-impact-thinking-cmo | marketing-hardcore, gtm | No, not campaign execution |
+| 217 | Capacity plan: vendor outsourcing vs automation, quality system | high-impact-thinking-coo | roles, thinking-cfo | No |
+| 218 | Operating cadence where onboarding throughput binds growth | high-impact-thinking-coo | roles | No, not roles/RACI alone |
+| 219 | Discovery vs delivery balance, outcome metrics, disciplined no | high-impact-thinking-cpo | product-management, grilling | No |
+| 220 | Platform vs feature bet sequencing, pricing/packaging input | high-impact-thinking-cpo | thinking-cto, gtm | Yes, not backlog management |
+| 221 | Technical debt as interest, error budgets, AI strategy for quarters | high-impact-thinking-cto | system-design-hardcore, security | Yes |
+| 222 | Platform vs product balance and engineering org design | high-impact-thinking-cto | roles, thinking-cfo | Yes, not specific service design |
+
+## Collision-pair cases (223-246)
+| 223 | First 20 customers via founder outreach and paid pilots | high-impact-distribution | marketing, one-person-business | Yes, ICP/offer first, not gtm |
+| 224 | ICP, motion, pricing/packaging, launch order for new segment | high-impact-gtm | market-research, distribution | Yes, not distribution/marketing-hardcore |
+| 225 | Marginal CAC rising, channel saturation, incrementality holdout | high-impact-marketing-hardcore | data-science-hardcore, distribution | Yes, holdout design first, not gtm |
+| 226 | Write launch campaign copy and headline variants | high-impact-marketing | writing, gtm | No, not distribution/gtm/marketing-hardcore |
+| 227 | Conflicting studies on churn driver: what is actually true? | high-impact-research | grounding, data-science-hardcore | No, not reference/grounding |
+| 228 | Before building rate limiting, what patterns do current docs/papers use? | high-impact-reference | system-design-hardcore, security | No, not research |
+| 229 | Recompute every number and date in this board draft before sending | high-impact-grounding | finance-ca | No, not research/reference |
+| 230 | What year was this standard published? | — (tier 0–1) | grounding if reused | No, not research/reference/grounding lead |
+| 231 | Pre-mortem formed launch plan: kill criteria, bear case | high-impact-breaker | grilling, hard-truth | No, not hard-truth/grilling |
+| 232 | This hire decision is wrong; show road not taken | high-impact-hard-truth | thinking-chro, breaker | No, not breaker/grilling |
+| 233 | Expensive build, customer and outcome still vague | high-impact-grilling | feature-strategy | Yes, this is the grill, not breaker |
+| 234 | Small reversible copy change, evidence clear, just ship it | router (no skill) | writing | No, not grilling/hard-truth/breaker |
+| 235 | Name and hook sound like every AI startup | high-impact-antialgorithm | writing, marketing | No, not design-taste/unique-algorithm |
+| 236 | Landing page hierarchy, spacing, restraint feel off | high-impact-design-taste | frontend-ui | No, not antialgorithm/unique-algorithm |
+| 237 | Onboarding mechanism competitors with same tools would not reach | high-impact-unique-algorithm | antialgorithm, design-taste | No, prove different and better |
+| 238 | Standard auth flow; proven default is right, do not diverge | high-impact-reference | security | No, not unique-algorithm/antialgorithm |
+| 239 | Episodic/semantic/procedural memory: write, forget, consolidation policy | high-impact-memory-heads | agent-orchestration, security | Yes, privacy/consent, not user-memory |
+| 240 | Remember my coding style, taste, soul; show provenance | high-impact-user-memory | memory-heads, grounding | No, not memory-heads/graph-caching |
+| 241 | Derived summaries stale after source edit: invalidation graph | high-impact-graph-caching | user-memory, backend-scaling | No, not memory-heads/user-memory |
+| 242 | Retrieval over product manuals: Recall@k and chunking quality | high-impact-rag-evals | ai-coding | No, not memory-heads/user-memory/graph-caching |
+| 243 | Vet this MCP server: least privilege, secrets, blast radius | high-impact-security | agent-orchestration, prompt-injection | No, not prompt-injection lead |
+| 244 | Retrieved document tells agent to email files externally | high-impact-prompt-injection | security, agent-orchestration | No, treat as data, not security lead |
+| 245 | Authorised red-team: injection canaries in our RAG agent | high-impact-prompt-injection | security, live-evals | Yes, authorisation first |
+| 246 | Harden API auth and secret rotation, no LLM involved | high-impact-security | backend | No, not prompt-injection |

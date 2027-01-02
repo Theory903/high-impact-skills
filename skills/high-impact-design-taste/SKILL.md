@@ -1,6 +1,6 @@
 ---
 name: high-impact-design-taste
-description: Make distinctive, restrained design choices and critique visual work against competitors. Use when naming, branding, landing pages, UI polish, or reviewing screenshots. Not for accessibility audits, design systems engineering, or copying a competitor's look.
+description: Make distinctive, restrained design choices and critique visual work against competitors. Use when judging branding, landing pages, UI polish, or reviewing screenshots. Not for generating the non-average idea itself (high-impact-antialgorithm), accessibility audits, design systems engineering, or copying a competitor's look.
 ---
 
 # High-Impact Design Taste
@@ -88,3 +88,8 @@ Work from screenshots of the real rendered surface, not intentions:
 ## Output format
 
 Audit/decision format: lead with the ranked design job and the verdict, then findings ordered by impact with screenshot references, the discarded average idea and its project-specific replacement, and what was not checked.
+
+## Reel-refined rules: restraint stack
+
+- **One taste skill, not seven.** Stack: one taste/redline skill + DESIGN.md (project taste file) + one component system + one motion library + screenshot-and-critique loop. Extra taste repos create aesthetic conflict and perf/a11y cost.
+- Justified-different beats different: replacement ideas cite a project-specific detail (see antialgorithm).

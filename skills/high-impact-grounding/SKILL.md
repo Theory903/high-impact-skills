@@ -59,3 +59,7 @@ Uncertainty: claims labelled observed / assumed / unknown
 Gaps: what could not be verified and what would verify it
 Next: publish, fix listed items, or send back for research
 ```
+
+## Reel-refined rules: claim hygiene
+
+- Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.

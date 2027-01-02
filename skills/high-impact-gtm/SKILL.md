@@ -64,3 +64,8 @@ Partnerships: who, what they gain, joint pipeline commitment
 Metrics: activation, conversion, win rate, NRR, CAC payback (referenced)
 Risks + next: biggest GTM assumption and the test that settles it
 ```
+
+## Reel-refined rules: GTM system, not outreach volume
+
+- Distinguish GTM system (targeting, signals, channel choice, feedback) from outreach volume (more messages). Copy iterates on recorded reasons for 'no' after each small batch, not on opinions.
+- Lead data you build from real signals is proprietary only when attached to real customers and consent records; scraped lists are liability, not asset.

@@ -62,3 +62,7 @@ Failure modes: outage / invalid output / injection → fallback shown
 Tracing: what is logged, how a bad answer is replayed
 Not run: untested inputs, providers, or load levels
 ```
+
+## Reel-refined rules: context over mega-prompts
+
+- Outcome → research → interview → real examples → constraints → verification. Prescribe boundaries, leave approach open for exploration; keep hard constraints for production code. Benchmark local models (e.g. offline ASR) on your own Hinglish/real data before adopting headline claims.

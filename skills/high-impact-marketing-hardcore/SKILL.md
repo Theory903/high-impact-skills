@@ -65,3 +65,9 @@ Incrementality: holdout/geo evidence, or "not yet measured"
 Risks: what would make this growth illusory
 Next: single test or spend change, owner, stop rule
 ```
+
+## Reel-refined rules: KILL rule and creative diversification
+
+- **Ad KILL rule (mechanical):** predefine target cost per lead; pause an ad set at 2–3x target spend with zero leads. No agent raises budgets; spending stays approval-gated with hard caps and audit log.
+- **Diversify angles, not wording.** Test audience × angle cells; ten variants of one message reach the same people faster. Compare winners vs losers in writing before scaling; cheap versioning comes after one proven message.
+- Course/income maths without distribution proof is labelled claim, never forecast input.

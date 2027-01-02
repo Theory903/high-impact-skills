@@ -26,3 +26,4 @@ CHK: [ ] audit table every load-bearing row, supported/unsupported/contradicted 
      [ ] uncertainty labels survive final text reader-visible, !=audit only
 SUP: high-impact-research (evidence gather); high-impact-rag-evals (retrieval quality); high-impact-quality (code artefact); high-impact-marketing-hardcore (marketing economics); high-impact-grilling (premise survival).
 OUT: Verdict safe publish/send|safe after fixes|not safe+why | Audit claim|source|verdict|fix | Numbers recomputed units/denominators | Identifiers confirmed character-for-character | Uncertainty observed/assumed/unknown | Gaps unverified+what verifies | Next publish|fix|research.
+REEL-REFINED: Separate verified facts, attributed claims and invented numbers in every deliverable; arithmetic being correct does not evidence a business. Re-verify stars/licences/programme terms at use time; they drift.

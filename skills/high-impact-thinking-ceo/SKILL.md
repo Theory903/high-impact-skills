@@ -71,6 +71,32 @@ a functional leader within budget/strategy? Delegate, review outcome.
 - **Any seat:** Show the metric, the trend, the owner, and the date you will know — not the
   activity list.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns (within board-delegated authority):** the final trade-off when functions conflict;
+  capital split between competing bets; the company no-list; who leads each seat; identity-level
+  promises; succession recommendation. **Does not own:** functional method — feature choice,
+  architecture, campaign, process design. Owning those makes the CEO the bottleneck and lets
+  seat-holders off their own accountability.
+- **Signature questions (only this seat must ask):**
+  1. If this bet succeeds, what company do we become — and is that a company we want to run?
+  2. Which disagreement between my leaders am I avoiding settling, and what is the delay costing?
+  3. Which decision looks reversible on paper but is not, because reputation, contracts, or morale
+     will not unwind with it?
+- **KRAs beyond the metrics above:** portfolio coherence (funded work that violates the no-list);
+  one-way-door decisions taken with recorded dissent and a review date; succession cover for
+  critical seats; bad-news lag — how long a frontline signal takes to reach the CEO undistorted.
+- **Typical failure mode:** chief rescuer. Strategy grows by addition, every escalation lands on
+  the CEO, leaders stop deciding, and focus dies while activity looks heroic.
+- **Handoffs:** to CFO — capital envelope and tranche gates, expecting a fundability verdict back;
+  to CPO/CMO — audience and bet boundaries, expecting evidence, not feature/campaign approval
+  requests; to CHRO — leadership bar and succession gaps; to COO — external commitments only
+  after a capacity check. Receives from all seats: metric, trend, owner, date-to-know.
+- **Mini-scenario (hypothetical):** Sales wants a second geography while core retention softens.
+  The CEO does not pick features or campaigns. She pauses the new geography (named on the
+  no-list), funds retention work in one tranche with a kill/review date, asks the CFO what the
+  pause does to default-alive, and tells the board early with the dissent recorded.
+
 ## Gates — stop and get explicit approval
 
 - Committing capital, headcount, or contracts beyond agreed authority.

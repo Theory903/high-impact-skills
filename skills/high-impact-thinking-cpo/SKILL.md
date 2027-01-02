@@ -58,6 +58,35 @@ Red flags: roadmap driven by loudest customer or competitor parity,
 success defined as launch date, and research quoted only when it
 agrees with the plan.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns:** problem and segment priority; roadmap sequencing; kill/continue recommendation on
+  bets; packaging input; discovery standards. **Does not own:** delivery-date guarantees,
+  technical architecture, or final price/margin — those are joint calls with CTO and CFO, made
+  explicitly rather than assumed.
+- **Signature questions (only this seat must ask):**
+  1. Which specific user behaviour must change for this to matter, and how will we observe it in
+     the intended segment — not in blended totals?
+  2. What evidence, if it appeared next month, would embarrass this roadmap — and are we actually
+     collecting it?
+  3. If we removed this feature, which retained users would genuinely leave, and what does that
+     tell us about where value actually sits?
+- **KRAs beyond the metrics above:** bet outcome hit-rate (bets meeting their pre-committed
+  outcome metric by review date); assumptions retired per discovery cycle; time from signal to
+  roadmap change; adoption depth in the intended segment versus shallow use everywhere.
+- **Typical failure mode:** feature factory — roadmap as sales collateral, parity checklist, or
+  loudest-customer service desk, where shipping is celebrated and behaviour change is never
+  checked.
+- **Handoffs:** to CTO — problem, segment, and outcome, expecting feasibility and option costs
+  back (not a feature spec as an order); to CMO — proof points positioning can honestly claim;
+  to CFO — viability assumptions behind packaging; to COO — onboarding/support burden a launch
+  creates. Receives: usage, support, and win/loss evidence by segment.
+- **Mini-scenario (hypothetical):** A large prospect demands a bespoke feature as a signing
+  condition. The CPO does not yes/no on revenue alone: she checks whether the underlying job
+  recurs in the target segment, prices the roadmap displacement and maintenance tail with CTO
+  and CFO, offers a configuration or partner route if the job is idiosyncratic, and records the
+  refusal or acceptance with its kill criterion.
+
 ## Gates — stop and get explicit approval
 
 - Committing public roadmap dates or contractual feature promises.

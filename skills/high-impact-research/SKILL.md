@@ -74,3 +74,74 @@ Unknowns: gaps, dead ends, single-source claims
 Stopping rule: saturation or deadline — and what more time could change
 Next: decision this enables, or the one search still worth doing
 ```
+
+## Failure modes
+
+| Failure | How it happens | Counter-move |
+|---|---|---|
+| Echo triangulation | Five articles rewrite one press release; counted as five sources | Trace each claim to origin; same origin = one source |
+| Survivorship sampling | Only successful cases publish; failures invisible | Search for failures, shutdowns, post-mortems explicitly |
+| Recency theatre | Newest blog beats older primary data on a slow-moving topic | Weight tier + method, not date alone; date matters most for fast topics |
+| Denominator loss | "Growth doubled" with no base, population, or period | Extract claim with denominator or mark it unusable |
+| Quote drift | Paraphrase hardens into a stronger claim each retelling | Quote primary wording for load-bearing claims |
+| Confirmation search | Queries phrased to find support ("benefits of X") | Paired counter-query ("X failures", "X criticism", dissenting experts) |
+| Paywall ghost | Abstract cited as if full paper read | Cite only what was read; record paywalled as dead end |
+| Synthesis creep | Inference sentences lose their label in summary | Three-layer labelling survives into the final answer, not just notes |
+| Stale "currently" | Pricing/features/law changed since source date | Accessed date + re-check load-bearing fast-moving claims before delivery |
+
+## Worked mini-example
+
+Decision: adopt Tool X for client onboarding, deadline Friday. Question split: (1) does X
+support required integration Y, (2) what does it cost at our volume, (3) is vendor viable
+for a multi-year commitment? Evidence: (1) primary docs + a hands-on trial beats three
+comparison blogs — docs say Y is beta, trial confirms limits; (2) pricing page (accessed
+date recorded) plus one independent review quoting different tiers — contradiction reported,
+pricing page trusted for current tiers, review flagged stale; (3) only aggregator/social
+signal found — marked single-source/unknown, not filled with plausible narrative.
+Counter-search: "X migration away", "X outage" surfaced a relevant limitation the vendor
+pages omit. Answer shape: adopt for a bounded pilot (decision the evidence supports),
+full commitment blocked on (3), stopping rule = deadline, with the one search still worth
+doing named. Confidence stated per sub-question, not one blended confidence.
+
+## Checklist with pass/fail criteria
+
+- [ ] Decision + what would change it stated before searching. FAIL: research with no
+  decision it feeds, or no answer could change the plan.
+- [ ] Each load-bearing claim: owner, exact wording/number, date, evidence, exact link,
+  accessed date. FAIL: homepage/search-page citation.
+- [ ] Independence checked. PASS: triangulating sources have different authors/data/methods.
+  FAIL: citation chain traced to a single origin counted multiple times.
+- [ ] Counter-evidence searched and reported, including when none found. FAIL: only
+  supporting queries in the log.
+- [ ] Contradictions weighed openly (tier/recency/method), never averaged. FAIL: two
+  incompatible numbers blended into one.
+- [ ] Layers labelled in final output: sources say / inference / unknown. FAIL: inference
+  presented in source voice.
+- [ ] Dead ends recorded (paywalled, nonexistent, unanswered). FAIL: gaps silently absent,
+  implying coverage that does not exist.
+- [ ] Stopping rule named (saturation or deadline) + what more time could change.
+
+## Thresholds — starting points, not benchmarks
+
+Starting points to adapt to stakes, not quality guarantees: low-stakes reversible decision —
+one primary or two independent secondary sources per load-bearing claim; high-stakes or
+irreversible — primary evidence plus explicit counter-search plus a second checker on
+citations. Saturation starting point: two consecutive search rounds yielding no new
+load-bearing claims or contradictions. Confidence language: reserve "established" for
+primary + independent corroboration; "reported" for single-source; "unknown" stays unknown
+however plausible the fill-in feels.
+
+## Anti-patterns
+
+- **Citation stuffing:** many links, none supporting the specific sentence.
+- **Summary-of-summaries:** researching the research instead of the primary material.
+- **Expertise by engagement:** follower counts, comment gates, or production quality as
+  evidence (see reel-refined rules).
+- **False balance:** equal weight to primary data and an opinion post because both exist.
+- **Question drift:** answering an easier adjacent question and delivering it as the asked one.
+- **Unbounded research:** no deadline/stopping rule; thoroughness as procrastination.
+
+## Reel-refined rules: lead magnets and claims
+
+- **Comment-gate = marketing signal.** Go straight to the public source (repo/guide/paper); never comment/DM for access when the source is public, and never treat gate engagement as quality evidence.
+- Label creator claims unproven (reply rates, agent counts, run rates, benchmarks) until primary evidence; verify repo identity — reels misspell owners and contradict star counts.

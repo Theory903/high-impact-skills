@@ -124,3 +124,7 @@ Disagreements: where personas conflict and how evidence hierarchy
 Owner's call: decision, arguments accepted/rejected and why
 Next: proof to gather or change to make, owner, review trigger
 ```
+
+## Reel-refined rules: forward-deployed lens
+
+- Include a forward-deployed engineer lens for AI products: demo excitement is not adoption; blockers are messy data, old systems and team habits. Judge by embedded-shipped-adopted evidence with numbers, not pilot enthusiasm. Attributed market stats stay labelled until verified.

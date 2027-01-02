@@ -223,6 +223,17 @@ and saying why. Format: *trigger question* → sequence → gates/output.
 - Gates/output: retro — any rework logged by taxonomy, converted to
   template slot, checklist item, eval case, or memory correction.
 
+### 22. Reels-to-skills loop — *a reel/link arrived; make the pack better?*
+- Standing instruction: every reel Abhi shares improves the skills.
+  Note + ground it (verified vs claims, public source behind gates) →
+  extract testable rule → map to owning skill in INDEX → refine skill +
+  compact in original wording → add eval case that fails without the
+  rule → CHANGELOG + REELS-REFINEMENT row → validate → push working
+  branch, sync installed skills, report in chat. Full workflow:
+  [shared/reels-to-skills-loop.md](shared/reels-to-skills-loop.md).
+- Gates/output: no creator text copied, claims never baked in as facts,
+  new tools audited before install, merge to main only on Abhi's word.
+
 ## Fast and cheap routing
 
 Match routing weight to stakes: instant/no-skill for trivial reversible

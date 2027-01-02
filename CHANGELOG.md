@@ -1,5 +1,17 @@
 # Changelog
 
+## Power audit + standing reels loop (2027-01-02, unreleased)
+- Weakest skills strengthened with failure-mode taxonomies, worked examples, pass/fail checklists, labelled starting-point thresholds and anti-patterns (+ compact): rag-evals (518→1,346 words), security (569→1,316), research (601→1,272), system-design-hardcore (691→1,461).
+- C-suite thinking kits (ceo/cfo/chro/cmo/coo/cpo/cto) and finance ca/cfa/cs differentiated: decision rights, 3 signature questions, KRAs, failure mode, handoffs, worked scenario, finance routing examples (+ compact). Boundaries retained.
+- Routing evals 197-246 added (thin-coverage skills + 6 collision groups); every v2 skill now has ≥1 lead case, thin 13 have ≥3. Audit: POWER-AUDIT.md.
+- Description collisions fixed: seo, distribution, design-taste, one-person-business, security (prompt-injection routes to its dedicated skill).
+- shared/automation-stack.md: verified backend/marketing/agent picks, install order and guardrails from the automated-setup master plan; wired into router/INDEX/README.
+- Standing instruction documented: shared/reels-to-skills-loop.md (every reel → extract rule → refine skill+compact → eval → changelog → push branch); GUIDE chain 22; wired into router/README/INDEX/REELS-REFINEMENT. Counts unchanged: 73 canonical, 51 v2 folders, 246 routing evals, chains 1-22.
+
+## Reel refinement (2027-01-02, unreleased)
+- Cross-checked all 41 reels (plus item 42 noted) against the pack; added reel-refined rules to 20 skills + compact versions: customers/assets/moat/principle/credits (startup), first-100/signals/centre (distribution), GTM system (gtm), ad KILL rule + creative diversification (marketing-hardcore), citation + question harvest (seo), gates/logbooks/proof (agent-orchestration), monitor-reverse-explain + defence-in-depth + skill vetting + self-host trust (security), structure-aware retrieval (rag-evals), restraint stack (design-taste), toolbox/render loop (video-editing), recurring-file/blind-test (one-person-business), FDE lens (personas), payment state machine (backend-scaling), lead-magnet/claim hygiene (research/grounding), install-count + customers gate (router/auto), context-over-mega-prompts (ai-coding), company-brain gates (memory-heads), named second (roles).
+- Routing evals 185-196 added. Mapping: REELS-REFINEMENT.md. Counts unchanged: 73 canonical, 51 v2 folders.
+
 ## v2.0.0 — business powerhouse pack (unreleased, local)
 
 ### Added — lazy-smart, user memory, git workflow, anti-rework gate

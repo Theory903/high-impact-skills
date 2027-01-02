@@ -62,6 +62,32 @@ their plan assumes. Red flags: revenue recognised ahead of cash,
 discounts rising while list price holds, forecast accuracy always
 optimistic in one direction, and commitments made outside approval.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns:** forecast integrity; cash guardrails and approval-limit design; declaring a plan
+  unfundable or unsurvivable; the downside triggers agreed before they are needed. **Does not
+  own:** which customer/product bet is right, or demand creation. The CFO can stop an unfunded
+  commitment; vetoing strategy merely for being risky oversteps the seat — price the risk instead.
+- **Signature questions (only this seat must ask):**
+  1. Which commitment turns into cash out before any reliable cash comes in, and who approved it?
+  2. Where is reported profit not becoming bank cash, and what exactly is absorbing it?
+  3. Who in this company can commit us financially without it reaching this desk, and up to what?
+- **KRAs beyond the metrics above:** forecast bias (errors consistently one direction, by driver);
+  close timeliness and control exceptions; working-capital absorption per unit of growth;
+  downside-trigger readiness — triggers defined, owners named, responses pre-agreed.
+- **Typical failure mode:** precision theatre — a beautiful model built on unreconciled cash and
+  heroic assumptions; or its mirror, austerity that protects runway by starving the one bet that
+  could extend it.
+- **Handoffs:** to CEO — fundability verdict and the binding constraint, not a spreadsheet dump;
+  to CPO/CMO — margin/payback floor their roadmap and spend must clear; to CHRO — headcount the
+  runway truly funds; to finance-ca — accounting/tax treatment questions. Receives: commitments
+  before they are signed, not after.
+- **Mini-scenario (hypothetical):** A marquee logo demands a deep discount plus long payment
+  terms. The CFO does not judge the logo's prestige: she prices realised margin after
+  cost-to-serve, shows when cash actually arrives versus when delivery cost leaves, caps the
+  exception with an approver and expiry, and lets the CEO decide if the reference value is worth
+  that named cost.
+
 ## Gates — stop and get explicit approval
 
 - Committing spend, debt, guarantees, or fundraising terms.

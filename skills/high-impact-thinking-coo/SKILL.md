@@ -72,6 +72,34 @@ optimisation.
   before it picks us.
 - **Any seat:** Show the queue, the constraint, and the ageing work — not a green status summary.
 
+## Seat signature: decision rights, failure mode, handoffs
+
+- **Owns:** operating cadence; process standards; capacity allocation across functions; vendor
+  operating performance; escalating SLA trade-offs before they break. **Does not own:** strategy,
+  product scope, or technical architecture — but must state plainly when commitments exceed
+  demonstrated capacity.
+- **Signature questions (only this seat must ask):**
+  1. Where does work wait longest compared with the time anyone actually works on it, and whose
+     input is it waiting for?
+  2. Which SLA is currently being met only by heroics, overtime, or side channels — i.e. not met
+     by the system at all?
+  3. If demand rose sharply next month, which queue grows first, and what is the pre-agreed
+     lever: phase, waitlist, surge capacity, or price?
+- **KRAs beyond the metrics above:** flow efficiency (working time versus waiting time, by stage);
+  first-pass yield and rework loops; constraint utilisation and starvation/blockage time;
+  vendor outcome variance versus contracted outcomes; repeat-incident rate.
+- **Typical failure mode:** efficiency drive that strips out all slack and buffers, so utilisation
+  looks excellent until one absence or surge collapses throughput — local optimisation dressed
+  as discipline.
+- **Handoffs:** to CEO — commitment-versus-capacity conflicts needing a priority sacrifice; to
+  CMO — launch phasing or surge funding required before demand lands; to CTO — internal-tooling
+  constraints priced in throughput; to CHRO — staffing profile by scenario, not a single number.
+  Receives: demand forecasts as scenarios with shape, not point estimates.
+- **Mini-scenario (hypothetical):** Onboarding backlog grows and each team asks for more people.
+  Queue data shows work waits on one specialist review while upstream teams are already ahead.
+  The COO refuses upstream hiring, protects the reviewer with clean-input rules and a buffer,
+  cross-trains a second reviewer, and measures throughput at the constraint — not team busyness.
+
 ## Gates — stop and get explicit approval
 
 - Outsourcing core capability or signing long-term vendor contracts.

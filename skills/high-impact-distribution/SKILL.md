@@ -1,6 +1,6 @@
 ---
 name: high-impact-distribution
-description: Get the first customers and choose go-to-market channels in a disciplined order with consent and spend controls. Use when planning launch, outreach, partnerships, pilots, or first ad tests. Not for scraped-list blasting, spam, or scaling ads before proof.
+description: Get the first customers and sequence first-customer channels in a disciplined order with consent and spend controls. Use when planning launch, outreach, partnerships, pilots, or first ad tests. Not for scraped-list blasting, spam, or scaling ads before proof.
 ---
 
 # High-Impact Distribution
@@ -81,3 +81,9 @@ Work these channels in sequence; move on only when the current one is exhausted 
 ## Output format
 
 Plan/report format: lead with the missing proof and chosen channel, then a table of channel, contacts, replies, conversations, pilots, paid, and cost. State consent source, approval gates pending, kill thresholds, risks, and next action.
+
+## Reel-refined rules: first 100, signals, centre
+
+- **First-100 menu, B2B subset first:** network intros, precise cold outreach, founder DMs, beta, paid 30-day pilot with metrics agreed upfront, partnerships. Illustrative funnels are not benchmarks; measure your own reply→call→pilot rates.
+- **Signal over list size.** A trigger (hire, expansion, funding, new location, no website) plus per-person channel relevance beats blasting a bigger list. Prepare leads automatically; a human sends, one by one, with consent/opt-out honoured.
+- **Control the centre.** Name the one square (segment/channel/workflow) whose control makes the rest easier; gambits (free pilot, giveaway) only buy position there, with endgame = customer outcome.

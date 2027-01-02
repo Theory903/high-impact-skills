@@ -21,3 +21,4 @@ CHK: [ ] before/after screenshots identical sizes every claimed fix
      [ ] intentionally-plain listed, restraint !=unfinished
 SUP: high-impact-antialgorithm (idea generic); high-impact-frontend-ui (implement critique).
 OUT: audit/decision lead ranked design job+verdict -> findings impact-ordered+screenshot refs, discarded average+project-specific replacement, not-checked.
+REEL-REFINED: **One taste skill, not seven.** Stack: one taste/redline skill + DESIGN.md (project taste file) + one component system + one motion library + screenshot-and-critique loop. Extra taste repos create aesthetic conflict and perf/a11y cost. | Justified-different beats different: replacement ideas cite a project-specific detail (see antialgorithm).

@@ -138,3 +138,7 @@ Contradictions: newest vs most reliable, conflict-flag behaviour
 Poisoning defence: quarantine of untrusted writes, instruction-shaped handling
 Evaluation: recall precision, false-memory rate, stale-memory rate, test results
 ```
+
+## Reel-refined rules: company brain
+
+- Shared agent memory ('company brain') needs provenance, approval gates on writes that affect clients/money, and contradiction handling; memory without gates is a poisoning surface.

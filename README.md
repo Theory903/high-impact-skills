@@ -85,7 +85,10 @@ reference, frame/pattern/hard-truth, lazy-smart): [GUIDE.md](GUIDE.md).
 Short triggers (`/hi grill`, `/hi board`, `/hi ship-check`, …):
 [shared/short-commands.md](shared/short-commands.md). Role contracts:
 [shared/agents-index.md](shared/agents-index.md); other shared references
-(KRA/KPI, response types, fast/cheap routing, anti-rework, git workflow)
+(KRA/KPI, response types, fast/cheap routing, anti-rework, git workflow,
+[automation stack](shared/automation-stack.md),
+[reels-to-skills loop](shared/reels-to-skills-loop.md) — every shared reel
+refines a skill)
 are listed in [INDEX.md](INDEX.md).
 
 Finance skills are education and analysis support, not financial, tax, or

@@ -140,3 +140,7 @@ Next: result, or the one question blocking dispatch
 ```
 
 Short command: `/hi auto <anything>` ([short-commands](../../shared/short-commands.md)).
+
+## Reel-refined auto rules
+
+- Raw tool/reel dumps: extract the customer, outcome and gate first; if none, dispatch to grilling/startup, not to installation. Engagement numbers never raise routing confidence.

@@ -144,6 +144,8 @@ Collision rules (pick by signal, not keyword):
 - Visual polish → `design-taste`. Quality floor: benchmark-compare vs
   `../../examples/benchmark-examples.md`; unique-but-worse is rejected.
   Git technique: [../../shared/git-workflow.md](../../shared/git-workflow.md).
+  Automation picks/install order: [../../shared/automation-stack.md](../../shared/automation-stack.md) — audit before install, re-verify licences.
+  Reel/link shared → run [../../shared/reels-to-skills-loop.md](../../shared/reels-to-skills-loop.md): extract rule, refine owning skill + compact, eval case, changelog, push branch.
   Routing weight by stakes (instant/single/lead+support/chain/fan-out):
   [../../shared/fast-cheap-routing.md](../../shared/fast-cheap-routing.md) —
   cheap models scan, strong synthesise; proof/gates/grounding never crossed.
@@ -265,3 +267,9 @@ evidence, gate pending): stop, state, escalate. Emergency (leaked secret,
 wrong send, runaway spend, data harm): stop harm, preserve evidence,
 notify owner, then diagnose. Memory items (never waived): approval gates,
 evidence gate, anti-rework, checker ≠ builder, least privilege.
+
+## Reel-refined routing rules
+
+- **Install-count anti-pattern:** never install skills by count (50 at once) or stack conflicting taste packs; pick by job, one at a time, audited.
+- **Customers gate:** build requests with no named customer/user get routed to startup/distribution/grilling before coding skills.
+- **Lead-magnet check:** comment-to-get-it sources route to research/reference to find the public source first.

@@ -9,11 +9,13 @@ Canonical total: **73 skills = 1 router + 72 specialists.**
   [GUIDE.md](GUIDE.md), but their folders are not copied here. Do not
   invent a path for them; install or copy the folder before routing to it.
 
-Companions: [GUIDE.md](GUIDE.md) (chains 1–21), [shared/short-commands.md](shared/short-commands.md)
+Companions: [GUIDE.md](GUIDE.md) (chains 1–22), [shared/short-commands.md](shared/short-commands.md)
 (`/hi` triggers), [shared/agents-index.md](shared/agents-index.md) (role contracts),
 and shared references: kra-kpi-metrics, response-types, output-formats,
 reasoning-protocol, fast-cheap-routing, quality-floor, anti-rework (standing
-gate), git-workflow (all in `shared/`); [examples/benchmark-examples.md](examples/benchmark-examples.md);
+gate), git-workflow, [automation-stack](shared/automation-stack.md) (verified
+picks + install order), reels-to-skills-loop (standing per-reel
+refinement workflow) (all in `shared/`); [examples/benchmark-examples.md](examples/benchmark-examples.md);
 evals: live-eval-rubrics, prompt-injection-tests (in `evals/`).
 
 ## How to read this index
@@ -22,7 +24,7 @@ evals: live-eval-rubrics, prompt-injection-tests (in `evals/`).
   `Support` usually contributes a bounded piece, `Either` does both
   depending on the task. Every task still gets exactly one lead
   (see [GUIDE.md](GUIDE.md)); tendency is a starting guess, not a rule.
-- **Chains** — numbers refer to chains 1–21, all defined in
+- **Chains** — numbers refer to chains 1–22, all defined in
   [GUIDE.md](GUIDE.md) (canonical for sequence/gates/output; this index
   only summarises lead + question).
 
