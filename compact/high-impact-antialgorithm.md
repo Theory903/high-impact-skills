@@ -17,7 +17,8 @@ PF: [ ] distinctiveness pays here? naming/hooks/features/positioning/visible-des
 7 restraint: remove until breaks, add back exactly 1; distinctiveness from refused (fewer features/words/colours), !=novelty piled on generic.
 8 1 sharp >5 quirky; audience-remembered move only.
 9 contact test: say name aloud, hook to stranger, feature in support ticket; needs explaining=>cleverness != clarity; simplify lands unaided.
-10 !WARN never trade correctness for difference: facts/safety/accessibility/legal/technical soundness != creative surfaces; memorably wrong=wrong.
+10 build-don't-save: saved inspiration (clip/screenshot/reference) dies in bookmarks; convert to built artefact in-session (page/prototype/hook/test) while striking detail visible; judge artefact !=save folder.
+11 !WARN never trade correctness for difference: facts/safety/accessibility/legal/technical soundness != creative surfaces; memorably wrong=wrong.
 GATES G/APPR explicit: rename product/company/public feature or change established brand language; remove features/pages/copy customers rely on for restraint; publish distinctive version making claims generic did not -> grounding FIRST.
 CHK: [ ] discarded vs replacement side-by-side, diff=idea != wording
      [ ] competitor test written: rival named + why cannot ship unchanged

@@ -348,6 +348,7 @@ positives, including gate-already-approved (263) vs gate-missing (264, 268).
 | 283 | Product render looks plastic; fix materials and lighting | high-impact-3d-modeling | design-taste | No |
 | 284 | Ads CPA doubled; is channel still profitable? | high-impact-marketing-hardcore | social-ads, financial-analysis | No, KILL rule check |
 | 285 | Animated explainer: chain earns big but loses money, verify numbers and script the arc | high-impact-video-editing | grounding, startup, marketing | Yes, verify numbers first |
+| 286 | Turn a saved AI clip into a scroll-scrubbed site, frames loading progressively | high-impact-frontend | design-taste, video-editing, antialgorithm | Yes, source-clip rights + frame budget first |
 
 ## Live run results
 

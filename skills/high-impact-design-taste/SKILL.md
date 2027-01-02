@@ -101,3 +101,4 @@ Audit/decision format: lead with the ranked design job and the verdict, then fin
 
 - **One taste skill, not seven.** Stack: one taste/redline skill + DESIGN.md (project taste file) + one component system + one motion library + screenshot-and-critique loop. Extra taste repos create aesthetic conflict and perf/a11y cost.
 - Justified-different beats different: replacement ideas cite a project-specific detail (see antialgorithm).
+- **Palette sampled from source, not invented (reel 44).** When a page is built around film, photography, or a product, sample colours from the source frames/assets themselves and interpolate background/text contrast per scene; an invented palette beside real imagery reads as a sticker, a sampled one reads as one world. Record the sampled values in DESIGN.md so they survive the session.
