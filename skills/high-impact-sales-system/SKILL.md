@@ -1,6 +1,6 @@
 ---
 name: high-impact-sales-system
-description: Ethical B2B sales execution from ICP account research and signal-based outreach through discovery, qualification, pipeline, proposal or paid pilot, and follow-up; AI assists research, drafting, and checks, a human sends and owns every relationship. Use for sales process, outreach batches, discovery scripts, pipeline reviews, pilot offers. Not for scraped-list blasting, spam, fake personalisation, impersonation, or autonomous sending.
+description: Ethical B2B sales execution from ICP account research and signal-based outreach through discovery, qualification, pipeline, proposal or paid pilot, and follow-up; AI assists research, drafting, and checks, a human sends and owns every relationship. Use for sales process, outreach batches, discovery scripts, pipeline reviews, pilot offers, and proposals to replace a sales team with AI employees (refuse scraping and autonomous sending). Not for scraped-list blasting, spam, fake personalisation, impersonation, or autonomous sending.
 ---
 
 # High-Impact Sales System

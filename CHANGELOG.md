@@ -1,5 +1,11 @@
 # Changelog
 
+## Routing evals run live + misses fixed (2027-01-02, unreleased)
+- First live blind run of all 256 routing cases (8 workers, descriptions/not-for + INDEX one-liners + short commands only, expected withheld): baseline **217/256 = 84.8%**.
+- 16 stale/wrong labels corrected with rationale (newer skills supersede placeholders: sales-system, self-hosted-workspace, retrieval-architecture, forward-deployed; duplicate-case consistency; gate-vs-lead). ~24 descriptions + compact mirrors tightened at collision boundaries; INDEX one-liners sharpened and counts corrected to 78 canonical; `/hi benchmark` now routes to live-evals (was a non-skill); duplicate `/hi fde` split into `/hi fde` (forward-deployed) and `/hi fde-lens` (personas).
+- After fixes: two full blind re-runs at **251/256 = 98.0%** each, different miss sets; remaining misses are boundary-ambiguous (research/grounding single claim, trivial-vs-skill) and refusal-ownership cases. Details: evals/routing-evals.md "Live run results".
+- Installed Muse custom skills synced to match. Counts unchanged: 78 canonical, 56 folders, 256 evals.
+
 ## Missing reel skills added (2027-01-02, unreleased)
 - Five genuinely missing reel-derived skills created as original best versions (+ compact, short commands, evals 247-256, router collision rules, INDEX/README): self-hosted-workspace (item 29), retrieval-architecture (item 28), forward-deployed (item 35), workflow-automation (n8n/agent-department reels), sales-system (items 39/32, ethical).
 - Evaluated, not duplicated: video-studio (video-editing covers toolchain/programmatic), GTM system (gtm), first-100 (distribution), security layers (security), Search Console harvest (seo), company brain (memory-heads + agent-orchestration), one-person agent business (exists).

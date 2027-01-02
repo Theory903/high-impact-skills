@@ -1,6 +1,6 @@
 ---
 name: high-impact-research
-description: Deep research method — question framing tied to a decision, source hierarchy with primary sources first, triangulation across independent sources, dated claim extraction, contradiction handling, citation discipline, and synthesis that labels inference. Use when a decision needs evidence gathered from documents, data, or the web before committing. Not for verifying a finished draft's claims, use high-impact-grounding; not for market campaign work, use high-impact-marketing; not for statistical analysis of datasets, use high-impact-data-science-hardcore.
+description: Deep research method — question framing tied to a decision, source hierarchy with primary sources first, triangulation across independent sources, dated claim extraction, contradiction handling, citation discipline, and synthesis that labels inference. Use when a decision needs evidence gathered from documents, data, or the web before committing. Not for verifying a finished draft's claims, use high-impact-grounding (a vendor/market claim to investigate is research); not for lead-magnet gates — find the public source behind a comment-to-get-it post here instead of commenting; not for market campaign work, use high-impact-marketing; not for statistical analysis of datasets, use high-impact-data-science-hardcore.
 ---
 
 # High-Impact Research

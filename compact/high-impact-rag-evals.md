@@ -4,7 +4,7 @@ source: ../skills/high-impact-rag-evals/SKILL.md
 ---
 # high-impact-rag-evals (compact)
 >NOTE full prose wins: [source](../skills/high-impact-rag-evals/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
-PURPOSE: measure|improve RAG: gold Q&A|Recall@1/k|chunking|faithfulness|promptfoo/ragas CI.
+PURPOSE: measure RAG: gold Q&A|Recall@1/k|faithfulness|promptfoo/ragas CI. NOT chunking/retrieval design->high-impact-retrieval-architecture.
 USE: building|tuning|regression-testing RAG; claiming improved.
 NOT-FOR: agent workflow design->high-impact-agent-orchestration; backend throughput->high-impact-backend-scaling; chatbot product copy.
 LIM: never tune chunking+embeddings+prompts together; vendor|blog figures=hypotheses; only corpus|gold measured counts.

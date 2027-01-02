@@ -3,7 +3,7 @@ name: high-impact-backend-scaling
 source: ../skills/high-impact-backend-scaling/SKILL.md
 ---
 # high-impact-backend-scaling (compact; full wins)
-PURPOSE: scale working backend under load: FastAPI/Postgres pooling, queues/idempotency, Render autoscaling+caps, k6 own systems, observability, connection limits, rollback. USE: latency/throughput/connection-exhaustion/instance-limits. Assumes API works.
+PURPOSE: scale working backend under load: FastAPI/Postgres pooling, queues/idempotency, Render autoscaling+caps, k6 own systems, observability, connection limits, rollback. USE: latency/throughput/connection-exhaustion/instance-limits; payment state survives browser/session death (reconciliation). NOT double-charge bug->high-impact-backend. Assumes API works.
 NOT-FOR: API bugs/CRUD->high-impact-backend; architecture-from-scratch->high-impact-system-design; security hardening->high-impact-security.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: connections total < Postgres ceiling+headroom incl jobs/migrations/admin/deploys/background; load-test ONLY owned/authorised, never third parties.

@@ -6,7 +6,7 @@ source: ../skills/high-impact-marketing-hardcore/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-marketing-hardcore/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md) [fast-cheap-routing](../shared/fast-cheap-routing.md)
 PURPOSE: growth economics: offer|ICP precision, funnel maths, CAC/LTV/payback, honest attribution, creative testing, saturation|marginal CAC, incrementality, ethical pricing psychology, retention|expansion.
 USE: scaling spend; judging growth real?; pricing|packaging offer.
-NOT-FOR: first customers|channel sequencing->high-impact-distribution; search demand->high-impact-seo; positioning|messaging|campaign drafting->high-impact-marketing.
+NOT-FOR: campaign execution|publishing|budget-approval gates->high-impact-marketing; first customers|channel sequencing->high-impact-distribution; search demand->high-impact-seo; positioning|messaging|campaign drafting->high-impact-marketing.
 LIM: scale spend before offer-wanted+acquisition-profitable answered = larger expensive unknown.
 PF: [ ] question EXPECT one of: offer wanted (ICP+offer fit)? | acquisition profitable (CAC vs LTV)? | growth real (incrementality)?; evidence differs per question.
 ## NORMAL

@@ -1,6 +1,6 @@
 ---
 name: high-impact-self-hosted-workspace
-description: Build-vs-buy and safe migration for email, calendar, drive and booking on your own domain — deliverability, trust/threat model, backup/export/exit, parallel-run cutover, honest cost. Use when replacing Google Workspace/Microsoft 365, evaluating a custom-domain mail tool, or self-hosting workspace services. Not for general security review, use high-impact-security; not for scaling/performance, use high-impact-backend-scaling; not for bulk marketing, use high-impact-gtm; not for legal/regulatory advice.
+description: Build-vs-buy and safe migration for email, calendar, drive and booking on your own domain — deliverability, trust/threat model, backup/export/exit, parallel-run cutover, honest cost. Use when replacing Google Workspace/Microsoft 365, evaluating a custom-domain mail tool, or self-hosting workspace services. Not for general security review, use high-impact-security; not for scaling/performance, use high-impact-backend-scaling; not for legal/regulatory advice. Bulk mail from the primary domain is refused here — domain reputation is this skill's call.
 ---
 
 # High-Impact Self-Hosted Workspace

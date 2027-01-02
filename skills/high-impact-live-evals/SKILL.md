@@ -1,10 +1,11 @@
 ---
 name: high-impact-live-evals
 description: >-
-  Use when evaluating a live or production-bound agent/LLM system end to end:
-  rubric design, golden sets, blind pairwise judging, judge-bias controls,
+  Use when evaluating a live or production-bound agent/LLM system end to end,
+  or blind-comparing outputs or pages against a benchmark: rubric design, golden sets, blind pairwise judging, judge-bias controls,
   human calibration, online metrics, production sampling, regression gates,
-  drift alarms, and shadow/canary evaluation. Not for RAG retrieval metrics
+  drift alarms, and shadow/canary evaluation. Not for designing
+  delegation/checker contracts -> high-impact-subagent-prompting; not for RAG retrieval metrics
   (Recall@k, chunking, faithfulness of retrieved context) -> high-impact-rag-evals;
   not for pre-ship prompt tests alone or building the LLM feature itself
   -> high-impact-ai-coding; not for attacking third-party systems

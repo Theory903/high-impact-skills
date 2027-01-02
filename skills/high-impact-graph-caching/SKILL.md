@@ -1,6 +1,6 @@
 ---
 name: high-impact-graph-caching
-description: Design caches whose entries depend on each other — entity and relation nodes, dependency-edge invalidation, version stamps, verified semantic caching, stampede protection, and staleness metrics. Use when cached results derive from other entities, one write must invalidate many derived entries, or LLM/embedding answers are reused by similarity. Not for general scaling, connection pools, or load testing, use high-impact-backend-scaling; not for RAG retrieval quality or answer correctness, use high-impact-rag-evals.
+description: Design caches whose entries depend on each other — entity and relation nodes, dependency-edge invalidation, version stamps, verified semantic caching, stampede protection, and staleness metrics. Use when cached results derive from other entities, one write must invalidate many derived entries, LLM/embedding answers are reused by similarity, or someone proposes caching balances, permissions, or other unsafe-to-stale values (refuse or bound it here). Not for general scaling, connection pools, or load testing, use high-impact-backend-scaling; not for RAG retrieval quality or answer correctness, use high-impact-rag-evals.
 ---
 
 # High-Impact Graph Caching

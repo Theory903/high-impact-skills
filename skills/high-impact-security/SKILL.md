@@ -1,6 +1,6 @@
 ---
 name: high-impact-security
-description: Security review for agents, skills, MCP servers, APIs and deployments — least privilege, secrets handling, supply-chain vetting and blast-radius limits. Use when installing a skill/plugin/MCP, granting tool or credential access, handling client data, or before publishing/merging security-sensitive code. Not for general code review, use high-impact-code-review; not for scaling/performance, use high-impact-backend-scaling; not for prompt-injection attack/defence design, use high-impact-prompt-injection; not for business/legal risk advice.
+description: Security review for agents, skills, MCP servers, APIs and deployments — least privilege, secrets handling, supply-chain vetting and blast-radius limits. Use when installing a skill/plugin/MCP, granting tool or credential access, handling client data, or before publishing/merging security-sensitive code. Not for selecting a proven standard pattern, use high-impact-reference; not for general code review, use high-impact-code-review; not for scaling/performance, use high-impact-backend-scaling; not for prompt-injection attack/defence design, use high-impact-prompt-injection; not for business/legal risk advice.
 ---
 
 # High-Impact Security

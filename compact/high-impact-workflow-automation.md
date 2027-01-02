@@ -3,7 +3,7 @@ name: high-impact-workflow-automation
 source: ../skills/high-impact-workflow-automation/SKILL.md
 ---
 # high-impact-workflow-automation (compact; full wins)
-PURPOSE: design/import/run workflow automations (n8n-style node graphs, webhooks, schedules, API glue): deterministic-vs-judgement boundary, idempotency, scoped credentials, approval nodes, observability. USE: connecting systems, importing template workflow, automating repeated process.
+PURPOSE: design/import/run workflow automations (n8n-style node graphs, webhooks, schedules, API glue): deterministic-vs-judgement boundary, idempotency, scoped credentials, approval nodes, observability. USE: connecting systems, importing template|community workflow library (strip keys, verify targets, never bulk-run unvetted), automating repeated process.
 NOT-FOR: multi-agent decomposition->high-impact-agent-orchestration; deep third-party security vetting->high-impact-security; one-off manual task->direct.
 SHARED: ../shared/reasoning-protocol.md, output-formats.md; gates fast-cheap-routing.md.
 LIM: automate ONLY IF repeats+inputs validatable+failure detectable; retries bounded max+backoff+time-budget; spend ceiling pauses workflow; approval timeout=>NO.

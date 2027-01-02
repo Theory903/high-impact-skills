@@ -4,7 +4,7 @@ source: ../skills/high-impact-grounding/SKILL.md
 ---
 # high-impact-grounding (compact; full wins)
 PURPOSE: verify outputs load-bearing claims retrieved evidence, quote/paraphrase, date/source/author, numeric recompute, identifier exactness, uncertainty labels, claim-source audit. USE check draft/report/email/AI text pre-publish/send.
-NOT-FOR: research itself->high-impact-research; RAG metrics->high-impact-rag-evals; code correctness->high-impact-quality.
+NOT-FOR: research itself->high-impact-research; client-email craft/send decision->high-impact-writing; RAG metrics->high-impact-rag-evals; code correctness->high-impact-quality.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: depth=stakes cost-if-wrong private|client|public|sent; load-bearing first, verifying adjectives wrong-number ships=theatre.
 PF: [ ] stakes+load-bearing claims reader acts/repeats extracted EXPECT verify those first

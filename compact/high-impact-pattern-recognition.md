@@ -4,7 +4,7 @@ source: ../skills/high-impact-pattern-recognition/SKILL.md
 ---
 # high-impact-pattern-recognition (compact)
 >NOTE full prose wins: [source](../skills/high-impact-pattern-recognition/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
-PURPOSE: named pattern library: signal vs noise, base rates, naming|indexing, diary|review; ethical Instagram/Meta ads patterns; buyer|user|creator mindset from evidence.
+PURPOSE: named pattern library: signal vs noise, base rates, naming|indexing, diary|review; ethical Instagram/Meta ads patterns; buyer|user|creator mindset from evidence; repeated objection (price) real-blocker test; ticket/customer repeats.
 USE: repeats across customers|content|ads|bugs|decisions -> reusable index.
 NOT-FOR: current best-practice patterns docs|papers->high-impact-reference; causal claims->high-impact-data-science-hardcore; copying competitor creative (learn pattern, make own).
 LIM: every pattern named|counted|base-rated|falsifiable; shapes in noise!=insight; no decision => no pattern-spotting.

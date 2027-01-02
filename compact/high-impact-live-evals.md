@@ -4,8 +4,8 @@ source: ../skills/high-impact-live-evals/SKILL.md
 ---
 # high-impact-live-evals (compact)
 >NOTE full prose wins: [source](../skills/high-impact-live-evals/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md) [fast-cheap-routing](../shared/fast-cheap-routing.md); rubrics: [live-eval-rubrics](../evals/live-eval-rubrics.md); authorised self-tests: [prompt-injection-tests](../evals/prompt-injection-tests.md)
-PURPOSE: end-to-end eval of live|prod-bound agent/LLM: rubrics|golden sets|blind pairwise|judge-bias|human calibration|online metrics|prod sampling|regression gates|drift|shadow|canary.
-NOT-FOR: RAG retrieval metrics (Recall@k|chunking|faithfulness)->high-impact-rag-evals; pre-ship prompt tests alone|building feature->high-impact-ai-coding; attacking third-party->high-impact-security.
+PURPOSE: end-to-end eval of live|prod-bound agent/LLM, blind-compare outputs|pages vs benchmark: rubrics|golden sets|blind pairwise|judge-bias|human calibration|online metrics|prod sampling|regression gates|drift|shadow|canary.
+NOT-FOR: delegation/checker contracts->high-impact-subagent-prompting; RAG retrieval metrics (Recall@k|chunking|faithfulness)->high-impact-rag-evals; pre-ship prompt tests alone|building feature->high-impact-ai-coding; attacking third-party->high-impact-security.
 LIM: score cannot change decision (ship|revert|escalate|retrain|re-route) -> do not collect; small trusted consistent set > large unread; failures BEFORE averages (averages hide customer-cost|leak|money-misroute case).
 PF: [ ] decision+cost-of-wrong EXPECT named (ships/stops on result, false-pass harmed who, false-fail delay cost) => fixes pass bar|sample size|human sign-off; [ ] seams split EXPECT routing|retrieval|tool-use|generation|handoff; eval doubted seam + 1 end-to-end slice.
 ## NORMAL

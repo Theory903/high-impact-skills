@@ -53,6 +53,7 @@ evals: live-eval-rubrics, prompt-injection-tests (in `evals/`).
 | 19 | Reference-first build | What pattern do people who solved this before use, and does it fit my forces? | `reference` |
 | 20 | Frame, pattern, hard truth | Avoid rework, learn what repeats, do not lie about the path? | `templates` |
 | 21 | Lazy-smart build, no rework | Build once, in user's style, MVP to production without rewrite? | `lazy-smart` |
+| 22 | Reels-to-skills loop | A reel/link arrived; make the pack better? | router + owning skill |
 
 Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the index view.
 
@@ -78,13 +79,13 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 | Skill | One-line purpose | Tendency | Chains |
 |---|---|---|---|
 | high-impact-coding † | Writing and changing code day to day | Lead | 2, 8 |
-| high-impact-codebase-refactor † | Restructuring existing code without changing behaviour | Lead | 2 (when fault is structural) |
+| high-impact-codebase-refactor † | Restructuring existing code without changing behaviour; removing duplication across services | Lead | 2 (when fault is structural) |
 | high-impact-control-flow † | Untangling branching, state, and execution paths | Support | 2 |
-| high-impact-backend † | APIs, services, data access, server-side logic | Lead | 1, 3, 6, 8 |
+| high-impact-backend † | APIs, services, data access, server-side logic (not idempotency/reconciliation under load — backend-scaling) | Lead | 1, 3, 6, 8 |
 | [high-impact-backend-scaling](skills/high-impact-backend-scaling/SKILL.md) | Load, pooling, queues, idempotency, capacity, rollback | Lead | 6, 10 |
 | high-impact-system-design † | Architecture trade-offs and system boundaries | Support | 1 |
 | [high-impact-system-design-hardcore](skills/high-impact-system-design-hardcore/SKILL.md) | Capacity, consistency, partitioning, failover, cost per request | Lead | 6, 10 (serving design) |
-| high-impact-quality † | Testing strategy, reviews, release confidence | Support (checker) | 1, 2, 3 |
+| high-impact-quality † | Testing strategy, reviews, release confidence (not agent proof gates — agent-orchestration) | Support (checker) | 1, 2, 3 |
 | high-impact-long-running-sprint † | Multi-day work that must survive interruptions | Support | 8 |
 | [high-impact-security](skills/high-impact-security/SKILL.md) | Threat thinking, least privilege, secrets, prompt-injection defence | Support; co-lead on exposure | 2, 6, 9 |
 | [high-impact-hardcore-coding](skills/high-impact-hardcore-coding/SKILL.md) | Algorithms, complexity, concurrency, profiling, proof by tests | Lead | 2 (hot-path faults) |
@@ -109,7 +110,7 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 |---|---|---|---|
 | [high-impact-agent-orchestration](skills/high-impact-agent-orchestration/SKILL.md) | Multi-agent design, delegation, supervision, proof gates | Lead | 3, 6 |
 | [high-impact-rag-evals](skills/high-impact-rag-evals/SKILL.md) | Retrieval quality and evaluation harnesses (gold sets, Recall@k) | Support (checker) | 3, 6, 9 |
-| high-impact-data-science † | Analysis, modelling, statistical reasoning | Lead | 12 (supporting) |
+| high-impact-data-science † | Routine analysis, dashboards, modelling (not experiment validity/power or causal claims — data-science-hardcore) | Lead | 12 (supporting) |
 | [high-impact-ai-coding](skills/high-impact-ai-coding/SKILL.md) | LLM features: prompts as code, tools, budgets, guardrails | Lead | 9 |
 | [high-impact-ml-coding](skills/high-impact-ml-coding/SKILL.md) | Training pipelines: leakage, baselines, registry, drift | Lead | 10 |
 | [high-impact-data-science-hardcore](skills/high-impact-data-science-hardcore/SKILL.md) | Causal inference, experiment power, decision-grade analysis | Support (checker) | 10, 12, 15 |
@@ -131,7 +132,7 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 | high-impact-feature-strategy † | Deciding which features earn their place | Lead | 1 |
 | high-impact-product-management † | Roadmaps, prioritisation, delivery | Either | 3, 8 |
 | high-impact-business-analysis † | Requirements, processes, stakeholder needs, workflow mapping | Lead | 3, 8 |
-| high-impact-business-strategy † | Positioning, moats, strategic choices | Lead | 7, 14 |
+| high-impact-business-strategy † | Positioning, moats, market-entry choices (not capital allocation or killing a product line — thinking-ceo) | Lead | 7, 14 |
 | [high-impact-one-person-business](skills/high-impact-one-person-business/SKILL.md) | Running a leveraged solo operation (the square) | Lead | 8 |
 | [high-impact-startup](skills/high-impact-startup/SKILL.md) | Venture-scale startup: users, retention, default alive/dead, fundraising basics | Lead | 13, 14 |
 | [high-impact-roles](skills/high-impact-roles/SKILL.md) | All-roles operating system: RACI, DRIs, handoffs, cadence, hiring loops | Support | 8 (solo role-switching) |
@@ -142,15 +143,15 @@ Chain membership is in GUIDE.md sequences; per-skill chain numbers below are the
 
 | Skill | One-line purpose | Tendency | Chains |
 |---|---|---|---|
-| high-impact-marketing † | Campaigns, messaging, positioning in market | Lead | 4, 8, 16 |
+| high-impact-marketing † | Campaigns, messaging, positioning in market; funnel-entry diagnosis (signup conversion), publish/spend approval gates (not funnel maths at scale — marketing-hardcore) | Lead | 4, 8, 16 |
 | [high-impact-marketing-hardcore](skills/high-impact-marketing-hardcore/SKILL.md) | Funnel maths, CAC/LTV/payback, incrementality, saturation | Lead | 12, 16 |
 | [high-impact-seo](skills/high-impact-seo/SKILL.md) | Search visibility built on useful content and Search Console evidence | Lead | 5, 8, 12, 16 |
 | [high-impact-distribution](skills/high-impact-distribution/SKILL.md) | Channels, partnerships, repeatable reach, first customers | Either | 4, 5, 8, 12, 13, 16 |
 | [high-impact-gtm](skills/high-impact-gtm/SKILL.md) | ICP, positioning, pricing/packaging, motion, launch sequencing | Lead | 16 |
 | [high-impact-market-research](skills/high-impact-market-research/SKILL.md) | Bottom-up TAM/SAM/SOM, segmentation, willingness-to-pay tests | Support | 13, 16 |
 | [high-impact-sales-system](skills/high-impact-sales-system/SKILL.md) | Ethical sales execution: signal outreach, discovery, pipeline, paid pilots | Lead | 4, 16, 22 |
-| high-impact-financial-analysis † | Unit economics, forecasts, investment cases | Support | 7, 8, 14, 15 |
-| high-impact-accounting † | Books, reconciliation, financial hygiene | Support | 7, 8, 14, 15 |
+| high-impact-financial-analysis † | Unit economics and investment cases (not runway/board survivability — thinking-cfo; not listed-company valuation — finance-cfa) | Support | 7, 8, 14, 15 |
+| high-impact-accounting † | Books, journal entries incl. GST advances, reconciliation, financial hygiene | Support | 7, 8, 14, 15 |
 | [high-impact-finance-ca](skills/high-impact-finance-ca/SKILL.md) | CA tradition (India): books, GST/TDS concepts, audit evidence, controls | Support | 14, 15 |
 | [high-impact-finance-cfa](skills/high-impact-finance-cfa/SKILL.md) | CFA tradition: statement quality, DCF/multiples, portfolio risk, thesis | Support | 14, 15 |
 | [high-impact-finance-cs](skills/high-impact-finance-cs/SKILL.md) | CS tradition (India): board/shareholder governance, filings, registers | Support | 14, 15 |
@@ -163,7 +164,7 @@ adviser, or a practising company secretary where the law requires one.
 
 | Skill | One-line purpose | Tendency | Chains |
 |---|---|---|---|
-| high-impact-writing † | Clear docs, posts, proposals, explanations | Support | 4, 5, 7, 8, 14, 16 |
+| high-impact-writing † | Clear docs, posts, proposals, explanations, short-form edits, client-email craft and send decision | Support | 4, 5, 7, 8, 14, 16 |
 | [high-impact-video-editing](skills/high-impact-video-editing/SKILL.md) | Edit for retention and clarity: hook, pacing, captions, exports | Lead | 16 (launch assets) |
 
 ## C-suite thinking kits
@@ -199,13 +200,13 @@ forward-deployed engineer (FDE), growth marketer, sceptical customer.
 | Group | Skills |
 |---|---|
 | Router and decisions | 12 |
-| Building software | 12 |
+| Building software | 13 |
 | Frontend and experience | 7 |
-| AI systems | 14 |
-| Product and business | 8 |
-| Growth, GTM, and money | 11 |
+| AI systems | 16 |
+| Product and business | 9 |
+| Growth, GTM, and money | 12 |
 | Communication and media | 2 |
 | C-suite thinking kits | 7 |
-| **Total** | **73 (1 router + 72 specialists)** |
+| **Total** | **78 (1 router + 77 specialists)** |
 
 Of these, 56 folders are in this v2 pack; the 22 `†` rows above are indexed from the wider pack (no folder here).

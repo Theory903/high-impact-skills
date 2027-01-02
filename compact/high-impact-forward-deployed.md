@@ -4,9 +4,9 @@ source: ../skills/high-impact-forward-deployed/SKILL.md
 ---
 # high-impact-forward-deployed (compact)
 >NOTE full prose wins: [source](../skills/high-impact-forward-deployed/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
-PURPOSE: embedded delivery in client real workflow -> adopted system client owns.
+PURPOSE: embedded delivery in client real workflow -> adopted system client owns; loved pilot, zero adoption.
 USE: shipping AI/software into existing organisation|scoping embedded work|judging pilot adoption.
-NOT-FOR: greenfield strategy=high-impact-startup; persona review=high-impact-personas; selling w/o delivery=high-impact-gtm.
+NOT-FOR: greenfield strategy=high-impact-startup; persona review=high-impact-personas; selling w/o delivery=high-impact-gtm; own-product adoption failure no client=high-impact-lazy-smart.
 LIM: deployed=named users+real task+real systems, builder absent; success needs builder present => demo, not deployment.
 PF: [ ] sponsor+champion+sceptic named EXPECT 3 people; [ ] baseline EXPECT client units (hours/week|error|turnaround|cost/case); [ ] data access EXPECT granted, not promised.
 ## NORMAL

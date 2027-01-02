@@ -1,6 +1,6 @@
 ---
 name: high-impact-rag-evals
-description: Measure and improve retrieval-augmented generation quality — gold Q&A sets, Recall@1/k, chunking and structure-aware retrieval, faithfulness/groundedness, and promptfoo/ragas-style CI evals. Use when building, tuning, or regression-testing a RAG pipeline or claiming it improved. Not for general agent workflow design, use high-impact-agent-orchestration; not for backend throughput scaling, use high-impact-backend-scaling; not for writing the product copy around a chatbot.
+description: Measure retrieval-augmented generation quality — gold Q&A sets, Recall@1/k, faithfulness/groundedness, and promptfoo/ragas-style CI evals. Use when regression-testing a RAG pipeline or claiming it improved. Not for designing chunking/retrieval, use high-impact-retrieval-architecture; Not for general agent workflow design, use high-impact-agent-orchestration; not for backend throughput scaling, use high-impact-backend-scaling; not for writing the product copy around a chatbot.
 ---
 
 # High-Impact RAG Evals

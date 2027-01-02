@@ -3,7 +3,7 @@ name: high-impact-sales-system
 source: ../skills/high-impact-sales-system/SKILL.md
 ---
 # high-impact-sales-system (compact; full wins)
-PURPOSE: ethical B2B sales ICP research -> outreach -> discovery/qualification -> pipeline -> proposal/paid pilot -> follow-up. AI research/draft/check; human sends, owns relationship.
+PURPOSE: ethical B2B sales ICP research -> outreach -> discovery/qualification -> pipeline -> proposal/paid pilot -> follow-up. AI research/draft/check; human sends, owns relationship; replace-sales-team-with-AI proposals (refuse scraping|autonomous send).
 NOT-FOR: scraped-list blasting, spam, fake personalisation, impersonation, autonomous sending.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: small human-reviewed batches, 1 variable/batch, human sends 1-by-1, KILL binding.

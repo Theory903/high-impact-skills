@@ -3,7 +3,7 @@ name: high-impact-auto
 source: ../skills/high-impact-auto/SKILL.md
 ---
 # high-impact-auto (compact; full wins)
-PURPOSE: raw/messy/unscoped input (dump/rant/screenshot-desc/half-sentence/mixed) -> identify real problem, extract signals, match skill+confidence, auto LEAD+bounded SUP, chain if needed, tier, grill-vs-proceed, fallback no-fit, self-check+reroute, log for evals. Front door unscoped; router high-impact sorts scoped. Identify/match/dispatch/check, never specialist work, never grade own routing w/o self-check.
+PURPOSE: raw/messy/unscoped input (dump/rant/screenshot-desc/half-sentence/mixed) -> identify real problem, extract signals, match skill+confidence, auto LEAD+bounded SUP, chain if needed, tier, grill-vs-proceed, fallback no-fit (explicit no-skill-fits routes here, not none), self-check+reroute, log for evals. Front door unscoped; router high-impact sorts scoped. Identify/match/dispatch/check, never specialist work, never grade own routing w/o self-check.
 NOT-FOR: user scoped to named skill->that skill direct; executing work->matched LEAD.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: LEAD=1; SUP default 0-1, 2=smell, 3=>re-split; checker!=builder; auto never waives gates/auto-send/publish/spend.

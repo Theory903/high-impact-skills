@@ -1,6 +1,6 @@
 ---
 name: high-impact-market-research
-description: Market research for a build, enter, or pricing decision — bottom-up TAM/SAM/SOM from accounts times ACV, segmentation, competitor teardown, willingness-to-pay tests, and interview and survey bias control. Use when sizing a market, choosing a segment, or testing whether buyers will pay before committing. Not for general evidence gathering on any topic, use high-impact-research; not for positioning, messaging, or campaigns once the market is chosen, use high-impact-marketing; not for funnel economics at scale, use high-impact-marketing-hardcore.
+description: Market research for a build, enter, or pricing decision — bottom-up TAM/SAM/SOM from accounts times ACV, segmentation, competitor teardown, willingness-to-pay tests, and interview and survey bias control. Use when sizing a market, choosing a segment, or testing whether buyers will pay before committing. Not for general evidence gathering on any topic, use high-impact-research; not for diagnosing stated buyer objections in live deals, use high-impact-pattern-recognition; not for diagnosing stated buyer objections in live deals, use high-impact-pattern-recognition; not for positioning, messaging, or campaigns once the market is chosen, use high-impact-marketing; not for funnel economics at scale, use high-impact-marketing-hardcore.
 ---
 
 # High-Impact Market Research

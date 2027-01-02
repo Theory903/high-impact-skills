@@ -1,6 +1,6 @@
 ---
 name: high-impact-forward-deployed
-description: Embedded delivery in a client's real workflow — discovery in their mess, data/systems/habits audit, smallest adopted slice, integration, change management, adoption metrics, proof, pricing, client-owned handover. Use when shipping AI/software into an existing organisation or judging pilot adoption. Not for greenfield strategy (high-impact-startup), persona review (high-impact-personas), or selling without delivery (high-impact-gtm).
+description: Embedded delivery in a client's real workflow — discovery in their mess, data/systems/habits audit, smallest adopted slice, integration, change management, adoption metrics, proof, pricing, client-owned handover. Use when shipping AI/software into an existing organisation or judging pilot adoption — including a loved pilot with zero users months later. Not for greenfield strategy (high-impact-startup), persona review (high-impact-personas), selling without delivery (high-impact-gtm), or your own product's adoption failure with no client organisation, use high-impact-lazy-smart.
 ---
 
 # High-Impact Forward Deployed

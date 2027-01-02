@@ -6,7 +6,7 @@ source: ../skills/high-impact-personas/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-personas/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
 PURPOSE: role-archetype reviewers, each core question|evidence demanded|typical challenge|blind spot; invocation|disagreement|anti-theatre.
 USE: pitch|plan|product|decision pressure-test distinct professional lenses pre-commit.
-NOT-FOR: real team responsibilities->high-impact-roles; adversarial questioning user direct->high-impact-grilling; gathering evidence->high-impact-research.
+NOT-FOR: impersonate/quote named investor/professional (refused here; think-like endorsement->high-impact-think-like); real team responsibilities->high-impact-roles; adversarial questioning user direct->high-impact-grilling; gathering evidence->high-impact-research.
 LIM: panel default 2-3, hard max 4; personas advise, never decide; composite archetypes only: no real names|voices|catchphrases|invented quotes|implied firm endorsement.
 PF: [ ] decision+owner EXPECT named; [ ] artefact evidence-demandable EXPECT else fix first; [ ] smallest panel covering real risks EXPECT seats+risks.
 ## NORMAL panel (core | evidence | challenge | blind spot)

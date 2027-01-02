@@ -5,7 +5,7 @@ source: ../skills/high-impact-market-research/SKILL.md
 # high-impact-market-research (compact)
 >NOTE full prose wins: [source](../skills/high-impact-market-research/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md) [fast-cheap-routing](../shared/fast-cheap-routing.md)
 PURPOSE: build|enter|pricing decision: bottom-up TAM/SAM/SOM, segmentation, competitor teardown, willingness-to-pay, interview|survey bias control.
-NOT-FOR: general evidence->high-impact-research; positioning|messaging|campaigns post-choice->high-impact-marketing; funnel economics at scale->high-impact-marketing-hardcore.
+NOT-FOR: general evidence->high-impact-research; stated buyer objections live deals->high-impact-pattern-recognition; positioning|messaging|campaigns post-choice->high-impact-marketing; funnel economics at scale->high-impact-marketing-hardcore.
 LIM: size without decision=trivia (huge can be unreachable|unprofitable|owned); kill criteria written BEFORE numbers.
 PF: [ ] decision EXPECT build?|which segment?|charge what?; [ ] flip finding EXPECT named; [ ] kill criteria EXPECT written.
 ## NORMAL

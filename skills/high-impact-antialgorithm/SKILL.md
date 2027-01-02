@@ -1,6 +1,6 @@
 ---
 name: high-impact-antialgorithm
-description: Escape the most average first idea in naming, hooks, product features, design, and code architecture — name the generic answer, discard it explicitly, replace it from a true project-specific detail, and pass the competitor test. Use when output feels interchangeable with everyone else's. Not for visual judgement and polish, use high-impact-design-taste; not for prose craft and structure, use high-impact-writing; not for factual or technical correctness decisions, where the standard answer is usually right.
+description: Escape the most average first idea in naming, hooks, product features, design, and code architecture — name the generic answer, discard it explicitly, replace it from a true project-specific detail, and pass the competitor test. Use when output feels interchangeable with everyone else's. Not for visual judgement of an existing page's look, hierarchy, or polish, use high-impact-design-taste; not for one-off creative pieces with no market stakes, no skill needed; not for prose craft and structure, use high-impact-writing; not for factual or technical correctness decisions, where the standard answer is usually right.
 ---
 
 # High-Impact Antialgorithm

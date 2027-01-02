@@ -4,7 +4,7 @@ source: ../skills/high-impact-reference/SKILL.md
 ---
 # high-impact-reference (compact)
 >NOTE full prose wins: [source](../skills/high-impact-reference/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md) [reference-sources](../shared/reference-sources.md)
-PURPOSE: reference-first pattern finding all roles|skills: current best patterns official docs|papers|standards|catalogues|reputable practice; canonical extraction; compare 2-3; adapt never copy; licence|attribution; cite borrowed; flag stale|conflicting; harden anti-pattern|failure; decision record.
+PURPOSE: reference-first pattern finding all roles|skills: current best patterns official docs|papers|standards|catalogues|reputable practice; canonical extraction; compare 2-3; adapt never copy; licence|attribution; cite borrowed; flag stale|conflicting; harden anti-pattern|failure; decision record; confirm proven standard default (auth) vs diverge.
 USE: starting non-trivial; architecture|design|process|playbook choice; idea hardening.
 NOT-FOR: open-ended evidence question->high-impact-research; finished draft claims audit->high-impact-grounding; copying competitor implementation, adapt patterns only.
 >NOTE research="what is true?"; reference="what pattern fits my forces?"; borrow shape, never text|code|assets without licence.

@@ -4,7 +4,7 @@ source: ../skills/high-impact-self-hosted-workspace/SKILL.md
 ---
 # high-impact-self-hosted-workspace (compact; full wins)
 PURPOSE: build-vs-buy + safe migration email/calendar/drive/booking on own domain: deliverability, trust/threat, backup/export/exit, parallel-run, honest cost. USE: replacing Google Workspace/Microsoft 365, custom-domain mail tools, self-hosting workspace.
-NOT-FOR: general security->high-impact-security; scaling->high-impact-backend-scaling; bulk marketing->high-impact-gtm; legal/regulatory advice.
+NOT-FOR: general security->high-impact-security; scaling->high-impact-backend-scaling; legal/regulatory advice. Bulk mail from primary domain refused here (domain reputation).
 SHARED: reasoning-protocol, output-formats (../shared/).
 LIM: per-service verdicts only, never bundle; default hybrid=own-domain+hosted-email, self-host low-risk/easy-exit only.
 PF: [ ] dependents+worst-failure+on-call named per service EXPECT one line each

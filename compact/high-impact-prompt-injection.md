@@ -6,7 +6,7 @@ source: ../skills/high-impact-prompt-injection/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-prompt-injection/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
 PURPOSE: defensive design|review|authorised testing LLM apps|agents: trust boundaries, data-vs-instruction, least-privilege tools, egress, safe red-team.
 USE: building|reviewing agent|RAG|tool workflow|multi-agent relay reading untrusted content.
-NOT-FOR: general security->high-impact-security; RAG quality alone->high-impact-rag-evals; unauthorised third-party attacks, ever.
+USE also: red-team own agent pre-launch. NOT-FOR: general security->high-impact-security; RAG quality alone->high-impact-rag-evals. Unauthorised third-party attacks refused here, never executed.
 LIM: assume anything model reads may steer it; successful trick must not reach data|tools|money|people it should not; defence-in-depth, fail closed, prove tests own systems. Removing one layer must not make unsafe.
 !WARN refusal boundary: no unauthorised third-party attacks|exfiltration|safeguard bypass|weaponised payloads; abstract classes+harmless canaries, own systems only; authorisation UNK => design review only.
 PF: [ ] principals whose instructions count EXPECT named; [ ] untrusted surfaces entering context EXPECT listed; [ ] model can cause EXPECT tools|sends|writes|spend|disclosure; [ ] worst plausible outcome full-steer one turn EXPECT written; (4) unacceptable -> narrow tools|data FIRST, wording last.

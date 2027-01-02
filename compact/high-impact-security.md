@@ -6,7 +6,7 @@ source: ../skills/high-impact-security/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-security/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
 PURPOSE: security review agents|skills|MCP|APIs|deployments: least privilege|secrets|injection defence|supply-chain|blast radius.
 USE: install skill|plugin|MCP; grant tool|credential; client data; pre-publish|merge security-sensitive code.
-NOT-FOR: general code review->high-impact-code-review; scaling|performance->high-impact-backend-scaling; business|legal risk advice.
+NOT-FOR: proven standard pattern selection->high-impact-reference; general code review->high-impact-code-review; scaling|performance->high-impact-backend-scaling; business|legal risk advice.
 LIM: cannot name blast radius -> map BEFORE granting; verdict allow|allow-narrowed|deny.
 PF: [ ] asset+actor+worst outcome EXPECT named reachable data|money, abuse breakage.
 ## NORMAL

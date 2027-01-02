@@ -4,7 +4,7 @@ source: ../skills/high-impact-finance-ca/SKILL.md
 ---
 # high-impact-finance-ca (compact; full wins)
 PURPOSE: CA-tradition India accounting/tax: Ind AS vs AS, books/reconciliations, GST ITC/place-of-supply, TDS/TCS, audit evidence, materiality/controls, tax-planning boundary, compliance calendar, notice documentation. USE organise Indian accounts|audit prep|map obligation pre-act.
-NOT-FOR: securities/portfolio valuation->high-impact-finance-cfa; company-law meetings/registers/governance->high-impact-finance-cs; generic operating analysis->high-impact-financial-analysis; marketing spend->high-impact-marketing-hardcore.
+NOT-FOR: routine bookkeeping/journal entries->high-impact-accounting; securities/portfolio valuation->high-impact-finance-cfa; company-law meetings/registers/governance->high-impact-finance-cs; generic operating analysis->high-impact-financial-analysis; marketing spend->high-impact-marketing-hardcore.
 !WARN general information ONLY, !=tax/accounting-specific-entity/legal advice. Law changes Finance Acts/notifications/circulars; applicability entity/turnover/facts. Verify current official Income Tax Department/CBIC/MCA/ICAI BEFORE act; recommend qualified chartered accountant filings/opinions/representation; never state rate/threshold/due-date from memory.
 LIM: rates/thresholds/due-dates from memory=0; official source+date or unverified label; filing/opinion/representation=>qualified CA.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).

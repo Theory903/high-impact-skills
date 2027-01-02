@@ -6,7 +6,7 @@ source: ../skills/high-impact-lazy-smart/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-lazy-smart/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md) [fast-cheap-routing](../shared/fast-cheap-routing.md) [quality-floor](../shared/quality-floor.md) [git-workflow](../shared/git-workflow.md)
 PURPOSE: spend effort once, never again: templates|components|reusable modules|MVP->prod by addition|boring tech|deletion|automation|optimise after correctness+profiling. lazy-dumb (skip thinking, pay interest) refused.
 USE: same code|UI|workflow rebuilt; MVP must survive to prod; clever vs reusable choice.
-NOT-FOR: recurring document frame->high-impact-templates; hot-path algorithm|concurrency->high-impact-hardcore-coding; capacity under load->high-impact-backend-scaling; restructure no-behaviour-change->high-impact-codebase-refactor.
+NOT-FOR: recurring document frame->high-impact-templates; hot-path algorithm|concurrency->high-impact-hardcore-coding; capacity under load->high-impact-backend-scaling; remove existing duplication|restructure no-behaviour-change->high-impact-codebase-refactor.
 LIM: reuse pays ONLY IF repetition real|near-certain; framework for used-once=gold-plating; novelty budget only where novelty=product.
 PF: [ ] what keeps/will be rebuilt EXPECT named (form|table|auth|API client|report|deploy|prompt|layout); [ ] past count+expected future count EXPECT honest numbers.
 ## NORMAL ladder (stop at first rung that solves)

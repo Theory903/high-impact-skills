@@ -6,8 +6,8 @@ description: >-
   automatically identify the real problem, extract signals, match the
   best skill with stated confidence, auto-select lead plus bounded
   support, auto-assemble a chain when needed, choose the fast/cheap
-  tier, decide grill versus proceed, fall back cleanly when no skill
-  fits, self-check after execution and reroute if the wrong skill
+  tier, decide grill versus proceed, fall back cleanly when no skill fits
+  (an explicit 'no skill fits' request routes here, not to no-skill), self-check after execution and reroute if the wrong skill
   fired, and log the routing decision for evals. Not for a task the
   user already scoped to a named skill, use that skill directly; not
   for executing the work itself, the matched lead skill does that.

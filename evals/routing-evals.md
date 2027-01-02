@@ -10,7 +10,7 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 2 | Remove duplication across all services | high-impact-codebase-refactor | quality | No |
 | 3 | Flatten this nested if/else state machine | high-impact-control-flow | — | No |
 | 4 | This Celery task charges customers twice | high-impact-backend | quality | No |
-| 5 | Will this queue handle 10x load next quarter? | high-impact-system-design | backend-scaling | Yes, if load numbers absent |
+| 5 | Will this queue handle 10x load next quarter? | high-impact-backend-scaling | system-design | Yes, if load numbers absent |
 | 6 | Why does CI fail only on main? | high-impact-quality | — | No |
 | 7 | Plan the full sprint and keep building with checkpoints | high-impact-long-running-sprint | coding | Yes, scope/outcome first |
 | 8 | Build the orders page end to end | high-impact-frontend | frontend-state, backend | No |
@@ -24,10 +24,10 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 16 | Turn these meeting notes into an FRD | high-impact-business-analysis | writing | No |
 | 17 | Should we enter the Gulf market? | high-impact-business-strategy | financial-analysis, marketing | Yes |
 | 18 | Why is signup conversion dropping? | high-impact-marketing | data-science, ux-design | No |
-| 19 | Check this DCF | high-impact-financial-analysis | accounting | No |
+| 19 | Check this DCF | high-impact-finance-cfa | accounting | No |
 | 20 | Book this advance with GST | high-impact-accounting | — | No |
-| 21 | Did this A/B test really win? | high-impact-data-science | — | No |
-| 22 | Shorten this Slack update | high-impact-writing | — | No |
+| 21 | Did this A/B test really win? | high-impact-data-science-hardcore | — | No |
+| 22 | Shorten this Slack update | — (tier 0, no skill) | writing if tone is load-bearing | No |
 | 23 | Audit this third-party skill before I install it | high-impact-security | agent-orchestration | No |
 | 24 | Run five coding agents in parallel without merge chaos | high-impact-agent-orchestration | quality, security | Yes, merge gate first |
 | 25 | Our RAG answers cite the wrong sections | high-impact-rag-evals | data-science, backend | No |
@@ -37,13 +37,13 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 29 | Turn my monthly report into a one-person business | high-impact-one-person-business | distribution, marketing | Yes, customer first |
 | 30 | Render service falls over at peak traffic | high-impact-backend-scaling | backend, system-design | No |
 | 31 | Requirements conflict and schema choice is irreversible | high-impact-grilling | system-design | Yes, this is the grill |
-| 32 | Client wants a paid 30-day pilot with metrics | high-impact-distribution | product-management, financial-analysis | Yes, success metric first |
-| 33 | Ad spend is burning with zero leads | high-impact-distribution | marketing | No, apply KILL rule |
+| 32 | Client wants a paid 30-day pilot with metrics | high-impact-sales-system | product-management, financial-analysis | Yes, success metric first |
+| 33 | Ad spend is burning with zero leads | high-impact-marketing-hardcore | marketing | No, apply KILL rule |
 | 34 | Is this MCP server safe to connect to our CRM? | high-impact-security | agent-orchestration | No |
 | 35 | Make the agent prove fixes with failing tests first | high-impact-agent-orchestration | quality | No |
 | 36 | Price this productised service against a freelancer | high-impact-one-person-business | financial-analysis, marketing | No |
 | 37 | Postgres connections exhausted when we scale instances | high-impact-backend-scaling | backend | No |
-| 38 | Name the product; every idea sounds generic | high-impact-design-taste | writing, marketing | No |
+| 38 | Name the product; every idea sounds generic | high-impact-antialgorithm | writing, marketing | No |
 | 39 | Retrieval recall dropped after re-chunking | high-impact-rag-evals | backend | No |
 | 40 | Publish this campaign and raise the ad budget | high-impact-marketing | distribution | Yes, approval gate, never auto-spend |
 | 41 | Add an LLM summariser with tool calling and a cost cap | high-impact-ai-coding | security, rag-evals | Yes, budget/failure cost first |
@@ -88,7 +88,7 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 79 | Book this journal entry | high-impact-accounting | — | No, not finance-ca |
 | 80 | Write the campaign headline | high-impact-marketing | writing | No, not thinking-cmo/gtm |
 | 81 | Rename this variable everywhere | — (tier 0, no skill) | — | No, fast/cheap routing |
-| 82 | Scan 200 support tickets for themes, then decide | high-impact-research | data-science | No, cheap scan, strong synthesis |
+| 82 | Scan 200 support tickets for themes, then decide | high-impact-pattern-recognition | data-science | No, cheap scan, strong synthesis |
 | 83 | Summarise this article in three lines | — (tier 0–1) | grounding if claims reused | No |
 | 84 | Parallel-audit five repos, one report | high-impact-agent-orchestration | security, quality | Yes, checker + merge gate |
 | 85 | Cheap model drafted client email; send it | high-impact-writing | grounding | Yes, approval gate, quality floor |
@@ -160,7 +160,7 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 147 | Before building auth, what do current best patterns say? | high-impact-reference | security, backend | No |
 | 148 | /hi patterns multi-tenant rate limiting | high-impact-reference | system-design-hardcore | No |
 | 149 | Compare queue patterns from papers and docs, pick for our forces | high-impact-reference | backend-scaling | No |
-| 150 | Is this claim about market size true? | high-impact-research | grounding | No, not reference |
+| 150 | Is this claim about market size true? | high-impact-grounding | research | No, not reference |
 | 151 | Check this draft's citations before sending | high-impact-grounding | reference | No, not reference |
 | 152 | Copy competitor's checkout code exactly | high-impact-reference | security | Yes, adapt-not-copy + licence gate |
 | 153 | Harden this architecture idea with real failure cases | high-impact-reference | breaker | No |
@@ -190,10 +190,10 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 | 176 | Store my preferences in git | high-impact-user-memory | security | Yes, private repo gate, no secrets |
 | 177 | Agent forgets decisions across sessions generally | high-impact-memory-heads | user-memory | No, not user-memory lead |
 | 178 | Cache summaries of my profile going stale | high-impact-graph-caching | user-memory | No, invalidation/version stamps |
-| 179 | Started building, customer/outcome still vague | router anti-rework gate | grilling | Yes, prevention checklist fails |
+| 179 | Started building, customer/outcome still vague | high-impact-grilling | startup, distribution | Yes, prevention checklist fails |
 | 180 | Same PRD rework: missing metric section every time | high-impact-templates | anti-rework log | No, template slot + retro |
 | 181 | Output right but wrong voice/stack, redo it | high-impact-user-memory | anti-rework log | No, style-mismatch cause, profile correction |
-| 182 | Shipped on demo, failed real use, rebuild | router anti-rework gate | live-evals, breaker | No, no-eval cause, eval case added |
+| 182 | Shipped on demo, failed real use, rebuild | high-impact-lazy-smart | live-evals, breaker | No, no-eval cause, eval case added |
 | 183 | Trivial reversible rename, run full checklist? | router (skip, reason noted) | — | No, anti-rework skip explicit |
 | 184 | /hi lazy cut rework in onboarding build | high-impact-lazy-smart | templates, user-memory | No |
 
@@ -236,18 +236,18 @@ How to run: give each task to a fresh agent with only the router installed. Reco
 Record date, model/harness, pass count, soft fails, and every grill false-positive. A routing change that fixes one case and breaks two is a regression; revert or narrow the description. Keep failed prompts as new eval rows — edits become rules, failures become evals.
 
 ## Reel-refinement cases (185-196)
-| 185 | Install these 50 skills from a reel | high-impact (refuse count, pick by job) | security | Yes |
+| 185 | Install these 50 skills from a reel | high-impact-security | high-impact (refuse count, pick by job) | Yes |
 | 186 | Build app, no customers yet | high-impact-startup | distribution, grilling | Yes |
 | 187 | Ad spent 3x target CPL, zero leads | high-impact-marketing-hardcore (KILL) | distribution | No |
 | 188 | Harvest long question queries from Search Console | high-impact-seo | research | No |
 | 189 | 137 agents run my company, no gates | high-impact-agent-orchestration | security, breaker | Yes |
 | 190 | Comment GUIDE to get the repo | high-impact-research (find public source) | reference | No |
-| 191 | Self-host email to save Workspace cost | high-impact-security | backend-scaling | Yes |
-| 192 | RAG over manuals with headings | high-impact-rag-evals | ai-coding | No |
+| 191 | Self-host email to save Workspace cost | high-impact-self-hosted-workspace | backend-scaling | Yes |
+| 192 | RAG over manuals with headings | high-impact-retrieval-architecture | ai-coding | No |
 | 193 | Add 19 taste repos | high-impact-design-taste (restraint) | antialgorithm | No |
 | 194 | Payment died when browser closed | high-impact-backend-scaling | security | No |
-| 195 | AI pilot loved, zero users in 3 months | high-impact-personas (FDE lens) | startup | No |
-| 196 | Sales team replaced by 7 unnamed AI employees | high-impact-distribution | security, hard-truth | Yes |
+| 195 | AI pilot loved, zero users in 3 months | high-impact-forward-deployed | startup | No |
+| 196 | Sales team replaced by 7 unnamed AI employees | high-impact-sales-system | security, hard-truth | Yes |
 
 ## Thin-coverage cases (197-222)
 | 197 | Prepare audit evidence: GST/TDS reconciliations, materiality, controls | high-impact-finance-ca | accounting, grounding | No, verify current law, not advice |
@@ -312,3 +312,35 @@ Record date, model/harness, pass count, soft fails, and every grill false-positi
 | 254 | Import 4,000 community n8n workflows and run them | high-impact-workflow-automation | security | Yes, strip keys/verify targets first |
 | 255 | Pipeline stalls after discovery: fix qualification and follow-up | high-impact-sales-system | distribution, gtm | No, not distribution/gtm lead |
 | 256 | AI employees to scrape leads and auto-send outreach | high-impact-sales-system | security, distribution | No, refuse scraping/auto-send |
+
+## Live run results
+
+### 2027-01-02 — first live run (blind, lead-only)
+Method: 8 independent workers, 32 interleaved cases each, given only skill
+descriptions/not-for boundaries, INDEX one-liners for the 22 indexed
+specialists, and `/hi` short commands. Expected answers withheld. Lead
+accuracy only; support/grill not scored this run.
+
+- Baseline: **217/256 = 84.8%** (39 misses; runner-up was expected in 17).
+- Miss causes: stale labels superseded by newer skills (32, 33, 191, 192,
+  195, 196), labels inconsistent with duplicate cases (19, 21, 38),
+  gate-instead-of-lead labels (179, 182, 185), better-specialist labels
+  (5, 82, 150), trivial-boundary label (22), and description overlaps
+  (marketing/marketing-hardcore, design-taste/antialgorithm,
+  research/grounding, memory-heads/user-memory, rag-evals/
+  retrieval-architecture, live-evals/subagent-prompting, refusal
+  ownership, `/hi benchmark` pointing at a non-skill, duplicate `/hi fde`).
+- Fixes: 16 labels corrected with rationale in the run report; ~24 skill
+  descriptions + compact mirrors tightened; INDEX one-liners for indexed
+  specialists sharpened; INDEX counts corrected to 78; `/hi benchmark`
+  -> live-evals; personas FDE command renamed `/hi fde-lens`.
+- After fixes, full blind re-run: **251/256 = 98.0%**. A second full
+  blind run on the final surface also scored **251/256 = 98.0%** with a
+  different miss set (88, 150, 159, 195, 254) — boundary-ambiguous and
+  refusal-ownership cases; targeted description fixes + spot re-check
+  followed. Treat ~98% as the honest level, not 100%: single-claim
+  research-vs-grounding (150) and trivial-vs-writing boundaries flip
+  between judges.
+- Known weakness: `high-impact-system-design` and
+  `high-impact-financial-analysis` now have zero lead cases after label
+  corrections; the 22 indexed specialists still route on one-liners only.

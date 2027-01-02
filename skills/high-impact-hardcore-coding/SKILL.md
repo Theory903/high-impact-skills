@@ -1,6 +1,6 @@
 ---
 name: high-impact-hardcore-coding
-description: Algorithms, data structures, and performance-critical correctness — complexity with real constants, concurrency hazards, memory and cache behaviour, profiling before optimising, and property/fuzz/differential testing. Use when the hard part is the algorithm, the hot path, or proving correctness under adversarial inputs. Not for day-to-day feature code, use high-impact-coding; not for architecture choice, use high-impact-system-design; not for capacity scaling, use high-impact-backend-scaling; not for restructuring existing code, use high-impact-codebase-refactor.
+description: Algorithms, data structures, and performance-critical correctness — complexity with real constants, concurrency hazards, memory and cache behaviour, profiling before optimising, and property/fuzz/differential testing. Use when the hard part is the algorithm, the hot path, or proving correctness under adversarial inputs. Not for unprofiled 'make it faster' requests, use high-impact-lazy-smart (profile first); not for day-to-day feature code, use high-impact-coding; not for architecture choice, use high-impact-system-design; not for capacity scaling, use high-impact-backend-scaling; not for restructuring existing code, use high-impact-codebase-refactor.
 ---
 
 # High-Impact Hardcore Coding

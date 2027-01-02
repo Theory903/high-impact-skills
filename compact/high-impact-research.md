@@ -6,7 +6,7 @@ source: ../skills/high-impact-research/SKILL.md
 >NOTE full prose wins: [source](../skills/high-impact-research/SKILL.md); shared: [reasoning-protocol](../shared/reasoning-protocol.md) [output-formats](../shared/output-formats.md)
 PURPOSE: deep research: decision-tied framing, primary-first hierarchy, independent triangulation, dated claims, contradictions, citation discipline, labelled inference synthesis.
 USE: decision needs evidence documents|data|web pre-commit.
-NOT-FOR: finished draft verification->high-impact-grounding; market campaign->high-impact-marketing; dataset statistics->high-impact-data-science-hardcore.
+NOT-FOR: finished draft verification->high-impact-grounding (vendor claim investigation=research); lead-magnet gate->find public source here, do not comment; market campaign->high-impact-marketing; dataset statistics->high-impact-data-science-hardcore.
 LIM: no finding could change plan -> stop; question answerable wrong: "Is X true, for whom, as of when?"
 PF: [ ] decision+answer-that-changes-it EXPECT named; [ ] frame EXPECT question|decision|deadline|stopping rule; compound split, own evidence each.
 ## NORMAL

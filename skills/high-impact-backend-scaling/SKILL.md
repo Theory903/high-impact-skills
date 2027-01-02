@@ -1,6 +1,6 @@
 ---
 name: high-impact-backend-scaling
-description: Scale a working backend under load — FastAPI/Postgres connection pooling, queues and idempotency, Render autoscaling and its caps, k6 load tests on your own systems, observability, connection limits and rollback. Use when latency, throughput, connection exhaustion, or instance limits are the problem. Not for general API bugs or CRUD correctness, use high-impact-backend; not for choosing an architecture from scratch, use high-impact-system-design; not for security hardening, use high-impact-security.
+description: Scale a working backend under load — FastAPI/Postgres connection pooling, queues and idempotency, Render autoscaling and its caps, k6 load tests on your own systems, observability, connection limits and rollback. Use when latency, throughput, connection exhaustion, or instance limits are the problem, and when payment/transaction state must survive browser or session death (reconciliation after session loss). Not for a double-charge bug in a working service, use high-impact-backend; Not for general API bugs or CRUD correctness, use high-impact-backend; not for choosing an architecture from scratch, use high-impact-system-design; not for security hardening, use high-impact-security.
 ---
 
 # High-Impact Backend Scaling

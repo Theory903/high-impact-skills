@@ -3,7 +3,7 @@ name: high-impact-agent-orchestration
 source: ../skills/high-impact-agent-orchestration/SKILL.md
 ---
 # high-impact-agent-orchestration (compact; full wins)
-PURPOSE: design/run multi-agent workflows: chaining, fan-out, routing, orchestrator-workers, evaluator-optimizer; worktree isolation, proof gates, cost routing. USE: too big|parallelisable|quality-critical for 1 pass.
+PURPOSE: design/run multi-agent workflows: chaining, fan-out, routing, orchestrator-workers, evaluator-optimizer; worktree isolation, proof gates, cost routing. USE: too big|parallelisable|quality-critical for 1 pass; agents prove work (failing-test-first|proof-before-merge).
 NOT-FOR: single straightforward task->direct; RAG quality->high-impact-rag-evals; agent/tool security vetting->high-impact-security.
 SHARED: ../shared/reasoning-protocol.md, output-formats.md; gates fast-cheap-routing.md.
 LIM: simplest pattern first; every agent justified (cost+latency+failure modes); loops bounded max-iter+no-progress-exit+cost-ceiling; budget tokens/time/retries per worker.

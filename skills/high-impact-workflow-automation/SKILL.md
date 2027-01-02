@@ -1,6 +1,6 @@
 ---
 name: high-impact-workflow-automation
-description: Design, import, and run workflow automations (n8n-style graphs, webhooks, schedules, API glue) with a deterministic-vs-judgement boundary, idempotency, scoped credentials, approval nodes, and observability. Use when connecting systems, importing a template, or automating a repeated process. Not for multi-agent decomposition, use high-impact-agent-orchestration; not for deep security vetting, use high-impact-security; not for one-offs, do them directly.
+description: Design, import, and run workflow automations (n8n-style graphs, webhooks, schedules, API glue) with a deterministic-vs-judgement boundary, idempotency, scoped credentials, approval nodes, and observability. Use when connecting systems, importing a template or community workflow library (strip keys, verify targets, never bulk-run unvetted), or automating a repeated process. Not for multi-agent decomposition, use high-impact-agent-orchestration; not for deep security vetting of a single tool, use high-impact-security; not for one-offs, do them directly.
 ---
 
 # High-Impact Workflow Automation

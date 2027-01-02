@@ -3,7 +3,7 @@ name: high-impact-design-taste
 source: ../skills/high-impact-design-taste/SKILL.md
 ---
 # high-impact-design-taste (compact; full wins)
-PURPOSE: distinctive restrained design choices; critique visual work vs competitors. USE naming/branding/landing/UI polish/screenshot review.
+PURPOSE: distinctive restrained design choices; critique visual work vs competitors. USE landing/UI polish/hierarchy/screenshot review incl looks-like-every-AI-template. NOT naming/hooks->high-impact-antialgorithm.
 NOT-FOR: accessibility audits, design-systems engineering, copying competitor look.
 SHARED: reasoning-protocol, output-formats, fast-cheap-routing gates (../shared/).
 LIM: 1 strong idea/surface; no contrast/target/readability regression for style.

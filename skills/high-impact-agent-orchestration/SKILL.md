@@ -1,6 +1,6 @@
 ---
 name: high-impact-agent-orchestration
-description: Design and run multi-agent workflows — prompt chaining, parallel fan-out, routing, orchestrator-workers and evaluator-optimizer loops, with worktree isolation, proof gates and cost routing. Use when a task is too big, parallelisable, or quality-critical for one agent pass. Not for a single straightforward task, do it directly; not for RAG quality measurement, use high-impact-rag-evals; not for security vetting of agents/tools, use high-impact-security.
+description: Design and run multi-agent workflows — prompt chaining, parallel fan-out, routing, orchestrator-workers and evaluator-optimizer loops, with worktree isolation, proof gates and cost routing. Use when a task is too big, parallelisable, or quality-critical for one agent pass, and when agents must prove their work (failing-test-first, proof-before-merge gates). Not for a single straightforward task, do it directly; not for RAG quality measurement, use high-impact-rag-evals; not for security vetting of agents/tools, use high-impact-security.
 ---
 
 # High-Impact Agent Orchestration

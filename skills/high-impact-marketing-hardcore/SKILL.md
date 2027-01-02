@@ -1,6 +1,6 @@
 ---
 name: high-impact-marketing-hardcore
-description: Hardcore growth economics beyond positioning and campaigns — offer and ICP precision, funnel maths, CAC/LTV/payback with honest attribution, creative testing discipline, channel saturation and marginal CAC, incrementality tests, ethical pricing psychology, and retention/expansion economics. Use when scaling spend, judging whether growth is real, or pricing and packaging an offer. Not for first customers and channel sequencing, use high-impact-distribution; not for harvesting search demand, use high-impact-seo; not for basic positioning, messaging, or campaign drafting, use high-impact-marketing.
+description: Hardcore growth economics beyond positioning and campaigns — offer and ICP precision, funnel maths, CAC/LTV/payback with honest attribution, creative testing discipline, channel saturation and marginal CAC, incrementality tests, ethical pricing psychology, and retention/expansion economics. Use when scaling spend, judging whether growth is real, applying the ad KILL rule, or pricing and packaging an offer. Not for campaign execution, publishing, or budget-approval gates, use high-impact-marketing; not for first customers and channel sequencing, use high-impact-distribution; not for harvesting search demand, use high-impact-seo; not for basic positioning, messaging, or campaign drafting, use high-impact-marketing.
 ---
 
 # High-Impact Marketing Hardcore

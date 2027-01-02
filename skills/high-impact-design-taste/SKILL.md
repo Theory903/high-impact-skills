@@ -1,6 +1,6 @@
 ---
 name: high-impact-design-taste
-description: Make distinctive, restrained design choices and critique visual work against competitors. Use when judging branding, landing pages, UI polish, or reviewing screenshots. Not for generating the non-average idea itself (high-impact-antialgorithm), accessibility audits, design systems engineering, or copying a competitor's look.
+description: Make distinctive, restrained design choices and critique visual work against competitors. Use when judging landing pages, UI polish, visual hierarchy/spacing, or reviewing screenshots — including a page that looks like every AI template. Not for naming, hooks, or generating the non-average idea itself (high-impact-antialgorithm), accessibility audits, design systems engineering, or copying a competitor's look.
 ---
 
 # High-Impact Design Taste
