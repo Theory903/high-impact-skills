@@ -126,6 +126,33 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-security | Client data, access, credentials |
 | high-impact-rag-evals | Retrieval quality inside the slice |
 
+## Worked example (hypothetical)
+
+Input: a clinic wants AI scheduling across all branches after an impressive demo. Decision: observe the real booking workflow first, then ship the smallest adopted slice — reminder drafting inside the existing system for one branch — with an adoption bar agreed before launch and the champion trained to teach session two. Bad: roll out everywhere on demo enthusiasm. Output shape: workflow and baseline, audit findings, slice and integration, adoption metrics, scope and price, handover plan, risks, next step.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official
+first: the client's own systems and records — baseline, usage, bypass rate —
+are the primary evidence; no external standard certifies adoption. NIST *AI
+Risk Management Framework (AI RMF 1.0)* (2023, nist.gov) —
+govern/map/measure/manage ownership when AI risk inside the client's
+organisation is in scope. Practitioner (vendor, capability and role claims
+only): Palantir's own Forward Deployed Engineering descriptions
+(palantir.com) — embedding with customers and signing up for outcomes.
+Books: Everett M. Rogers, *Diffusion of Innovations* (1962) — adopter
+categories and champion dynamics; John P. Kotter, *Leading Change* (1996) —
+coalition, short-term wins, anchoring change; Matthew Skelton & Manuel Pais,
+*Team Topologies* (2019) — ownership and cognitive load at handover; Teresa
+Torres, *Continuous Discovery Habits* (2021) — weekly contact with real
+users over demo feedback. Papers: Fred D. Davis, "Perceived Usefulness,
+Perceived Ease of Use, and User Acceptance of Information Technology" (*MIS
+Quarterly*, 1989) — usefulness and ease predict acceptance; Viswanath
+Venkatesh, Michael G. Morris, Gordon B. Davis & Fred D. Davis, "User
+Acceptance of Information Technology: Toward a Unified View" (*MIS
+Quarterly*, 2003) — social influence and facilitating conditions beyond
+usefulness alone.
+
 ## Output format
 
 Plan/report ([output-formats](../../shared/output-formats.md)): workflow + baseline,

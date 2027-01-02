@@ -111,6 +111,14 @@ Name the trade-off: saved now, possible cost later, trigger for the proper fix �
 | high-impact-user-memory | Reuse should follow the user's own style and past patterns |
 | high-impact-pattern-recognition | Deciding what actually repeats enough to componentise |
 
+## Worked example (hypothetical)
+
+Input: third admin page needs the same table, filters, and export as the previous two. Decision: climb the reuse ladder — extract the existing table into a component with a named contract, states, tests, and catalogue entry, instead of copy-pasting a third variant that triples every future fix. Bad: clone the page and promise to unify later. Output shape: repetition count, ladder rung chosen and why, component contract, MVP-to-production seams, deleted or automated work, false-economy check, next consumer.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official standard governs this meta-skill: primary evidence is the counted repetition in the actual codebase/workflow plus pack evals; external sources are foundations. Official/practitioner first: The Twelve-Factor App (12factor.net) — config/process/deploy seams that let an MVP grow without rewrite; Google SRE material (sre.google), *Site Reliability Engineering* (2016), ch. “Eliminating Toil” — which manual work is worth automating. Books: Andrew Hunt & David Thomas, *The Pragmatic Programmer* (1999) — DRY as one authoritative representation, reuse/extraction calls; John Ousterhout, *A Philosophy of Software Design* (2018) — deep vs shallow modules, interface complexity; Martin Fowler, *Refactoring* (2nd ed., 2018) — behaviour-preserving extraction. Papers: Frederick P. Brooks Jr., “No Silver Bullet” (1986) — essential vs accidental complexity, whether abstraction removes difficulty. Practitioner: Dan McKinley, “Choose Boring Technology” (2015) — novelty budget, boring-by-default stack choice.
+
 ## Output format
 
 ```text

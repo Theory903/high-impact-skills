@@ -95,6 +95,27 @@ Examples of the shape (numbers are illustrative, set real ones per plan):
 
 Work that cannot state customer, outcome and review point does not start; work that misses its stop rule does not drift.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official
+standard governs grilling a plan, and none is invented here: the primary
+sources are this pack's own evals (`evals/routing-evals.md`,
+`evals/live-eval-rubrics.md`) and the decision record the grilling produces.
+The external foundations below inform method; they never substitute for
+evidence about the actual customer. Books: Daniel Kahneman, *Thinking, Fast
+and Slow* (2011) — planning fallacy, inside versus outside view; Philip E.
+Tetlock & Dan Gardner, *Superforecasting* (2015) — base rates,
+decomposition, and updating instead of adjectives; Chip Heath & Dan Heath,
+*Decisive* (2013) — widen options, reality-test assumptions, tripwires (this
+skill's stop rules). Papers/articles: Gary Klein, "Performing a Project
+Premortem" (*Harvard Business Review*, 2007) — prospective hindsight to
+surface failure reasons before commitment; Bent Flyvbjerg, "From Nobel Prize
+to Project Management: Getting Risks Right" (*Project Management Journal*,
+2006) — reference-class forecasting for estimates. Practitioner: Jeff Bezos,
+Amazon 2015 letter to shareholders — one-way versus two-way doors,
+reversibility sets deliberation depth (a named practice, not measured
+evidence).
+
 ## Output
 
 End every grilling with a short record:

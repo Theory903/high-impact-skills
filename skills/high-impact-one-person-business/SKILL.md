@@ -107,6 +107,14 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-distribution | First customers |
 | high-impact-thinking-cfo | Pricing, margin, runway |
 
+## Worked example (hypothetical)
+
+Input: solo operator sells monthly analytics reports, priced by hours, always rushed. Decision: package the recurring file as the offer — fixed scope, speed tiers with illustrative prices labelled, finished sample as the pitch — so delivery compounds through templates instead of bespoke effort each month. Bad: discount hours to win more rush work. Output shape: offer and deliverable, scope, tiers, proof and consent status, risks, next action.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official standard or academic literature governs this operator model: primary sources are the operator’s own records — written scope/price/payment terms, delivered files, actual hours vs tier, consent records, paid pilots and signed commitments; books below are practitioner tier, not proof of demand or pricing. Books: Paul Jarvis, *Company of One* (2019) — staying small, “enough” profit target, systems over hourly dependence; April Dunford, *Obviously Awesome* (2019) — positioning from competitive alternatives, unique attributes, value and best-fit customers; Jonathan Stark, *Hourly Billing Is Nuts* (2016) — value/fixed and options pricing over hourly billing; Rob Walling, *Start Small, Stay Small* (2010) — niche selection and testing demand before building a self-funded product.
+
 ## Output format
 
 Plan/pitch/report format ([output-formats](../../shared/output-formats.md)): offer + deliverable,

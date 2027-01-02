@@ -30,3 +30,4 @@ CHK: [ ] invalidation write entity EXPECT all dependent derived gone|version-mis
      [ ] semantic paraphrase hit/near-miss miss/cross-tenant never; negative create-after-miss visible within budget
 SUP: high-impact-backend-scaling (pools/instances/load !=staleness); high-impact-rag-evals (retrieval wrong); high-impact-security (keys/shared leak principals); high-impact-system-design-hardcore (consistency undecided).
 OUT: Cacheable types/staleness budget/stale cost | Graph entity/relation/derived+edges | Invalidation reverse/version/TTL/lag target | Semantic threshold source/verification/exclusions | Stampede coalescing/SWR ceiling/jitter | Unsafe never+why | Metrics hit/stale-hit/lag/cost-saved | Verification invalidation/stale/race/stampede results.
+SRC: SKILL.md Source map (RFC 9111/RFC 5861/Redis docs/PostgreSQL docs > Kleppmann/Nygard > Nishtala/Bronson/Vattani-et-al/Fu-Feng); hierarchy shared/source-of-truth.md — verify live, cite in output.

@@ -47,6 +47,14 @@ Classify the claim before touching data: descriptive (what happened), predictive
 | high-impact-grilling | The decision premise itself needs interrogating first |
 | high-impact-backend-scaling | Instrumentation or event volume limits the data |
 
+## Worked example (hypothetical)
+
+Input: "Users who got the onboarding email activate more, so email causes activation; scale it." Decision: claim is causal but assignment was self-selected — motivated users opened mail; check balance and pre-trends, then run a randomised holdout sized from baseline variance before scaling, reporting the interval, not a point. Bad: compare openers with non-openers and quote the gap. Output shape: claim type, headline with interval, design and assumptions, data checks, sensitivity, rival explanation, decision.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: American Statistical Association, "Statement on Statistical Significance and P-Values" (Wasserstein & Lazar, 2016) — what a p-value does and does not license in a decision. Books: Ron Kohavi, Diane Tang & Ya Xu, *Trustworthy Online Controlled Experiments* (2020) — experiment design, guardrails, sample-ratio and trust checks at production scale; Joshua D. Angrist & Jörn-Steffen Pischke, *Mostly Harmless Econometrics* (2009) — identification assumptions for diff-in-diff, IV and regression discontinuity; Scott Cunningham, *Causal Inference: The Mixtape* (2021) — practitioner implementation of those quasi-experiments; Judea Pearl & Dana Mackenzie, *The Book of Why* (2018) — causal graphs, confounders, colliders and mediators. Papers: Ramesh Johari et al., "Peeking at A/B Tests: Why it matters, and what to do about it" (KDD, 2017) — why continuous monitoring breaks fixed-horizon p-values and what always-valid inference changes; E. H. Simpson, "The Interpretation of Interaction in Contingency Tables" (*Journal of the Royal Statistical Society*, 1951) — aggregate-versus-subgroup reversal behind Simpson's paradox checks.
+
 ## Output format
 
 ```text

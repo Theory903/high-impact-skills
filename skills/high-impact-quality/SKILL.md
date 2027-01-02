@@ -1,57 +1,86 @@
 ---
 name: high-impact-quality
-description: "Investigate CI failures, review diffs and verify releases. Use for test design, TDD, strict typing, observability, lint, dependency support, regression evidence and checking claims of completion. Not for building new features (use high-impact-coding)."
+description: Testing strategy, CI failure investigation, diff review, and release confidence for software changes — reproduce the failure, find the first wrong state, add the regression test that would have caught it, and report exact commands and results. Use when CI fails (including fails only on main), tests are flaky, a diff needs review, typing/lint gates block a merge, or a completion claim needs checking. Not for designing agent proof gates or delegation checks, use high-impact-agent-orchestration; not for evaluating live LLM/agent outputs with rubrics or blind judging, use high-impact-live-evals; not for building the feature itself, use high-impact-coding.
 ---
 
 # High-Impact Quality
 
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) · [output-formats](../../shared/output-formats.md) · [quality-floor](../../shared/quality-floor.md) · [anti-rework](../../shared/anti-rework.md) · approval gates: [fast-cheap-routing](../../shared/fast-cheap-routing.md). Neighbours: [agent-orchestration](../high-impact-agent-orchestration/SKILL.md) owns agent proof gates; [live-evals](../high-impact-live-evals/SKILL.md) owns LLM output rubrics.
+
 ## First decision
-Tie each check to the change it can detect. Start a review with actionable findings by impact and location. Start a fix with a reproducible failure. Keep a verification request read-only unless the user asks for repairs. See [Evidence for a release decision](references/decision-guide.md) for edge cases and worked examples.
 
-## Think it through
-Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
-
-1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
-2. **Evidence.** Look at the real diff, failing output, environment and behavior at risk before forming a view. Know which parts you saw and which you assume.
-3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
-4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
-5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
-
-**What the request may hide:** "Make CI green" means make the change safe. A flaky or failing test is evidence; learn what it says before touching it.
-
-**Shortest path here:** Reproduce it, find the first wrong state and fix that. Add the one test that would have caught it, at the lowest level that can.
-
-Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
-
-- **Junior, is it right?** The checks ran on the final code; the new test fails without the fix; results are reported exactly.
-- **Senior, will it hold?** Untested paths, mocks that hide the defect, timing, shared state, compatibility and rollback.
-- **Staff, is it the right thing?** Which failure would hurt most, and would we notice? Why did this reach review, and which tests cost more than they protect?
-
-## Bring in support
-This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
-
-| Support | Call it when |
-|---|---|
-| `high-impact-backend` | The root cause is in data, access or a worker |
-| `high-impact-frontend-performance` | Proof needs a real browser |
-| `high-impact-control-flow` | The code is too tangled to test |
-| `high-impact-system-design` | The failure appears only under load |
-
-Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+Tie each check to the change it can detect. A review starts with actionable findings ordered by impact and location; a fix starts with a reproducible failure; a verification request stays read-only unless repairs were asked for. "Make CI green" means make the change safe — a failing or flaky test is evidence, and what it says is learned before it is touched. State which mode applies (investigate, review, verify, repair) before running anything, because the mode decides what may be changed.
 
 ## Working rules
-Prove what changed, and preserve contracts. Formatting and lint are necessary hygiene where configured, never a substitute for semantic refactoring or testing. Consult high-impact-coding shared production-quality.md, python-standards.md and bpi-quality.md when available.
 
-## Quality protocol
+### Reproduce before repairing
 
-- Read existing runtime/lockfile/toolchain, project instructions, CI and baseline checks. Use supported stable compatible versions; verify official docs for version-sensitive decisions and avoid unsolicited upgrades.
-- Identify contracts for public interfaces, schemas, domain values, nullability, exceptions and external data; type precisely. Fix root type mismatches; do not add Any/cast/ignore/assert merely to suppress a check.
-- Test observable behavior and invariants, not private implementation details. Capture regressions, exercise negative and boundary inputs, access policy, transaction rollback, state/concurrency and idempotency as appropriate. Use real API/DB/worker integration where consequential; do not weaken expectations, substitute mocks just to pass or remove failing meaningful tests.
-- Apply existing formatter/linter/type checker; fix introduced issues and real scope-appropriate existing violations. Don't claim lint-clean after ignoring rules; report configured rules, any explicit exclusions, pre-existing failures and rationale. Never create blanket ignores or lower thresholds to claim success.
-- Use concise meaningful domain naming; eliminate obvious/redundant comments while documenting real invariants, why, units, concurrency and external contracts. Maintain established structured logging at operational boundaries, safe correlation context, appropriate severity and no secrets; avoid noisy debug traces.
-- Inspect semantic diff, dependency and resource behavior; separate meaningful logic changes from mechanical formatting, remove justified dead code and ensure obsolete callers/tests are updated.
-- Run applicable checks against exact final working tree after last edit: formatting check, configured lint, strict typing, unit/integration/build/end-to-end suites as available. For unavailable infrastructure report command, blocker and remaining verification, never infer a passing result. Preserve user changes; do not publish or deploy without authorization.
+- Read the real diff, failing output, environment, and behaviour at risk before forming a view; separate what was seen from what is assumed.
+- Reproduce the failure on demand, or narrow it to the smallest command, input, or commit that still fails. "Fails only on main" is a clue, not a mystery: diff main against the last green commit, check merge-order effects, shared state, test ordering, time, and environment drift before blaming the newest code.
+- Find the first wrong state, not the loudest symptom. Fix that; symptom patches that green the pipeline while the defect survives are rework with interest.
 
-## Final verification report
+### Test design
 
-Record actual commands/results/counts, scope, baseline vs final failures, test skips, explicit rule exceptions, whether integration used real dependencies, verified behavior and unresolved risks. If only a subset ran, label it subset. Earlier test results do not establish the latest source state. No fixed target line count or code coverage percentage unless the project requires it; test the actual risk. Never claim repository-wide perfection just because automated checks pass.
+- Test observable behaviour and invariants, not private implementation details. Cover the regression, negative and boundary inputs, access policy, transaction rollback, concurrency, and idempotency where the change touches them.
+- Add the one test that would have caught the defect, at the lowest level that can: unit before integration, integration before end-to-end. It must fail without the fix and pass with it — verify both directions.
+- Use real API, database, or worker integration where the risk is consequential. Mocks that hide the defect, weakened expectations, and deleted meaningful tests are failures disguised as passes.
+- No fixed coverage target unless the project requires one; test the actual risk. A suite that costs more than it protects is itself a finding.
+
+### Typing, lint, and contracts
+
+- Identify contracts first: public interfaces, schemas, domain values, nullability, exceptions, external data. Type precisely at those boundaries.
+- Fix root type mismatches. Adding `Any`, casts, ignore comments, or assertions merely to suppress a check moves the defect to runtime.
+- Apply the project's configured formatter, linter, and type checker; fix introduced issues and real in-scope violations. Never create blanket ignores or lower thresholds to claim success, and never claim lint-clean after ignoring rules — report configured rules, explicit exclusions, and pre-existing failures with rationale.
+- Formatting and lint are hygiene, never a substitute for semantic refactoring or testing. Separate mechanical formatting from logic changes in the diff so review stays possible.
+
+### Review discipline
+
+- Inspect the semantic diff: dependency and resource behaviour, dead code, obsolete callers and tests, structured logging at operational boundaries with safe correlation context and no secrets.
+- Three passes, scaled to risk: is it right (checks ran on final code, results exact)? Will it hold (untested paths, timing, shared state, compatibility, rollback)? Is it the right thing (which failure hurts most, would we notice, why did this reach review)?
+- Raise only what changes the result. Do not widen scope unilaterally; note out-of-scope findings separately instead of fixing or burying them.
+
+### Failure modes
+
+- **Green by weakening:** expectations loosened, tests skipped or deleted, thresholds lowered, retries added to mask flakiness. Detect by diffing the test changes as hard as the code changes.
+- **Stale proof:** results from before the last edit presented as current. Any edit after the run invalidates the run.
+- **Subset as whole:** one passing file reported as a passing suite; unavailable infrastructure reported as passing. Label subsets, name blockers, never infer a result.
+- **Flake dismissal:** intermittent failure rerun until green with no owner. A flake is a defect in code, test, or environment; quarantine only with a named owner and expiry (starting point: two weeks), never silently.
+- **Coverage theatre:** percentage chased while the risky path stays untested.
+
+## Worked example
+
+Input: "CI fails on main since yesterday; branches are green." Decision: investigate mode, read-only first. Bisect main to the first red commit; the merge combined two branches that each passed alone — one renamed a field, the other added a reader of the old name. Reproduce with the single failing integration test, fix the reader, add a contract test at the schema boundary that fails on the pre-fix code. Bad output: "reran CI, it's green now, probably flaky." Good output: first red commit, root cause in one sentence, the new test shown failing without and passing with the fix, exact final commands with counts, and the merge-order gap named as a process finding.
+
+## Gates
+
+- Approval before: publishing, deploying, merging, deleting or quarantining tests, lowering any quality threshold, or adding blanket lint/type ignores.
+- No completion claim without checks run against the exact final working tree after the last edit.
+- Preserve the user's uncommitted changes; never overwrite them to get a clean run.
+
+## Verification
+
+- Report actual commands, results, and counts; baseline versus final failures; skips; explicit rule exceptions; whether integration used real dependencies; verified behaviour; unresolved risks.
+- Confirm the new regression test fails without the fix. Confirm no expectation was weakened to pass.
+- If infrastructure is unavailable, report the command, the blocker, and the remaining verification. Earlier results do not establish the latest source state, and passing checks never justify claiming repository-wide perfection.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| high-impact-backend-scaling | The failure appears only under load, pooling, or queue pressure |
+| high-impact-system-design-hardcore | The defect is structural — consistency, partitioning, failover |
+| high-impact-security | The finding touches auth, secrets, or access policy |
+| high-impact-live-evals | The thing being judged is LLM/agent output quality, not code correctness |
+| high-impact-agent-orchestration | The check itself is an agent proof gate or checker contract |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md). Official: ISO/IEC/IEEE 29119 software-testing series (current parts 2021–2024) — for test-process/technique vocabulary when a contract or policy names a standard; never cargo-cult its documentation. Books: Glenford J. Myers, *The Art of Software Testing* (1979) — boundary/equivalence test design; Kent Beck, *Test-Driven Development: By Example* (2002) — failing regression test before the fix; Michael C. Feathers, *Working Effectively with Legacy Code* (2004) — seams/characterisation tests for untested code. Paper: Luo, Hariri, Eloussi & Marinov, "An Empirical Analysis of Flaky Tests," FSE 2014 — classify async-wait/concurrency/order-dependency before rerunning or quarantining.
+
+## Top 1% vs average
+
+Average reruns red CI until green, chases coverage %, mocks away the defect, and reports "tests pass." Top 1% reproduces the smallest failure, finds the first wrong state, proves fail-before/pass-after on the exact final tree, treats every flake as evidence with a named cause, and reports exact commands, counts, skips and residual risk.
+
+## Output format
+
+Mode and scope first, then findings by impact with locations, or root cause with reproduction. Then: fix and regression test (fail-before/pass-after), exact commands with results and counts, baseline versus final, exceptions and skips, unresolved risks, next action and owner.

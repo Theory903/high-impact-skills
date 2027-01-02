@@ -123,6 +123,10 @@ Option bought/destroyed? Architecture = expensive-to-reverse decisions; the rest
 | high-impact-roles | Team ownership and handoffs need assigning |
 | high-impact-business-strategy | Technology bets need portfolio-level framing |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: DORA research and metrics (dora.dev) — current delivery-metric definitions, verified live because they change; Google SRE resources (sre.google) — SLO, error-budget and toil practice; NIST Cybersecurity Framework 2.0 (2024) — security governance posture, not architecture proof. Books: Betsy Beyer, Chris Jones, Jennifer Petoff & Niall Richard Murphy (eds.), *Site Reliability Engineering* (2016) — spend error budget on velocity, freeze when exhausted; Nicole Forsgren, Jez Humble & Gene Kim, *Accelerate* (2018) — research behind the DORA metrics and the capabilities that move them; Matthew Skelton & Manuel Pais, *Team Topologies* (2019) — team boundaries, platform-as-product, cognitive load. Papers: Melvin E. Conway, "How Do Committees Invent?" (*Datamation*, 1968) — system structure mirrors communication structure, so org design is architecture; Ward Cunningham, "The WyCash Portfolio Management System" (OOPSLA experience report, 1992) — original technical-debt metaphor: borrowing against understanding, interest if unpaid.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

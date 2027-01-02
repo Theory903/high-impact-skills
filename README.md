@@ -64,8 +64,8 @@ The pack is built around a few operating rules:
 ## Skill map
 
 Canonical list (purpose, lead/support tendency, chain membership):
-[INDEX.md](INDEX.md) — **78 skills = 1 router + 77 specialists**; 56 folders
-in this v2 pack, 22 indexed from the wider pack (`†` in INDEX). All names
+[INDEX.md](INDEX.md) — **82 skills = 1 router + 81 specialists**, all 82
+with folders in this pack plus compact mirrors. All names
 prefixed `high-impact-` except the router. Grouped summary:
 
 | Group (count) | Covers | Start here when |

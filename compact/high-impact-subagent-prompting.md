@@ -29,3 +29,4 @@ EXAMPLES: Good="compare 3 named vendors, delivered total item X; URLs exact; rea
 SUP: agent-orchestration=designing agent system; ai-coding=LLM product features; agent-skill-vetting=untrusted skill/plugin/repo; research/fact-checking=source verification; human approval=irreversible/external pending.
 CHK: pre-launch stranger-executable no questions? non-goals/evidence/schema/stop/budget present? Post-return proof supports claims, risks stated, fence untouched?
 OUT: brief 10-part + tier (1-line justification) + handoff schema + checker brief IF graded.
+SRC: SKILL.md Source map (pack evals for the brief contract; Anthropic 2024/OpenAI 2025 vendor guides > Huyen > Zheng et al./Yao et al.); hierarchy shared/source-of-truth.md — verify live, cite in output.

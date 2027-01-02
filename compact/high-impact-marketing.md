@@ -1,0 +1,24 @@
+---
+name: high-impact-marketing
+source: ../skills/high-impact-marketing/SKILL.md
+---
+# high-impact-marketing (compact; full wins)
+PURPOSE: campaigns, messaging, funnel-entry diagnosis: who care, why now, offer/message/channel, where buyers stop (signup conversion dropping). Campaign headline/copy LEADS here, writing supports. Publish/spend gates.
+NOT-FOR: funnel maths/CAC-LTV-payback/incrementality/ad KILL at scale (marketing-hardcore); ICP/motion/pricing-packaging (gtm); first-customer channel sequencing (distribution); search harvesting (seo).
+SHARED: reasoning-protocol, output-formats, anti-rework, fast-cheap-routing gates (../shared/).
+PF: [ ] buyer, decision, channel, intended behaviour. "More leads" may = positioning|price|product|follow-up => step buyers stop FIRST, fix leakiest step best customer, 1 message/1 channel/clear stop. Attribution != incremental effect from start.
+FRAME: model, product, buyer/user, ICP from gtm (none => gap stated), region, channel, baseline funnel, goal, budget, time, sales capacity, legal/privacy, evidence; inspect funnel/customer words/spend/margin first, assumptions explicit.
+RESEARCH: interviews, funnel behaviour, search intent, competitive positioning, pricing, segmentation triangulated source/date/market/denominator/limits. Never invent competitor claims/search volumes/testimonials/TAM; lawful data, opt-outs/terms respected.
+MESSAGE: segment->target->value prop, differentiation vs real alternative incl. no-purchase, proof, voice; some buyers self-select out, any-competitor copy fails. Headline/copy led here audience/offer/claim/proof/CTA, writing craft support. Claims true/evidenced; no false urgency/fabricated endorsements/discriminatory targeting/hidden fees. Validate small real-buyer test pre-scale, stop/scale thresholds upfront (starting points, hardcore tunes at scale).
+DIAGNOSE ENTRY: drop e.g. signup conversion => segment source/device/cohort/step, instrumentation+recent changes (page/price/form/tracking) before demand theory, like-for-like periods, mix shift != conversion problem. One funnel fixed definitions visitor->signup->activated->paying denominators stated; fix exact step, traffic into leak = rented waste. Lead quality+sales capacity count, unqualified flood = negative value.
+PLAN: hypothesis, audience, offer, creative, landing, budget, tracking, owner, schedule, stop/scale; 1 variable/test, read real objection. Channel = buyer attention + margin bearable; sequencing distribution, ICP/motion/pricing gtm, execute inside + flag missing.
+EXECUTE !WARN publish/spend gates PERMANENT: never publish/send/spend w/o explicit human approval exact asset+audience+budget cap+stop condition; never auto-spend, platform optimise beyond cap, or scale test w/o fresh approval. Drafts/plans always; live money/public claims gated every time. Verify instrument/attribution window/lineage/quality/lift-vs-correlation/retention, holdouts feasible; mockup/platform attribution != conversion/ROI/completion; decision/evidence/risks/next documented.
+FAIL: traffic before leak diagnosis; attribution as incrementality, flattering platform believed; message validated colleagues/followers != buyers, claims > proof; scaled w/o fresh approval/stop = gate failure prevented here.
+EX: "signup 4%->2.5%, run ads?" -> segmented mobile share up + new form field step-2 friction, desktop flat => fix field/mobile, recovery >=3.5% blended 2wk (starting point), ads NOT until fixed, gate stated. BAD refill funnel report platform conversions.
+GATES !WARN G/APPR every publish/send/spend exact asset/audience/cap/duration/stop; no auto-spend/auto-scale ever. No claim/testimonial/logo/number w/o evidence + named-customer permission. No campaign w/o baseline+tracking+stop/scale.
+CHK: [ ] audience/offer/message/action/tracking clear, claims evidence-checked; incremental != attribution, quality/payback/saturation/capacity reviewed
+     [ ] post-test vs hypothesis/thresholds, spend vs cap, stop|iterate|scale-with-approval recorded
+SUP: marketing-hardcore (maths/CAC/incrementality/KILL); gtm (ICP/motion/pricing); distribution (channel order); writing (copy craft, this leads); seo (search-led); antialgorithm (interchangeable hook).
+OUT: buyer/decision/channel/behaviour -> diagnosis|hypothesis, baseline+segmented funnel, message/offer/proof, test+stop/scale, cap+gates pending, risks, owner, next; claims evidenced|assumed.
+SRC: live funnel/cohort > research > benchmarks, label category transfer; Binet&Field Long and Short of It IPA 2013 (brand vs activation); Sharp How Brands Grow 2010 (penetration/availability); Cialdini Influence 1984 (persuasion, honesty-gated); Keller J Marketing 1993 (brand equity); Bass Mgmt Science 1969 (diffusion, 1st purchase). Cite+verify live.
+TOP1: reach light buyers, long/short own horizons, one association+distinctive assets repeated, diagnose stop-point before traffic vs average niche+clicks+features.

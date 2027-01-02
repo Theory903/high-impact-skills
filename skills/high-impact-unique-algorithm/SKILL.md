@@ -121,6 +121,10 @@ tools; actor and sequence differ. Test: days-to-pay on ten real invoices vs the 
 - Quality floor checked against the default on the same task.
 - Standard-where-it-matters areas listed and left standard.
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official standard governs uniqueness — primary evidence is the competitor's actual product, docs, pricing and default output observed live (the competitor map), plus your own test of the chosen mechanism against that default. Books: W. Chan Kim & Renée Mauborgne, *Blue Ocean Strategy* (2005) — eliminate/reduce/raise/create toward uncontested space (a framework, not proof it worked); Richard Rumelt, *Good Strategy Bad Strategy* (2011) — diagnosis before guiding policy, the anti-fluff check on any divergence claim; Clayton M. Christensen, *The Innovator's Dilemma* (1997) — why incumbents rationally ignore a mechanism serving the low end or non-consumers. Papers: Jay B. Barney, "Firm Resources and Sustained Competitive Advantage" (*Journal of Management*, 1991) — defensibility test: valuable, rare, imperfectly imitable, non-substitutable; David J. Teece, Gary Pisano & Amy Shuen, "Dynamic Capabilities and Strategic Management" (*Strategic Management Journal*, 1997) — advantage must be reconfigurable as rivals copy the mechanism.
+
 ## Output format
 
 ```text

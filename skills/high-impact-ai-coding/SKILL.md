@@ -49,6 +49,14 @@ Decide whether an LLM is the right tool at all, and what failure costs. Determin
 | high-impact-security | Tool scope, injection surface, or data exposure needs review |
 | high-impact-backend-scaling | Request volume, queues, or throughput become the bottleneck |
 
+## Worked example (hypothetical)
+
+Input: add an LLM drafter for support replies inside an existing helpdesk. Decision: deterministic code owns retrieval, permissions, and sending; the model only drafts into a typed schema, tools are read-only, every draft needs human approval, and a fixed eval set with refusal and injection cases gates prompt changes. Bad: a mega-prompt with send access and vibes-based testing. Output shape: contract, tools and scopes, context budget, cost/latency ceilings, eval results, fallbacks, tracing, not-run list.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: OpenAI documentation (developers.openai.com) — structured outputs/function-calling guarantees and their schema subset; Anthropic documentation (platform.claude.com) — tool use and strict schema behaviour for the model actually deployed; OWASP Top 10 for LLM Applications (genai.owasp.org) — prompt injection, excessive agency and output-handling risks to design guardrails against. Books: Chip Huyen, *AI Engineering* (2025) — evaluation, context, cost/latency and architecture decisions for LLM features; Chip Huyen, *Designing Machine Learning Systems* (2022) — production monitoring, drift and failure discipline around the model. Papers: Kai Greshake et al., "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection" (2023) — why retrieved/tool content is untrusted data, not instructions; Nelson F. Liu et al., "Lost in the Middle: How Language Models Use Long Contexts" (2023) — context ordering and budget decisions; Lianmin Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (NeurIPS, 2023) — judge biases to control when evals use a model grader.
+
 ## Output format
 
 ```text

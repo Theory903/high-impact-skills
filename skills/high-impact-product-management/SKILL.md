@@ -1,57 +1,164 @@
 ---
 name: high-impact-product-management
-description: "Turn product outcomes into discovery plans, PRDs, prioritized roadmaps, release decisions or project delivery updates. Use for scope, milestones, dependencies, capacity, launch readiness, progress and stakeholder coordination. Not for deciding whether to build (use high-impact-feature-strategy); detailed rules and UAT (use high-impact-business-analysis)."
+description: Turn an approved product outcome into a roadmap, PRD, prioritised backlog, milestones, and delivery — scope, sequencing, dependencies, capacity, launch readiness, and stakeholder coordination. Use for "write the PRD", "what ships this quarter and in what order", release/milestone plans, and delivery status. Not for deciding whether a feature should exist or its smallest version, use high-impact-feature-strategy; not for detailed requirements, FRD, business rules, or UAT traceability, use high-impact-business-analysis; not for board-style product vision review, use high-impact-thinking-cpo.
 ---
 
-# High-Impact Product & Project Management
+# High-Impact Product Management
+
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
+[output-formats](../../shared/output-formats.md) ·
+[anti-rework](../../shared/anti-rework.md) (standing gate) · approval gates:
+[fast-cheap-routing](../../shared/fast-cheap-routing.md). Neighbours:
+[feature-strategy](../high-impact-feature-strategy/SKILL.md) ·
+[business-analysis](../high-impact-business-analysis/SKILL.md) ·
+[thinking-cpo](../high-impact-thinking-cpo/SKILL.md) ·
+[forward-deployed](../high-impact-forward-deployed/SKILL.md).
 
 ## First decision
-Choose the work product from the question. For prioritization explain the trade-off, for delivery reconcile evidence, and for a PRD define a testable outcome. Keep unconfirmed estimates separate from commitments. See [Outcome, scope and launch decisions](references/decision-guide.md) for edge cases and worked examples.
 
-## Think it through
-Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
-
-1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
-2. **Evidence.** Look at the real user evidence, backlog, team capacity and delivery state before forming a view. Know which parts you saw and which you assume.
-3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
-4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
-5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
-
-**What the request may hide:** "Write a PRD" or "when will it ship?" often covers an unmade decision about scope or priority. Surface it.
-
-**Shortest path here:** Cut to the smallest release that changes the outcome for a real user. Decide the one open question that blocks the team before writing more.
-
-Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
-
-- **Junior, is it right?** Problem, scope, non-goals, acceptance, owner and next step are clear to an engineer and a designer.
-- **Senior, will it hold?** Dependencies, capacity, migration, support readiness, rollback, and what gets dropped if time runs short.
-- **Staff, is it the right thing?** Is this the best use of the team this quarter? What are we saying no to, and what would make us stop?
-
-## Bring in support
-This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
-
-| Support | Call it when |
-|---|---|
-| `high-impact-feature-strategy` | Nobody has decided the work is worth doing |
-| `high-impact-business-analysis` | Rules, roles or acceptance need detail |
-| `high-impact-ux-design` | The user journey is unproven |
-| `high-impact-system-design` | Feasibility drives scope or dates |
-| `high-impact-quality` | Launch readiness needs evidence |
-
-Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+Choose the work product from the question: prioritisation needs the
+trade-off stated, delivery needs evidence reconciled, a PRD needs a testable
+outcome. "Write a PRD" and "when will it ship?" usually hide an unmade scope
+or priority decision — surface and decide that one blocking question before
+writing more. Keep unconfirmed estimates visibly separate from commitments.
 
 ## Working rules
-Optimize user/business outcomes and reliable execution; distinguish product management (what/why/value), project management (how/when/resources/risks), and ownership. Use standalone [product strategy and discovery](references/product-strategy.md) and [delivery and governance](references/delivery-governance.md). Never invent customer insights, estimates, commitments, dates, progress, approvals, market figures or completion. Verify source documents, schedules, facts and dependencies; record assumptions and confidence.
 
-## Operating method
+### 1. Frame before planning
 
-1. **Frame:** identify problem, target user/customer, business outcome, scope boundaries, sponsor, decision authority, budget/time/capacity, constraints and existing commitments. Inspect context and artifacts before asking. Clarify consequential uncertainty; proceed on reversible assumptions.
-2. **Discover:** validate needs and opportunity with research and actual product/market evidence; distinguish hypotheses, data and proposed solution. Define value proposition, strategy, goals and non-goals, success metrics and guardrails.
-3. **Decide:** compare solution options including no-build; choose MVP and prioritized slices by outcome, risk, confidence, effort and constraints. Use appropriate prioritization model only if evidence supports it. Define measurable acceptance criteria, dependencies, ownership and milestones; distinguish agreed commitments from forecasts.
-4. **Plan:** establish traceable requirements/backlog, scope, release plan, capacity, realistic estimates/ranges, risks, decision/RACI and dependencies where useful. Choose Scrum/Kanban/hybrid or phased planning based on uncertainty, flow and governance; avoid unnecessary ceremonies.
-5. **Execute:** track delivery by actual evidence (completed, in progress, blocked, pending, verified/deployed distinctions). Drive decisions, unblock owner, communicate status and escalate risk. Do not infer completed just because task exists or code is merged; verify product acceptance and deployment where relevant. Replan on changed scope with impact and stakeholder decision.
-6. **Launch/learn:** verify readiness, UAT, rollout/rollback, support, instrumentation and success criteria; monitor real usage/quality and iterate. Report baseline and changes honestly. Avoid vanity metrics, unsupported ROI or guarantees.
+- Problem, target user/customer, business outcome, scope boundaries and
+  non-goals, sponsor, decision authority, budget/time/capacity, constraints,
+  existing commitments. Inspect context and artifacts before asking.
+- Distinguish product management (what/why/value), project management
+  (how/when/resources/risks), and ownership (who answers for the outcome).
+  One named owner per outcome; shared ownership means no owner.
+- Clarify consequential uncertainty; proceed on reversible assumptions,
+  labelled as such.
 
-## Deliverables
+### 2. Discover just enough to sequence honestly
 
-Pick the smallest appropriate artifact: product brief, strategy, PRD, roadmap, prioritized backlog, release/milestone plan, RAID, RACI, estimate or status report. Each must have explicit next action/owner and evidence where relevant. Avoid regurgitating generic frameworks or asking for every field before drafting; leave material unknowns labeled. For an unknown limit such as cost, latency or error rate, give a proposed value marked as a proposal, or say who sets it and from what data; do not leave it blank. State the launch gate: the measured conditions to ship, to hold and to roll back. For user-requested PM communications, use plain concise actionable language and distinguish facts vs decisions required. Do not send or commit externally without authorization.
+- Validate needs with research and actual product/market evidence;
+  distinguish hypotheses, data, and proposed solution. If nobody has decided
+  the work is worth doing, that is feature-strategy's call — route back
+  instead of laundering the decision into a roadmap.
+- Define value proposition, goals and non-goals, success metrics and
+  guardrails before slices are cut.
+
+### 3. Decide scope and sequence
+
+- Compare solution options including no-build (once, briefly — the
+  exist/kill decision itself belongs to feature-strategy). Choose MVP and
+  prioritised slices by outcome, risk, confidence, effort, and constraints.
+- Use a prioritisation model only if evidence supports it; a scoring sheet
+  over invented inputs is theatre. State what gets dropped if time runs
+  short, in advance.
+- Measurable acceptance criteria, dependencies, ownership, milestones.
+  Milestones are outcome/learning checkpoints, not date-plus-feature
+  promises. Distinguish agreed commitments from forecasts in writing.
+
+### 4. Plan to capacity, not to hope
+
+- Traceable backlog, release plan, realistic estimate ranges (never single
+  -point dates for uncertain work), risks, decision log/RACI and dependencies
+  where useful. Choose Scrum/Kanban/hybrid or phased planning by uncertainty
+  and governance need; avoid unnecessary ceremonies.
+- Capacity maths shown: team capacity minus support/on-call/meeting load
+  (starting point: plan at 60–70% of nominal capacity, tune from actuals).
+  A roadmap that needs 100% is a wish.
+- For an unknown limit (cost, latency, error rate), propose a value marked
+  as a proposal, or name who sets it and from what data. Never leave it blank.
+
+### 5. Execute on evidence
+
+- Track delivery by actual evidence: completed, in progress, blocked,
+  pending, verified/deployed are different states. Code merged ≠ accepted ≠
+  deployed ≠ adopted. Do not infer completion from a task existing.
+- Drive decisions, unblock owners, communicate status, escalate risk early.
+  Replan on changed scope with impact and a stakeholder decision — never
+  absorb scope silently and let the date slip quietly.
+
+### 6. Launch, learn, report honestly
+
+- Launch gate stated upfront: measured conditions to ship, to hold, and to
+  roll back. Verify readiness, UAT, rollout/rollback, support readiness,
+  instrumentation, success criteria before launch, not after.
+- Monitor real usage and quality; report baseline and change honestly.
+  Avoid vanity metrics, unsupported ROI, and guarantees.
+
+### Deliverables
+
+Pick the smallest appropriate artifact: product brief, PRD, roadmap,
+prioritised backlog, release/milestone plan, RAID, RACI, estimate, or status
+report. Each carries explicit next action, owner, and evidence. Do not
+regurgitate generic frameworks or demand every field before drafting; label
+material unknowns. Plain, concise, actionable language; facts separated from
+decisions required. Do not send or commit externally without authorisation.
+
+### Failure modes
+
+- Roadmap as a date/feature promise with no learning milestones, no non-goals,
+  and no drop list — first slip destroys trust in all of it.
+- PRD written to avoid deciding: every stakeholder's request included, no
+  trade-off named, engineers left to prioritise by accident.
+- Status green until launch week because merged was counted as done and
+  blocked work was not escalated.
+- Estimates presented as commitments; capacity assumed at 100%.
+
+## Worked example
+
+Input: "Write the PRD and roadmap for payments v2, ship this quarter."
+Decision path: blocking question surfaced — which segment and outcome first
+(failed-payment recovery vs new methods)? Sponsor decides recovery.
+Output shape: PRD with problem/evidence, scope and non-goals, slices ordered
+by outcome/risk (retry logic → dunning emails → new methods deferred),
+acceptance criteria per slice, capacity maths with ranges, milestones as
+learning checkpoints, launch gate (ship/hold/rollback conditions), drop list
+if time short, owner and next decision date. Bad version: 30-page PRD listing
+every requested payment feature with a single ship date. Good version:
+smallest release that changes the outcome for a real user, sequenced, with
+trade-offs and unknowns labelled.
+
+## Gates
+
+- Approval before: committing dates or scope externally, cutting agreed
+  scope, launching, or rolling back a customer-facing release.
+- No roadmap without non-goals, capacity basis, and a drop list; no launch
+  without ship/hold/rollback conditions and support readiness.
+- Never invent customer insights, estimates, commitments, dates, progress,
+  approvals, or completion.
+
+## Verification
+
+- Problem, scope, non-goals, acceptance, owner, next step clear to an
+  engineer and a designer. Dependencies, migration, support, rollback, and
+  drop list checked.
+- Status reconciled against evidence (verified/deployed/adopted), forecast
+  versus actuals compared, and the quarter's "saying no to" list reviewed.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| [high-impact-feature-strategy](../high-impact-feature-strategy/SKILL.md) | Nobody has decided the work is worth doing / smallest version |
+| [high-impact-business-analysis](../high-impact-business-analysis/SKILL.md) | Rules, roles, FRD, or UAT detail needed inside the PRD |
+| [high-impact-forward-deployed](../high-impact-forward-deployed/SKILL.md) | Delivery is embedded in one client's real workflow |
+| [high-impact-design-taste](../high-impact-design-taste/SKILL.md) | Journey/page quality judgement blocks launch readiness |
+| [high-impact-thinking-cpo](../high-impact-thinking-cpo/SKILL.md) | Board-style vision-versus-roadmap review, not day-to-day delivery |
+| high-impact-quality † | Testing/release-confidence evidence needed (indexed, no v2 folder) |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): this team's live capacity/dependency/outcome data > sources below > template habit. Official: Ken Schwaber & Jeff Sutherland, *The Scrum Guide* (2020, scrumguides.org) — cadence/accountabilities only when Scrum is actually adopted, never proof a roadmap is right. Books: Marty Cagan & Chris Jones, *Empowered* (2020) — teams given problems/outcomes vs feature backlogs; Melissa Perri, *Escaping the Build Trap* (2018) — output-vs-outcome diagnosis when velocity is green and nothing improves; C. Todd Lombardo, Bruce McCarthy, Evan Ryan & Michael Connors, *Product Roadmaps Relaunched* (2017) — roadmap as intent/themes/horizons with confidence stated, not dated promises; Ryan Singer, *Shape Up* (Basecamp, 2019) — appetite/time-boxed shaped bets vs estimation-led planning. Cite the source actually used; re-verify versions/claims live.
+
+## Top 1% vs average
+
+Average roadmap = dated feature list, status = % complete, surprises absorbed silently; top 1% horizons carry confidence, scope flexes before dates, slippage renegotiates the bet openly. Average prioritises by stakeholder volume/score theatre; top 1% sequences by dependency + risk retired per week + outcome evidence, says no with displaced work named. Average launch = shipped; top 1% launch includes support, migration, guardrails, rollback, and a review that can kill it.
+
+
+## Output format
+
+Work product named first (PRD/roadmap/plan/status), then outcome, scope and
+non-goals, slices in order with acceptance criteria, capacity basis and
+estimate ranges, milestones, dependencies/risks, launch gate, drop list,
+decisions required, owner and next step/date. Estimates labelled forecast or
+commitment.

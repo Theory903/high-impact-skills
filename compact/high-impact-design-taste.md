@@ -21,4 +21,6 @@ CHK: [ ] before/after screenshots identical sizes every claimed fix
      [ ] intentionally-plain listed, restraint !=unfinished
 SUP: high-impact-antialgorithm (idea generic); high-impact-frontend-ui (implement critique).
 OUT: audit/decision lead ranked design job+verdict -> findings impact-ordered+screenshot refs, discarded average+project-specific replacement, not-checked.
+EX: gradient hero+3 identical cards+"AI-powered platform" -> job=trust for named buyer: cut decoration, specific-outcome headline, 1 real screenshot, 1 accent, before/after same size; BAD animation+badges. OUT verdict|findings-by-impact|discarded/replacement|not-checked.
 REEL-REFINED: **One taste skill, not seven.** Stack: one taste/redline skill + DESIGN.md (project taste file) + one component system + one motion library + screenshot-and-critique loop. Extra taste repos create aesthetic conflict and perf/a11y cost. | Justified-different beats different: replacement ideas cite a project-specific detail (see antialgorithm).
+SRC: SKILL.md Source map (W3C WCAG 2.2/NN-g heuristics > Norman/Krug/Müller-Brockmann/Lupton > Lindgaard/Tractinsky); hierarchy shared/source-of-truth.md — verify live, cite in output.

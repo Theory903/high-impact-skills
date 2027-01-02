@@ -48,6 +48,32 @@ Read the constraints before choosing anything: input size and shape, time and me
 | high-impact-codebase-refactor | Restructuring code without changing behaviour |
 | high-impact-security | Adversarial input is an attack surface, not just a test case |
 
+## Worked example (hypothetical)
+
+Input: deduplication over two million events is the hot path and timing out. Decision: profile before optimising; the hotspot is repeated hashing of large payloads, so hash once, keep a brute-force oracle in tests, and prove equivalence with property tests over duplicates, empties, and adversarial ordering. Bad: micro-tune loops by guesswork. Output shape: constraints and target complexity, approach with invariants, correctness coverage, profiled before/after, memory behaviour, not-run regimes, risks.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official
+first: the target language/runtime specification and documentation for the
+version in use — memory model, overflow behaviour, concurrency primitives,
+profiler and race-detector semantics; IEEE 754-2019, *IEEE Standard for
+Floating-Point Arithmetic* — formats and rounding when numerics are
+load-bearing. Books: Thomas H. Cormen, Charles E. Leiserson, Ronald L.
+Rivest & Clifford Stein, *Introduction to Algorithms* (2022) — complexity
+and data-structure choice; Jon Bentley, *Programming Pearls* (1986) —
+problem framing, constants, and measured tuning; Maurice Herlihy & Nir
+Shavit, *The Art of Multiprocessor Programming* (2012) — shared-state
+correctness and progress conditions. Papers: Koen Claessen & John Hughes,
+"QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs"
+(ICFP, 2000) — property-based testing; David Goldberg, "What Every Computer
+Scientist Should Know About Floating-Point Arithmetic" (*ACM Computing
+Surveys*, 1991) — floating-point error and tolerances; C. A. R. Hoare,
+"Communicating Sequential Processes" (*Communications of the ACM*, 1978) —
+message passing over shared state. Practitioner: Ulrich Drepper, "What Every
+Programmer Should Know About Memory" (2007) — cache behaviour, layout, and
+working sets (hardware detail is dated; re-verify).
+
 ## Output format
 
 ```text

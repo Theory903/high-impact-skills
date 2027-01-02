@@ -126,6 +126,10 @@ Every item carries source, timestamp, session/document reference, confidence, he
 | high-impact-security | Memory store access control or leakage is in question |
 | high-impact-graph-caching | Recalled results are cached and going stale |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). The five-head architecture is pack synthesis, not a standard: cognitive science grounds the head distinctions, agent papers ground implementation, and pack evals/poisoning tests are primary proof for a given deployment. Official first: Regulation (EU) 2016/679 (GDPR), Article 17 — right to erasure and forget/deletion policy where it applies; OWASP Top 10 for LLM Applications (genai.owasp.org) — prompt-injection, data-poisoning and vector weaknesses behind untrusted memory writes. Books: Daniel L. Schacter, *The Seven Sins of Memory* (2001) — transience/misattribution/suggestibility/bias as false- and stale-memory failure taxonomy; Mark A. McDaniel & Gilles O. Einstein, *Prospective Memory* (2007) — event/time/activity-based future-action triggers for the prospective head. Papers: Endel Tulving, “Episodic and Semantic Memory,” in *Organization of Memory* (1972) — episodic vs semantic head split; Alan D. Baddeley & Graham Hitch, “Working Memory” (1974) — working head as limited active workspace, not durable store; Joon Sung Park et al., “Generative Agents: Interactive Simulacra of Human Behavior” (UIST, 2023) — observation/reflection/planning and consolidation; Charles Packer et al., “MemGPT: Towards LLMs as Operating Systems” (2023) — tiered memory and paging between context and external storage.
+
 ## Output format
 
 ```text

@@ -147,12 +147,30 @@ is an assumption to replace with measured traffic, not a benchmark.
 
 ## Thresholds — starting points, not benchmarks
 
-Starting points to replace with measured limits: design headroom so peak sits comfortably
-below saturation of the scarcest resource (queueing delay grows nonlinearly near full
-utilisation — measure where your system bends); alarm on queue lag and per-key skew before
-user-visible latency; treat any untested failover as unavailable for planning until drilled.
-Availability/latency targets come from product need and cost, not copied nines: each extra
-nine is a budget decision, stated as one.
+Starting points to replace with measured limits (labelled starting points,
+not benchmarks — tune from your own saturation/latency measurements):
+
+- **Utilisation headroom:** size so forecast peak sits at roughly 50–70% of
+  the scarcest resource's measured saturation point; alarm on sustained
+  utilisation above ~70% (queueing delay grows nonlinearly near full
+  utilisation — measure where your system bends and move the number).
+- **Queue lag:** alarm when oldest-message age exceeds ~25% of the
+  end-to-end latency/SLO budget for that flow (or, for batch flows with no
+  latency budget, a starting ~5 minutes), and on per-key/per-tenant skew
+  before user-visible latency moves.
+- **Latency budget:** allocate the p99 budget across dependencies before
+  building; a single dependency timeout starting point is no more than
+  ~1/3 of the end-to-end p99 budget, so one slow dependency cannot consume
+  the whole budget alone.
+- **Retry budget:** retries capped at a starting ~10% of original request
+  volume per dependency, with backoff + jitter; beyond that, shed load.
+- **Replication lag:** alarm when lag exceeds the stated staleness bound for
+  that data type (starting point where none is stated: ~5 seconds for
+  read-your-writes paths), not when users report stale reads.
+- **Failover/availability:** treat any untested failover as unavailable for
+  planning until drilled. Availability/latency targets come from product
+  need and cost, not copied nines: each extra nine is a budget decision,
+  stated as one.
 
 ## Anti-patterns
 
@@ -163,3 +181,39 @@ nine is a budget decision, stated as one.
 - **Consistency hand-wave:** eventual everywhere, including balances/uniqueness/permissions.
 - **Queue as capacity:** buffering work the system can never drain; lag becomes silent data age.
 - **Untested resilience:** failover, rollback, and restore described but never exercised.
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): this system's
+measured load/latency/failure data > vendor documentation for the actual
+components (volatile — verify limits, consistency and failover behaviour
+live, vendor incentive labelled) > books/papers below. Books: Martin
+Kleppmann and Chris Riccomini, *Designing Data-Intensive Applications*,
+2nd ed. (O'Reilly, 2026; 1st ed. Kleppmann, 2017) — replication,
+partitioning, consistency models, transactions and stream processing
+trade-offs; Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard
+Murphy (eds.), *Site Reliability Engineering: How Google Runs Production
+Systems* (O'Reilly, 2016 — check current edition) — SLOs, error budgets,
+load shedding and cascading-failure practice. Papers: Giuseppe DeCandia
+et al., "Dynamo: Amazon's Highly Available Key-Value Store", *Proceedings
+of the 21st ACM Symposium on Operating Systems Principles (SOSP)*, 2007 —
+availability/consistency trade-off, consistent hashing, quorum reads/writes
+in production; Diego Ongaro and John Ousterhout, "In Search of an
+Understandable Consensus Algorithm", *2014 USENIX Annual Technical
+Conference (USENIX ATC '14)* — Raft leader election, log replication and
+safety behind strongly consistent replication; Jeffrey Dean and Luiz André
+Barroso, "The Tail at Scale", *Communications of the ACM* 56(2), 2013,
+pp. 74–80 — why p99/p999 latency, fan-out and hedged requests dominate at
+scale. Papers establish mechanisms and measured trade-offs in their
+setting; they never substitute for this system's own load test.
+
+## Top 1% vs average
+
+Average draws boxes, quotes average QPS and calls the design "highly
+available"; top 1% sizes peak against the scarcest resource with labelled
+assumptions, chooses consistency per data type against a named invariant,
+prices cost per request at peak, and writes the failure table — detection,
+blast radius, degraded mode — before the rollout plan. Average adds
+sharding, queues and multi-region for resume value; top 1% proves one
+well-run database insufficient before paying rent on any of them, and
+treats untested failover as no failover.

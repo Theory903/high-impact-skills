@@ -21,4 +21,6 @@ CHK: [ ] stages vs buyer actions demote hope; contact sample source/consent/supp
      [ ] sent AI claims vs sources fix invented; forecast vs closes; measured != assumed
 SUP: high-impact-gtm (ICP/motion/pricing); high-impact-distribution (channel order); high-impact-marketing-hardcore (economics/CAC/KILL); high-impact-market-research (problem/willingness UNK).
 OUT: broken stage+conversion -> table stage|count|conversion|median days; source/consent, signal, batch, gates, KILL, risks, next buyer step/owner/date.
+SRC: SKILL.md Source map (FTC CAN-SPAM guide/ICO PECR guidance, jurisdiction-checked > Rackham/Dixon-Adamson/Ross-Tyler/Voss-Raz/Cialdini, practitioner-labelled); hierarchy shared/source-of-truth.md — verify live, cite in output.
+EX: clinics opening locations -> small named batch, signal+consent verified, AI drafts/checks human sends, qualify to paid pilot buyer-owned steps; BAD scraped-list blast. OUT broken-stage+conversion|stage table|source/consent|gates|kill|next-buyer-step.
 REEL-REFINED: "AI employees replace sales team" unverified, product/price/results unnamed; buildable AI prep/checks, named human sends/talks/negotiates/accountable. Scraping = liability bans/spam/poisoned data; signal+consent durable. First-100 network/founder-led, paid pilots pre-scale, measured reply->call->pilot > illustrative funnels.

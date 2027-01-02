@@ -1,6 +1,6 @@
 ---
 name: high-impact-finance-cs
-description: CS-tradition company secretarial and governance discipline for India — Companies Act concepts covering board and shareholder meetings, resolutions, statutory registers, annual filings, and significant beneficial ownership, plus secretarial records and minutes, board governance, related-party and disclosure discipline, and due-diligence checklists. Use when planning corporate actions, checking whether a decision was validly taken and recorded, or preparing a company for diligence. Not for tax, GST, or audit treatment, use high-impact-finance-ca; not for valuation or investment theses, use high-impact-finance-cfa; not for operating strategy, use high-impact-business-strategy; not for generic bookkeeping, use high-impact-accounting. General information only — not legal advice and not a secretarial opinion.
+description: CS-tradition company secretarial and governance discipline for India — Companies Act concepts covering board and shareholder meetings, resolutions, statutory registers, annual filings, and significant beneficial ownership, plus secretarial records and minutes, board governance, related-party and disclosure discipline, and due-diligence checklists. Use when planning corporate actions, checking whether a decision was validly taken and recorded, or preparing a company for diligence. Not for tax, GST, or audit treatment, use high-impact-finance-ca; not for valuation or investment theses, use high-impact-finance-cfa; not for operating strategy, use high-impact-business-strategy; not for generic bookkeeping, use high-impact-accounting; not for contracts, employment/privacy or general legal compliance, use high-impact-legal-compliance. General information only — not legal advice and not a secretarial opinion.
 ---
 
 # High-Impact Finance — CS Tradition (India)
@@ -27,6 +27,47 @@ Name the corporate act — a decision, a record to perfect, a filing, or a dilig
 10. **Disclose on time and consistently.** Board reports, notes to accounts, filings, and — for listed companies — stock-exchange disclosures must tell one story. Material events are assessed against current disclosure obligations with counsel where judgement is close; late or selective disclosure is a governance finding in itself.
 11. **Run due diligence as a checklist with evidence.** Constitution and capital history, approvals, registers, charges and borrowings, material contracts, licences, litigation, tax and labour compliance, intellectual property, and related-party dealings — each marked verified, gap, or not applicable, document seen named. Red flags are reported, not negotiated away.
 12. **Preserve the record.** Secretarial records have retention requirements and evidentiary value; store them producible complete, in sequence, years later. Backdating or quietly amending records converts a compliance gap into a credibility collapse — never do it.
+
+## Remediation preparation — missed filing or possibly invalid act
+
+Prepare this sequence for the qualified CS/counsel who decides and files;
+this skill never ratifies, compounds, or certifies on its own:
+
+1. **Freeze and preserve.** Stop the defective process repeating; preserve
+   notices, papers, chat approvals, registers and filings exactly as they
+   are. No backdating, quiet amendment, or reconstructed minutes — record
+   actual dates throughout.
+2. **Inventory the defect.** For each item: the act, date, organ that acted,
+   approval/record/form the statute and articles required (verified live
+   from MCA/India Code/ICSI sources, with accessed dates), what actually
+   exists, and who is affected (shareholders, lenders, counterparty,
+   diligence). Classify: missing approval, missing interest declaration,
+   late or missing filing, wrong form, register omission, late disclosure.
+3. **Estimate exposure by method, not memory.** For each item read the
+   current fee/additional-fee/penalty provision live, note the period of
+   default it runs over, and present a labelled range with its source and
+   assumptions — never a recalled figure. Flag non-money exposure
+   (invalidity, diligence, disclosure) separately.
+4. **Map the routes for the CS to choose.** Fresh/prospective approval or
+   ratification where the act is legally ratifiable (counsel decides — some
+   acts cannot be cured by ratification), belated filing, and any
+   condonation/compounding/adjudication route the current statute actually
+   provides for this default, with eligibility verified live. Include
+   disclosure options: board, shareholders, counterparty, diligence data
+   room — silence is a decision, recorded as one.
+5. **Sequence with owners and dates.** Table: step, owner (board / CS /
+   counsel / officer), dependency, target date, document produced. The
+   brief to the CS carries the authority map, defect inventory, exposure
+   estimate and route options — preparation that makes the professional
+   decision fast, not a substitute for it.
+6. **Execute only through the gate.** Filing, certification and any
+   ratification resolution happen via the qualified CS/counsel; register
+   entries and minutes record the remediation with its real dates and the
+   original gap, so the trail reads honestly years later.
+7. **Fix the cause.** Calendar entry, declarations cadence, approval
+   checklist or register-reconciliation step that would have caught it,
+   with an owner — remediation without a control change is a recurring
+   finding.
 
 ## Scope signature: decision rights, failure mode, handoffs, routing
 
@@ -89,6 +130,50 @@ Name the corporate act — a decision, a record to perfect, a filing, or a dilig
 | high-impact-breaker | A transaction or structure needs a red-team before approval |
 | high-impact-research | MCA records, filings, or regulatory sources must be gathered |
 | high-impact-grilling | Directors' assumptions behind a corporate act need testing |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): statute, articles
+and contemporaneous records outrank commentary. Official: Companies Act, 2013
+text via India Code and MCA (rules, forms, MCA21 filings/master data), ICSI
+Secretarial Standards SS-1 (board meetings) and SS-2 (general meetings), SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 for listed
+entities. Books (commentary only, check against later amendments): A. Ramaiya,
+*Guide to the Companies Act*, 19th ed. (LexisNexis, 2020 — check for a newer
+edition/supplement before citing) — section-wise commentary on the
+Companies Act, 2013. No pre-2013-Act secretarial-practice text is cited:
+procedure under the 2013 Act is taken from the Act, rules, MCA forms and
+ICSI SS-1/SS-2 above, verified live.
+Commentary interprets; the Act, rules, standards and the company's own articles
+decide. No academic source substitutes for the statute here.
+
+## Top 1% vs average
+
+Average drafts resolutions first and reconstructs registers at diligence time;
+top 1% settles authority (statute -> articles -> right organ) before drafting,
+keeps registers/minutes/filings contemporaneous and mutually reconciled, and
+follows beneficial ownership to a natural person. Average files perfectly and
+governs theatrically; top 1% can show papers, interests, dissent and decisions
+as they actually happened.
+
+## Hire-a-licensed-human gate
+
+Stop and engage a qualified company secretary and/or legal counsel before:
+filing with the Registrar/regulator; certifying compliance or issuing a
+secretarial opinion; share capital/control/articles changes or restructuring;
+ratifying a possibly invalid act; any dispute, investigation or contested
+disclosure. This skill's deliverable at that point is the authority map,
+records status and gap list — never the certification itself.
+
+## Staff-level review checklist
+
+- [ ] Authority chain read from documents: statute, articles, prior resolutions.
+- [ ] Notice/quorum/interests/dissent/minutes sequence complete for each act
+  treated as valid; circulation/video-conference conditions verified live.
+- [ ] Registers reconciled to filings, share records and minutes; mismatches aged.
+- [ ] Related parties and significant beneficial owners refreshed, declarations aligned.
+- [ ] Every threshold/form/timeline carries official source + accessed date or
+  an unverified label. Backdating is never the fix for a gap.
 
 ## Output format
 

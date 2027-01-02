@@ -50,6 +50,14 @@ Name the decision the research must settle — build or not, enter which segment
 | high-impact-grilling | The segment or problem definition itself may be wrong |
 | high-impact-grounding | A finished sizing or pitch deck needs claims audited |
 
+## Worked example (hypothetical)
+
+Input: "The market is huge, so build for all freelancers." Decision: size bottom-up instead — reachable accounts in one segment times realistic ACV, with sources and a range — then test willingness to pay behaviourally with a paid pilot before treating survey enthusiasm as demand. Bad: cite a top-down headline number. Output shape: verdict with confidence, sizing inputs and range, ranked segments, competitor teardown including do-nothing, willingness-to-pay evidence, unknowns, cheapest killing experiment.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official/primary first: SEC EDGAR (sec.gov) — public-company filings as primary competitor/market evidence; competitors’ own dated pricing pages, docs and changelogs — teardown claims, opened and dated, never summaries. Books: Rob Fitzpatrick, *The Mom Test* (2013) — past-behaviour interview questions, commitment over compliments; Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan, *Competing Against Luck* (2016) — Jobs to Be Done segmentation by progress/circumstance; Madhavan Ramanujam & Georg Tacke, *Monetizing Innovation* (2016) — willingness-to-pay and value-based packaging. Papers/methods: Peter van Westendorp, “NSS-Price Sensitivity Meter (PSM)” (ESOMAR Congress proceedings, 1976) — acceptable price range from stated perception only; André Gabor & Clive W. J. Granger, “Price as an indicator of quality: report on an enquiry” (*Economica*, 1966) — price-ladder/price-as-quality-signal lineage, not proof of demand.
+
 ## Output format
 
 ```text

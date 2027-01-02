@@ -47,6 +47,14 @@ Decide whether this is a place where distinctiveness pays. Naming, hooks, featur
 | high-impact-marketing | The distinctive idea must become positioning and campaigns |
 | high-impact-grilling | It is unclear distinctiveness pays here at all |
 
+## Worked example (hypothetical)
+
+Input: name an invoicing tool whose owner approves every reminder tone before it sends. Average answer: "SmartInvoice AI — get paid faster," true of every rival, so discard it. Replacement from the true detail: "Approved Chase," promising firm reminders that never embarrass the owner in front of clients. Competitor test: a fully automatic chaser cannot ship that promise unchanged. Output shape: average answer, why discarded, replacement, source detail, competitor test, kill-list, parts kept standard.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest tier note: no official standard governs distinctiveness — the primary sources are this pack's own kill-list, competitor test and shipped results, checked against the canonical texts below; treat every claim here as practitioner-tier until market evidence exists. Books: Edward de Bono, *Lateral Thinking* (1970) — deliberate pattern-breaking moves when the first idea is the average one; Al Ries & Jack Trout, *Positioning* (1981) — owning a distinct slot in the buyer's mind rather than a feature list; Marty Neumeier, *Zag* (2006) — only-one-of-its-kind differentiation discipline; April Dunford, *Obviously Awesome* (2019) — competitive alternatives first, so the replacement is positioned against what buyers actually compare; Byron Sharp, *How Brands Grow* (2010) — the counter-evidence: distinctive, recognisable assets and mental availability often beat meaningful differentiation, so novelty must still be recognisable and easy to buy. Papers: none claimed — no peer-reviewed result licenses a specific name or hook; validate with the competitor test and real buyers instead.
+
 ## Output format
 
 ```text

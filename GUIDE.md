@@ -234,6 +234,34 @@ and saying why. Format: *trigger question* → sequence → gates/output.
 - Gates/output: no creator text copied, claims never baked in as facts,
   new tools audited before install, merge to main only on Abhi's word.
 
+### 23. Startup operating system — *run the whole company, stage by stage?*
+- Idea/customers: `startup` lead (validation, default alive) +
+  `market-research`, `feature-strategy`, `distribution` (first customers),
+  `sales-system` (paid pilots). Gate: named customer + measurable outcome
+  before building at scale.
+- Build: `product-management`/`business-analysis` (scope) → `coding`
+  (cross-layer lead) + `backend`/`frontend` specialists, `system-design`,
+  `quality` checker, `security`; `ai-coding`/`ml-coding`/`rag-evals` for AI
+  features; `video-editing`/`3d-modeling` for media assets. Gate:
+  merge/deploy approval, proof before claim.
+- Legal/compliance/tax: `legal-compliance` lead (contracts, entity, IP,
+  privacy/DPDP, compliance calendar) + `finance-cs` (governance/filings),
+  `tax` (GST/TDS/income-tax prep, notices), `accounting` (books),
+  `finance-ca` (controls/audit evidence). Education + preparation only;
+  hire lawyer/CA/CS gates are explicit and non-negotiable; verify current
+  law live on official portals ([shared/source-of-truth.md](shared/source-of-truth.md)).
+- Finance: `thinking-cfo` lead (cash/runway) + `financial-analysis`
+  (unit economics), `accounting` (hygiene), `finance-cfa` (valuation).
+  Gate: spend/commitment approval.
+- Growth: `gtm` (motion/pricing) → `marketing` (message/campaigns),
+  `social-ads` (social ops + paid execution, KILL rules),
+  `marketing-hardcore` (CAC/LTV maths), `seo`, `writing`, `video-editing`.
+  Gates: publish/spend approval permanent, never auto-spend.
+- Operate: `roles` (RACI/hiring/cadence) + `thinking-coo`/`thinking-chro`,
+  `workflow-automation`, `forward-deployed` (client adoption),
+  `one-person-business` when solo. Weekly: cash, customers, pipeline,
+  compliance calendar, proof vs outcome.
+
 ## Fast and cheap routing
 
 Match routing weight to stakes: instant/no-skill for trivial reversible

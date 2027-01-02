@@ -88,6 +88,33 @@ Name the investment question and the decision it feeds: value this business, com
 | high-impact-research | Filings, industry data, or primary sources must be gathered |
 | high-impact-business-strategy | Competitive position, not price, is the open question |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official
+first: CFA Institute *Code of Ethics and Standards of Professional Conduct*
+(cfainstitute.org) — conflicts, material non-public information, and
+fact/forecast/opinion separation in the analysis itself; issuer filings via
+SEC EDGAR (sec.gov) or the local exchange/regulator equivalent — reported
+figures from the filing, never a summary of it; IFRS Accounting Standards
+(ifrs.org) or the applicable GAAP — the recognition and measurement rules
+that produced the statements being read. Books: Aswath Damodaran,
+*Investment Valuation* (2012) — DCF and multiples input discipline; Tim
+Koller, Marc Goedhart & David Wessels, *Valuation: Measuring and Managing
+the Value of Companies* (2020) — ROIC, growth, and continuing value; Stephen
+H. Penman, *Financial Statement Analysis and Security Valuation* (2013) —
+statement linkage and earnings quality; Benjamin Graham & David Dodd,
+*Security Analysis* (1934) — price versus value and downside. Papers:
+William F. Sharpe, "Capital Asset Prices: A Theory of Market Equilibrium
+under Conditions of Risk" (*Journal of Finance*, 1964) — the CAPM/beta
+assumptions behind cost of equity; Eugene F. Fama & Kenneth R. French,
+"Common risk factors in the returns on stocks and bonds" (*Journal of
+Financial Economics*, 1993) — why beta alone does not explain returns;
+Richard G. Sloan, "Do Stock Prices Fully Reflect Information in Accruals and
+Cash Flows About Future Earnings?" (*The Accounting Review*, 1996) — the
+accrual component of earnings is less persistent than the cash component.
+These sources inform method only; they never convert educational analysis
+into investment advice.
+
 ## Output format
 
 ```text

@@ -1,6 +1,6 @@
 ---
 name: high-impact-distribution
-description: Get the first customers and sequence first-customer channels in a disciplined order with consent and spend controls. Use when planning launch, outreach, partnerships, pilots, or first ad tests. Not for scraped-list blasting, spam, or scaling ads before proof.
+description: Get the first customers and sequence first-customer channels in a disciplined order with consent and spend controls. Use when planning launch, outreach, partnerships, pilots, or first ad tests. Not for scraped-list blasting, spam, or scaling ads before proof; not for social-ads account/campaign execution, use high-impact-social-ads; not for outreach/privacy law, use high-impact-legal-compliance.
 ---
 
 # High-Impact Distribution
@@ -77,6 +77,43 @@ Work these channels in sequence; move on only when the current one is exhausted 
 |---|---|
 | high-impact-gtm | Motion/ICP/pricing system |
 | high-impact-marketing-hardcore | Channel economics and KILL rule |
+
+## Worked example (hypothetical)
+
+Input: working invoicing tool, no audience, founder wants ad spend for first customers. Decision: missing proof is willingness, not reach — sequence network intros, founder DMs to named agencies, then a paid pilot with success criteria; ads wait until reply-to-pilot rates are measured on consented outreach. Bad: buy traffic to an unproven offer. Output shape: missing proof, chosen channel, table of contacts, replies, conversations, pilots, paid and cost, consent source, kill thresholds, next action.
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): this venture's own
+contacted->replied->conversation->pilot->paid funnel > frameworks below >
+illustrative funnels (never benchmarks). Official: each platform's current
+outreach/advertising policies and the commercial-message/privacy law of the
+recipient's jurisdiction, verified live via the regulator (route legal
+questions to high-impact-legal-compliance); consent source recorded per list.
+Books: Gabriel Weinberg and Justin Mares, *Traction* (2015) — channel menu and
+cheap channel tests, a menu not a sequence guarantee; Geoffrey A. Moore,
+*Crossing the Chasm* (1991) — beachhead/whole-product lens for mainstream
+adoption, practitioner framework; Everett M. Rogers, *Diffusion of Innovations*
+(1962, editioned) — adopter categories, the academic base Moore adapted (the
+"chasm" discontinuity itself is contested — label it a lens, not a law).
+
+## Top 1% vs average
+
+Average buys reach to compensate for missing proof and reports impressions;
+top 1% names the earliest missing proof, works consented channels in sequence,
+and judges by conversations and paid pilots per channel. Average blasts a
+bigger list; top 1% uses a trigger plus per-person relevance, records
+objections verbatim, and stops channels at pre-set review points.
+
+## Staff-level review — failure modes
+
+- [ ] Ads/content launched before willingness proof; pilot free with no success
+  criteria, end date or feedback obligation (politeness read as demand).
+- [ ] List source fails consent rules; opt-outs/suppression not shared across tools.
+- [ ] Vanity totals reported without per-channel denominators; projections
+  presented as observed results; public proof without customer permission.
+- [ ] No owner, stop condition or KILL threshold written before launch.
+  Any hit = pause the channel, fix proof/consent first, then resume.
 
 ## Output format
 

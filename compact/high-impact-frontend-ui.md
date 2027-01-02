@@ -1,0 +1,23 @@
+---
+name: high-impact-frontend-ui
+source: ../skills/high-impact-frontend-ui/SKILL.md
+---
+# high-impact-frontend-ui (compact; full wins)
+PURPOSE: production component/layout/accessibility implementation: dialog focus trap, forms, tables, menus, responsive CSS, tokens, keyboard, design-system primitives. USE component/layout/a11y defects, visual implementation vs design.
+NOT-FOR: whole page/feature+API wiring ->frontend; stale/racing data behind correct control ->frontend-state; onboarding-flow/journey ->ux-design; hierarchy/polish judgement ->design-taste; measurably slow table/chart ->frontend-performance.
+SHARED: reasoning-protocol, output-formats, anti-rework, fast-cheap-routing gates (../shared/).
+LIM: remove -> native/existing primitive -> CSS -> custom ONLY if those cannot; hierarchy before decoration.
+PF: [ ] native element|existing primitive matches action; focus/labels/feedback/recovery/persistence traced entry->exit EXPECT flow/content-order problem => ux-design; wrong data => frontend-state; hand over != style over
+EXISTING: inspect tokens/component APIs/CSS conventions/assets/a11y constraints first; reuse tokens/variants, magic numbers where token applies = drift. Feature components near feature; shared primitives typed prop/slot contracts+composition; extract real repetition ONLY, no wrapper/forwarding layers. CSS = layout/visual state, pure computed = behaviour, stable list identity, no state toggles for CSS interaction. Verify docs/version compatibility pre library adopt/upgrade; existing primitives > new framework; own/original design, no exact proprietary copy w/o permission.
+A11Y !WARN: semantic/native first button=action link=navigation real inputs visible labels+accessible names logical tab visible focus. Dialog/menu/combobox contract: semantics, focus in+trap modal, Escape closes, focus returns invoker, arrow keys where pattern expects; error-prone hand-roll => tested primitive. Never colour|hover alone; reduced motion; measured contrast != eyeballed. Starting points verify vs project standard: body 4.5:1, large 3:1, targets ~44px, focus visible 200% zoom. Live feedback status; errors near action, name fix, preserve input.
+LAYOUT: intrinsic sizing/grid/flex/container-media queries; breakpoints = content breaking != device names. Test long strings, empty/error, zoom, RTL/locales required, small+large real content (placeholder hides bugs). Tables/charts/maps readable labels+accessible fallback/summary+correct data+bounded rendering. Every required action works loading|empty|error|permission|retry|confirmation; inert/fake-as-integrated = defect.
+FAIL: div soup clickable/no keyboard/name -> native|full contract; focus lost dialog -> trap+restore keyboard-tested; design-only widths clipped 360px/long label -> real content target sizes; token drift near-duplicates -> map tokens, new token = system decision.
+EX: "delete dialog broken keyboard" -> contract check focus/trap/Escape/return/name; BAD tabindex overlay+brighter button; GOOD existing primitive|native dialog, focus least-destructive, Tab cycles, Escape cancels, focus returns Delete, SR announces title+consequence; OUT faults/primitive/keyboard walkthrough/widths-zoom.
+GATES !WARN G/APPR UI framework|shared token/primitive change|breaking prop contract. No a11y claim automated-checker alone; WCAG = scoped manual evidence stated. No visual sign-off mockup IF rendered exists.
+CHK: [ ] junior matches design, keyboard, labels, small+large widths
+     [ ] senior long text, empty/error, 200% zoom, focus return, measured contrast, targets, reduced motion, RTL/locales
+     [ ] staff design-system|local? flow change removes component? rendered real device|closest browser, visual/interaction/a11y tests, limitations reported
+SUP: ux-design (flow/order); design-taste (hierarchy/polish judgement); frontend-state (wrong/late data); frontend-performance (measurably slow); frontend (grows whole-page); writing (labels/errors/help).
+OUT: contract met semantics/keyboard/focus/states -> primitive/token decisions, widths/devices, measured a11y evidence, tests, limitations, next step.
+SRC: WAI-ARIA APG (widget keyboard/focus model) · WCAG 2.2 (contrast/focus/target/name) · MDN+WHATWG (native first) · Pickering Inclusive Components 2019 · Wathan&Schoger Refactoring UI 2018 (constrained scales) · Frost Atomic Design 2016 · Kholmatova Design Systems 2017 · Fitts 1954 (target size/distance); verify live, cite per decision, [source-of-truth](../shared/source-of-truth.md).
+TOP1: contract>visual: native semantics, APG keyboard tested, visible focus, measured contrast, all states+zoom; avg screenshot, top tab-through-blind name/role/state.

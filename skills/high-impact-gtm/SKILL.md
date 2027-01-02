@@ -50,6 +50,29 @@ Name the ideal customer profile (ICP) narrowly enough to list real accounts, and
 | high-impact-market-research | ICP, segment, or willingness to pay is still unproven |
 | high-impact-startup | GTM choices interact with runway, hiring, or fundraising |
 
+## Worked example (hypothetical)
+
+Input: launch an invoicing tool for small agencies. Decision: ICP is agencies with late-payment pain and a named budget owner, not all small businesses; motion is founder-led sales into paid pilots because deal size needs trust, pricing follows invoices chased, and pipeline maths works backwards from realistic stage conversion. Bad: self-serve launch to everyone with channel sprawl. Output shape: decision, ICP with disqualifiers, positioning, pricing, motion fit, pipeline maths, launch stages with go/no-go signals, metrics, risks.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). No official
+standard governs go-to-market design: the primary evidence is your own CRM,
+pipeline, and win/loss records, and external benchmarks are tier 4 at best.
+Official where public claims are made: FTC *Guides Concerning the Use of
+Endorsements and Testimonials in Advertising* (revised 2023, ftc.gov) —
+customer proof and testimonial disclosure. Books: April Dunford, *Obviously
+Awesome* (2019) — positioning against the real alternative; Geoffrey A.
+Moore, *Crossing the Chasm* (1991) — beachhead segment and the mainstream
+adoption gap; Steve Blank, *The Four Steps to the Epiphany* (2005) —
+customer validation before scaling a motion; Madhavan Ramanujam & Georg
+Tacke, *Monetizing Innovation* (2016) — willingness-to-pay conversations,
+pricing, and packaging design. Papers: Frank M. Bass, "A New Product Growth
+for Model Consumer Durables" (*Management Science*, 1969) — diffusion and
+adoption-timing model, assumptions stated, not forecast truth; John T.
+Gourville, "Eager Sellers and Stony Buyers" (*Harvard Business Review*,
+2006) — status-quo bias and adoption friction on both sides of the sale.
+
 ## Output format
 
 ```text

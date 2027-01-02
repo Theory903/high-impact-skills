@@ -24,4 +24,5 @@ CHK: [ ] SPF/DKIM/DMARC pass+align externally EXPECT headers observed
      [ ] DMARC monitor->quarantine/reject only after reports align; warm-up weeks; parallel-run >=1 business cycle before cancel-old
 SUP: high-impact-security (admin/secrets/client-data); high-impact-breaker (pre-cutover failure hunt).
 OUT: Verdict/service self-host|hosted-own-domain|hybrid+reason | Trust moved from->to, on-call | Deliverability plan | Backup/export/exit+restore? | Throwaway+parallel+rollback | Honest cost cash+ops vs per-seat | Gates/residual-risk/unverified.
+SRC: SKILL.md Source map (RFC 7208/6376/9989, Google sender guidelines, RFC 9051/4791/5545 > Lucas/Beyer et al./Limoncelli et al.); hierarchy shared/source-of-truth.md — verify live, cite in output.
 REEL-REFINED: **Own domain, rent reputation.** Custom-domain email w/o workspace suite=lead to verify, not verdict: named tool (unverified "Mailflare", reel 29) check actual sender/data-location/export/auth/pricing/exit before recommend; verified != creator claims. Self-hosting moves trust; throwaway test, minimal admin, prove backup/export first.

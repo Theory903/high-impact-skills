@@ -6,7 +6,8 @@ description: Deep research method — question framing tied to a decision, sourc
 # High-Impact Research
 
 Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
-[output-formats](../../shared/output-formats.md).
+[output-formats](../../shared/output-formats.md) ·
+[source-of-truth](../../shared/source-of-truth.md) (canonical hierarchy + enforcement gate).
 
 ## First decision
 
@@ -17,8 +18,11 @@ must be answerable wrong: "Is X true, for whom, as of when?"
 
 1. **Frame first:** question, decision, deadline, stopping rule (10). Split compound questions; own
    evidence each.
-2. **Source hierarchy:** primary (dataset/filing/paper/transcript/product) > official statements >
-   reputable secondary > aggregators > social. Cite the highest tier actually read.
+2. **Source hierarchy** ([source-of-truth](../../shared/source-of-truth.md)): primary/official
+   docs & standards (dataset/filing/transcript/product) > peer-reviewed/academic > canonical
+   books/catalogues > reputable practitioner > blogs/social (leads only). Official docs first
+   for APIs/laws/prices. Cite the highest tier actually read; drop a tier only when the higher
+   is silent, and say so.
 3. **Go primary:** original behind every summary; retelling mutates claims.
 4. **Triangulate independently:** different authors/data/methods, not citing each other. Two copies
    of one release = one source.
@@ -28,10 +32,18 @@ must be answerable wrong: "Is X true, for whom, as of when?"
 7. **Contradictions open:** report both, weigh tier/recency/method, say which you trust. Never
    average incompatible numbers.
 8. **Exact links** + accessed date per load-bearing claim; search pages/homepages aren't citations.
+   Never invent citations, DOIs, quotes, page numbers, or editions — unverifiable detail is
+   omitted and the claim marked unverified.
 9. **Three layers:** sources say / inference (labelled) / unknown. Never fill gaps plausibly.
 10. **Stopping rule:** saturation or deadline, first reached; state which, and what longer might change.
 11. **Search against your hypothesis:** strongest counter-evidence and dissenters.
 12. **Record dead ends** (checked, paywalled, nonexistent) — bounds the conclusion, saves re-search.
+13. **Enforcement:** label every load-bearing claim verified / plausible / unproven; thin or
+    contested evidence stated plainly, with what would change the conclusion. High stakes
+    (irreversible/public/client/money/legal/safety) + a load-bearing claim resting on
+    blogs/social, a single weak source, or no source = stop: grill the decision owner or bring
+    in high-impact-grounding as independent citation checker; ship only downgraded
+    (plausible/unproven) or removed claims until sourced.
 
 ## Gates — stop and get explicit approval
 
@@ -60,6 +72,10 @@ must be answerable wrong: "Is X true, for whom, as of when?"
 | high-impact-marketing | Findings must become positioning or campaign decisions |
 | high-impact-rag-evals | Research is over a private corpus via a retrieval pipeline |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Honest scope: this is a meta skill — primary sources are the documents/data for the question at hand, plus this pack's own evals for whether framing, triangulation and labelling hold; the external works below are method foundations, not evidence for any finding. Official/guideline first: PRISMA 2020 statement (Page et al., *BMJ*, 2021) — transparent reporting of search, selection and synthesis, adapted from systematic reviews rather than forced as a clinical protocol; *Cochrane Handbook for Systematic Reviews of Interventions* (Higgins et al., eds.) — pre-specified eligibility, bias appraisal and synthesis discipline. Books: Wayne C. Booth et al., *The Craft of Research* (2016) — topic to question to problem, engaging sources; Daniel Kahneman, *Thinking, Fast and Slow* (2011) — confirmation and availability bias the counter-search exists to catch; Nate Silver, *The Signal and the Noise* (2012) — base rates and updating instead of single-study certainty. Papers: John P. A. Ioannidis, "Why Most Published Research Findings Are False" (*PLOS Medicine*, 2005) — why one significant result is weak evidence; Srinivasan Keshav, "How to Read a Paper" (*ACM SIGCOMM Computer Communication Review*, 2007) — three-pass triage before deep reading.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):
@@ -67,8 +83,8 @@ Default ([output-formats](../../shared/output-formats.md)):
 ```text
 Answer: the finding, in one or two sentences, with confidence
 Question + decision: what was asked and what it feeds
-Evidence table: claim | source (tier, date) | link | accessed
-Contradictions: where sources disagree and how they were weighed
+Evidence table: claim | source (tier, date) | link | accessed | strength (verified/plausible/unproven)
+Contradictions: where sources disagree, counter-evidence, how weighed; what would change the answer
 Inference: conclusions drawn beyond the sources, labelled
 Unknowns: gaps, dead ends, single-source claims
 Stopping rule: saturation or deadline — and what more time could change
@@ -120,6 +136,8 @@ doing named. Confidence stated per sub-question, not one blended confidence.
 - [ ] Dead ends recorded (paywalled, nonexistent, unanswered). FAIL: gaps silently absent,
   implying coverage that does not exist.
 - [ ] Stopping rule named (saturation or deadline) + what more time could change.
+- [ ] Strength labelled per claim; high-stakes + missing/weak source triggered grill or
+  grounding support, not a confident ship. FAIL: unproven claim in verified voice.
 
 ## Thresholds — starting points, not benchmarks
 
@@ -127,9 +145,9 @@ Starting points to adapt to stakes, not quality guarantees: low-stakes reversibl
 one primary or two independent secondary sources per load-bearing claim; high-stakes or
 irreversible — primary evidence plus explicit counter-search plus a second checker on
 citations. Saturation starting point: two consecutive search rounds yielding no new
-load-bearing claims or contradictions. Confidence language: reserve "established" for
-primary + independent corroboration; "reported" for single-source; "unknown" stays unknown
-however plausible the fill-in feels.
+load-bearing claims or contradictions. Confidence language = source-of-truth strength: "verified" only for
+primary + independent corroboration; "plausible" for single-source; "unproven"/unknown stays
+unknown however plausible the fill-in feels.
 
 ## Anti-patterns
 

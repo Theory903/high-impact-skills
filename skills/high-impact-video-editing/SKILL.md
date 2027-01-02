@@ -79,6 +79,53 @@ for the editor's taste, and retention data will grade it accordingly.
     Confirm the final file name, version, and destination so the approved cut
     is the one that goes live.
 
+## Retention-curve diagnosis
+
+When analytics exist, diagnose from the curve before re-cutting on taste:
+
+1. **Get the right curve, segmented.** Audience-retention (% still watching
+   by timestamp) for this video, split by traffic source and new vs
+   returning viewers where the platform allows; note views per segment. A
+   dip is only real if it exceeds sampling noise — as a starting point,
+   treat shape-reading on under ~1,000 views in a segment as anecdote, and
+   compare drops against roughly √(p(1−p)/n) noise before acting.
+2. **Align curve to cut.** Lay timestamps over the script/shots/captions:
+   what is on screen and being said at each drop, plateau and bump.
+3. **Read the shape:**
+   - Steep cliff in the first seconds → hook/promise or thumbnail/title
+     mismatch: viewers arrived expecting something else, or the payoff was
+     not stated. Fix the opening promise and packaging match, not pacing.
+   - Steady gradual slope → pacing/density: information rate too low or
+     too dense to absorb. Tighten dead air or add breathing room after key
+     points, per content.
+   - Sharp step down at one timestamp → that segment: jargon, repeated
+     point, dead air, delayed payoff, or an ad-like call to action. Cut,
+     move or re-shoot that segment specifically.
+   - Bump (retention rises / rewatch spike) → payoff viewers replay, or
+     confusion they rewind to re-hear; check captions/clarity at that
+     second before celebrating.
+   - Cliff then flat → a core audience is satisfied and the rest were
+     never the audience: audience/targeting mismatch, not an edit defect.
+     Judge against the intended viewer's curve, not the blended one.
+   - Drop just before the end/call to action → payoff already delivered;
+     move the ask earlier or shorten the tail.
+4. **Change one thing, re-measure like-for-like.** Same traffic source and
+   comparable window; completion and the target action, not views alone.
+   Do not chase noise between uploads with different audiences.
+
+## Numeric starting specs (starting points — verify live per platform)
+
+Labelled starting points to verify against current official platform
+specs before export (specs are volatile; the platform help page at export
+time wins):
+
+| Spec | Starting point |
+|---|---|
+| Loudness | ~−14 LUFS integrated, true peak ≤ −1 dBTP (common online-normalisation target; platforms do not all publish theirs — verify live) |
+| Captions | ≤42 characters/line landscape, ≤2 lines, ≤20 characters/second adult content (≤17 for children/complex material), each caption ≥~0.83 s; vertical lines shorter (~25 characters starting point) |
+| Export (landscape) | 1920×1080 MP4, H.264, AAC 48 kHz; ~8 Mb/s at 24–30 fps, ~12 Mb/s at 48–60 fps (YouTube recommended upload bitrates — verify live) |
+| Export (vertical) | 1080×1920 (9:16) from the master, captions/faces/CTA inside current safe zones (verify live) |
+
 ## Gates — stop and get explicit approval
 
 - Publishing, scheduling, or boosting any video on any platform.
@@ -109,6 +156,47 @@ for the editor's taste, and retention data will grade it accordingly.
 | high-impact-grounding | On-screen claims need auditing against evidence |
 | high-impact-antialgorithm | The concept itself feels like every other video in the feed |
 
+## Worked example (hypothetical)
+
+Input: ninety-second product demo, viewers drop in the first ten seconds. Decision: read the retention curve segmented by traffic source first — a first-seconds cliff says hook/packaging mismatch, so open with the payoff promise instead of logo preamble; then cut scenes that add no information, caption everything, clean dialogue first, and export per platform from one master with safe zones checked. Re-measure the same segment like-for-like after the re-cut. Bad: add transitions and louder music. Output shape: result for viewer and platform, hook and payoff placement, cut notes, captions and sound, exports, rights record, verification, not-checked list.
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): this channel's own
+retention/completion data > craft sources below > creator benchmarks. Official:
+platform help for current upload/safe-zone specs (YouTube Help, Meta Business
+Help — volatile, re-verify per export), FFmpeg and Remotion documentation for
+programmatic rendering, W3C WCAG caption guidance and the WebVTT specification
+for timed text. Books: Walter Murch, *In the Blink of an Eye* (2nd ed., 2001)
+— emotion/story outrank continuity in a cut; Karen Pearlman, *Cutting Rhythms*
+(2009; 3rd ed. 2025) — rhythm/timing as teachable craft, not gut feel; Ken
+Dancyger, *The Technique of Film and Video Editing* (first published 1993,
+editioned) — picture/sound editing principles. No canonical retention paper is
+claimed: retention numbers come from the account's own analytics or are
+labelled unproven.
+
+## Top 1% vs average
+
+Average adds transitions, music and captions last and exports one file
+everywhere; top 1% cuts to the opening promise, fixes dialogue/captions/safe
+zones before looks, and ships a versioned master plus per-platform derivatives
+with a rights ledger. Average judges the timeline; top 1% judges the rendered
+file on a phone, muted, and reads the retention curve by timestamp to find the
+exact second the promise broke.
+
+## Staff-level review — failure modes
+
+- [ ] Hook promises what the payoff never delivers (clickbait dip), or payoff
+  arrives after the measured drop-off point.
+- [ ] Caption errors in names/numbers/claims; captions hidden under platform
+  UI; dialogue unintelligible on phone speakers under music.
+- [ ] Stale export spec from memory; wrong aspect/safe zone; frozen/flash
+  frames at cuts; loudness inconsistent across versions.
+- [ ] Rights gap: music/footage/font/likeness licence does not cover this
+  platform, territory or commercial use; AI/synthetic material undisclosed.
+- [ ] Deceptive splice: reaction or quote moved to fake meaning. Any hit =
+  fix and re-render before publish approval, not a note for next time.
+
 ## Output format
 
 Follow [output-formats](../../shared/output-formats.md). Default:
@@ -129,3 +217,4 @@ Next: approval needed, or publish step with owner
 
 - Repos are a toolbox, not a studio: the skill is render → inspect → iterate. Verify exact repo/owner for every named tool; star counts in reels are claims.
 - Cheapest useful pair first (audio analysis + FFmpeg-class editing, local, no keys). Code-rendered video/versioning only after one proven message. High-privilege bridges (e.g. Blender MCP) audited, scoped, dry-run.
+- **Data-story explainer format (reel 43).** Counterintuitive number first, incumbent-substitute contrast (the habit already doing the job), adaptation arc, reversal punchline. Every on-screen number verified against primary reporting before render, stating whose number it is; a wrong headline stat kills the format's credibility.

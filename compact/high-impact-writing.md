@@ -1,0 +1,24 @@
+---
+name: high-impact-writing
+source: ../skills/high-impact-writing/SKILL.md
+---
+# high-impact-writing (compact; full wins)
+PURPOSE: clear craft docs/posts/proposals/explanations/SOPs/client-email + explicit send decision. SUPPORT tendency sharpens other skill deliverable; campaign headline/copy marketing leads, writing supports. Meaning/tone/evidence must survive edit, consequential doc lands busy/sceptical reader.
+NOT-FOR: trivial shorten/reword no stakes = tier 0 no skill, UNLESS tone load-bearing (client/escalation/negotiation); underlying analysis (owning business/finance/data skill); naming/hooks escape-average (antialgorithm).
+SHARED: reasoning-protocol, output-formats, anti-rework, fast-cheap-routing gates (../shared/).
+PF: [ ] reader know|feel|do decided; "sound better" usually point/ask unclear. Direct rewrite copy FIRST preserve intent/uncertainty/recipients/dates/action/proposal-vs-commitment. Stakes check: trivial shorten tier 0 just do it; skill when tone load-bearing|consequential.
+READER: goal, channel, source/thread read first, action, tone; ask only material ambiguity, else draft assumptions + placeholders essential unknowns disclosed never invented. Preserve names/dates/terms/user voice-register; simple words, no corporate fluff; meaning preserved rewrite/translation, idioms/units localised, facts never fabricated.
+STRUCTURE smallest carrying: email subject+ask | BLUF update | problem/evidence/recommendation memo | claim/evidence/qualification report | task/prereq/steps/verification SOP | narrative post. No forced template on 2-liner. Point first, ask+deadline findable, 1 idea/paragraph; 1 sentence|no message/call may be right, say so.
+DRAFT: plain language, precise verbs, short paragraphs, meaningful headings, parallel lists, concrete nouns, needed technical terms kept. Cut repetitive greetings/hedges/superlatives/empty adjectives/buzzwords/false certainty/filler. Brevity respected, critical nuance not over-compressed; every paragraph earns reader cost.
+VERIFY: claims vs source/audience, conflicts explicit, proposed vs actual, quote meaning/attribution; brief compliant quotes/paraphrase, no plagiarism/fabricated citations/figures/dates/commitments/recipients/quotes/approvals. Confidential redacted, forwarded-copy check; load-bearing figures checked owning skill != smoothed prose.
+EDIT sceptical reader: logic/clarity/tone/grammar/consistency/transitions/action-owner-date, duplicates/qualifiers cut. Busy/sceptical/upset: next question, misread/forward, commitment holds 6 months? Tone concise Slack|professional client|diplomatic disagreement|assertive escalation|technical|empathetic|persuasive-evidence|neutral; never hide risk/false scarcity/invented claims/deceptive framing.
+DELIVER/SEND !WARN complete draft requested format, no needless commentary; email recipients/subject/thread preserved. Drafting != sending: never send/publish/post w/o explicit authorisation exact text+audience; state gate "ready, approve?" Client email commitment/dates/numbers rechecked pre-gate.
+FAIL: polished sentences buried point/ask; generic corporate voice erases register/relationship; hedge-mush commitment | certainty-theatre proposal-as-promise; invented flow detail date/figure/quote costs trust.
+EX: "client email pilot slipped 2wk, data access by Fri" -> BLUF cause-no-blame, revised date commitment only if owner confirmed, 1 ask+date, separate "not sent, approve to [recipients]?" BAD long apology slip para-4 vague ask sent unapproved. Tier0 internal shorten just shorten.
+GATES !WARN G/APPR send/publish any draft, external price/date/scope/liability commitment. No invented claims/dates/commitments/recipients/quotes/figures/sources/approvals, placeholders disclosed. Campaign copy marketing leads claim/offer, writing craft, no unilateral claim change.
+CHK: [ ] names/dates/numbers/grammar, ask+deadline 1 skim; busy/sceptical/upset + misread/forward checked
+     [ ] meaning vs source, proposal/commitment intact, assumptions disclosed
+SUP: marketing (persuade market, leads); business-analysis (testable rules); business-strategy (board logic undecided); antialgorithm (escape-average hook); grounding (load-bearing claim evidence); financial-analysis (figures check).
+OUT: draft first requested format/length/voice -> only placeholders/assumptions, verify-needed claims, send/publish gate status; no edit preamble unless asked/consequential.
+SRC: meaning/reader > style > taste; PLAIN Federal Plain Language Guidelines plainlanguage.gov (reader-task); Chicago Manual 18e 2024 (usage arbiter); Strunk&White Elements of Style 1959 (compression); Zinsser On Writing Well 1976 (clutter/voice); Pinker Sense of Style 2014 (evidence usage); Williams Style 1981 (sentence diagnosis). Cite+verify edition live.
+TOP1: ask first, commitment=evidence, structure->sentences->mechanics, survives forward/upset vs average polished-but-buried hedge-mush.

@@ -114,6 +114,10 @@ regretted attrition rises with it.
 | high-impact-startup | The question is founder strategy beyond people systems |
 | high-impact-grilling | Org or hiring assumptions need stress-testing |
 
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: current employment law in the operating jurisdiction, via qualified counsel — this kit is not legal advice; in the US, the Uniform Guidelines on Employee Selection Procedures (1978, verify current status live) — validation and adverse-impact duties behind scorecard and fairness checks. Books: Laszlo Bock, *Work Rules!* (2015) — structured hiring, calibration, and people-analytics practice from Google; Patty McCord, *Powerful* (2018) — culture as honest performance mechanisms, Netflix case, one-company evidence; Edgar H. Schein, *Organizational Culture and Leadership* (1985) — artefacts/values/assumptions layers behind the mechanism audit. Papers: Frank L. Schmidt & John E. Hunter, "The Validity and Utility of Selection Methods in Personnel Psychology" (*Psychological Bulletin*, 1998) — structured interviews and work samples outpredict unstructured impressions (estimates since revised; direction holds, cite current values live). Practitioner: Google re:Work Project Oxygen / Project Aristotle guides (rework.withgoogle.com) — manager behaviours and psychological safety, single-company, not peer-reviewed.
+
 ## Output format
 
 Default ([output-formats](../../shared/output-formats.md)):

@@ -95,6 +95,14 @@ Router approval gates apply (merge, publish, spend, client contact, access, data
 | high-impact-writing | Answer pages |
 | high-impact-distribution | First visits and links |
 
+## Worked example (hypothetical)
+
+Input: traffic flat; founder wants fifty new blog posts. Decision: start from Search Console evidence — harvest long question queries already earning impressions at weak CTR, fix titles and intent match on proven pages, and refresh before expanding. Bad: publish volume against invented keyword demand. Output shape: harvest opportunity, query/page table with impressions, position and CTR versus expected, diagnosis, next action, measured versus assumed, verification date.
+
+## Source map (verify live, cite in output)
+
+Hierarchy: [source-of-truth](../../shared/source-of-truth.md). Official first: Google Search Central documentation (developers.google.com/search) — Search Essentials, helpful/people-first content, title links, and AI-features guidance decide what is eligible and citable, not creator folklore; Google Search Console Help (support.google.com/webmasters) — Performance report definitions of clicks/impressions/CTR/average position behind every harvest claim; RFC 9309, Robots Exclusion Protocol (IETF, 2022) — what robots.txt can and cannot control; Schema.org vocabulary (schema.org) — structured-data types, used only where they match visible page content. Books: Eric Enge, Stephan Spencer & Jessie Stricchiola, *The Art of SEO* (4th ed., 2023) — technical/audit depth, dated on AI search; Eli Schwartz, *Product-Led SEO* (2021) — whether SEO investment beats other channels at all. Papers: Pranjal Aggarwal et al., "GEO: Generative Engine Optimization" (*KDD '24*, 2024) — measured visibility levers in generative answers (citations/statistics/quotations helped in its benchmark; keyword stuffing did not), treated as benchmark evidence, not a ranking guarantee.
+
 ## Output format
 
 Audit/report ([output-formats](../../shared/output-formats.md)): harvest opportunity; table

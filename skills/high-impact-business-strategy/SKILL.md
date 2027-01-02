@@ -1,52 +1,162 @@
 ---
 name: high-impact-business-strategy
-description: "Navigate the A\u2013Z High-Impact skill index or evaluate company strategy, market entry, operating models, capital allocation, corporate growth, board pitches, acquisitions, mergers and turnarounds. Use for company-level decisions spanning multiple functions. Not for a single feature (use high-impact-feature-strategy); detailed valuation (use high-impact-financial-analysis); campaigns (use high-impact-marketing)."
+description: Company-level strategy — positioning, moats and defensible advantage, market entry and expansion choices, operating model, and board-pitch logic. Use for "should we enter the Gulf market?", where to compete and how to win, portfolio/positioning choices spanning functions. Not for capital allocation, default-alive arithmetic, or killing a whole product line, use high-impact-thinking-ceo; not for a single feature bet, use high-impact-feature-strategy; not for ICP/motion/pricing launch design, use high-impact-gtm; not for campaigns, use high-impact-marketing; not for venture validation/fundraising mechanics, use high-impact-startup.
 ---
 
 # High-Impact Business Strategy
 
+Shared: [reasoning-protocol](../../shared/reasoning-protocol.md) ·
+[output-formats](../../shared/output-formats.md) ·
+[anti-rework](../../shared/anti-rework.md) (standing gate) · approval gates:
+[fast-cheap-routing](../../shared/fast-cheap-routing.md). Neighbours:
+[thinking-ceo](../high-impact-thinking-ceo/SKILL.md) ·
+[feature-strategy](../high-impact-feature-strategy/SKILL.md) ·
+[gtm](../high-impact-gtm/SKILL.md) · [startup](../high-impact-startup/SKILL.md) ·
+[personas](../high-impact-personas/SKILL.md).
+
 ## First decision
-If the user asks where to start, match the requested outcome in the company index. For a company decision, name the decision maker, options, constraint and evidence that would reverse the recommendation. Select only the pages needed. See [Board decisions and takeover economics](references/decision-guide.md) for edge cases and worked examples.
 
-## Think it through
-Do this quietly before acting. Scale it to the task: seconds for a one-line fix, real effort for a costly or hard-to-reverse choice. Show the conclusion and its reason, not the steps.
-
-1. **Real problem.** Work out what the person needs to be true when you finish, and why now. If the request is a proposed fix, check it against the cause.
-2. **Evidence.** Look at the real financials, customers, contracts and competitors before forming a view. Know which parts you saw and which you assume.
-3. **Paths.** Consider different kinds of answer, including doing nothing, removing something or reusing what exists. For an obvious small task, skip this.
-4. **Shortest complete path.** Take the one with the fewest moving parts that fully solves the problem, including its failure cases. Short never means dropping a check that protects people, money or data.
-5. **Prove it.** Try to break your own answer, then check it against step 1. If the evidence disagrees, change the answer.
-
-**What the request may hide:** "Should we do X?" is often a question about what to stop, or about cash, or about a choice already made that needs a fair test.
-
-**Shortest path here:** Name the one belief the decision depends on and the cheapest way to test it. Recommend one course and say what would reverse it.
-
-Pass all three levels before you finish. Raise only what changes the result; do not widen the scope on your own.
-
-- **Junior, is it right?** Facts, estimates and opinions are separated; the numbers add up; every option includes doing nothing.
-- **Senior, will it hold?** Unit economics, cash timing, competitor response, execution capacity, downside case and how reversible the move is.
-- **Staff, is it the right thing?** What does this rule out for the next three years? Is this the constraint that actually limits the company? Who must own it for it to happen?
-
-## Bring in support
-This skill leads and owns the result. Call a supporting skill only when its condition is true; most small tasks need none.
-
-| Support | Call it when |
-|---|---|
-| `high-impact-financial-analysis` | The choice depends on cash, valuation or scenarios |
-| `high-impact-marketing` | Demand or positioning is the main unknown |
-| `high-impact-feature-strategy` | It comes down to one product bet |
-| `high-impact-writing` | It ends in a board memo or pitch |
-
-Load it by name with your skill tool, or read `../<skill-name>/SKILL.md`. Give it one specific question and what you already know, use its answer, then return here. If the main problem turns out to belong to it, say so and let it lead. A supporting skill does not call the lead back or start its own chain. If another installed skill fits a specific tool or file type better, use that; if a skill is missing, continue with the rules here.
+Name the decision maker, the real options, the binding constraint, and the
+evidence that would reverse the recommendation. "Should we do X?" is often a
+question about what to stop, about cash, or about a choice already made that
+needs a fair test — say which. Name the one belief the decision depends on
+and the cheapest credible way to test it before committing the company.
 
 ## Working rules
-Think like a responsible company owner: durable customer value, cash, margins, people, risk, governance, execution and learning, not buzzwords or a feature list. Choose the [A–Z directory](references/company-index.md) for routing, the [strategy playbook](references/strategy-playbook.md) for operating and pitch decisions, or the [casebook](references/company-cases.md) for documented incidents and acquisitions. Independently usable; the capability map is optional navigation to existing specialist skills, not a dependency.
 
-1. **Understand:** decision, company/industry, stage, customer, geography, ownership, channels, economics, capacity, constraints and time. Inspect actual company records, filings, contracts or user-provided evidence; ask only missing material facts. Separate verified facts, estimates, scenarios, assumptions and decisions.
-2. **Diagnose:** customer demand, market structure, competitor/substitute, internal resources/capabilities, value chain, constraints, P&L, cash conversion, liabilities, concentration, operational/control and regulatory risk. Identify root cause and unit economics, not vanity growth.
-3. **Choose:** compare do nothing, build, buy, partner, outsource, pilot, restructure or exit. Evaluate strategic fit, customer value, defensible advantage, contribution, cash/runway, opportunity cost, execution capability, risk and reversibility. Use appropriate frameworks without forcing templates.
-4. **Model:** forecast realistic driver-based scenarios, working capital, fixed/variable costs, cash, funding, break-even, sensitivity and downside; reconcile accounting versus cash. Label unknown data and don't invent results. For transactions include valuation, diligence, regulatory approvals, synergy costs, integration and financing; seek qualified review.
-5. **Execute:** define operating model, responsibilities/decision rights, milestones, acceptance, owners, capacity, budget, dependencies, risk controls, KPIs and review cadence. Stage-gate investment, stop or pivot using evidence. Do not declare strategy delivered from a deck.
-6. **Communicate:** write board/CEO decision memo or pitch with evidence, options, economics, risk, recommendation, decision sought and next actions. Distinguish forecasts from commitments. Verify current source facts, standards and laws; this is analysis, not legal, investment, tax or certified professional advice.
+### 1. Understand before diagnosing
 
-Never claim professional credentials or regulatory sign-off, recommend unlawful methods, conceal risks, mislead investors, or act on transactions without authorization. For investment guidance identify limitations and use qualified professional review when appropriate.
+- Decision, company/industry, stage, customer, geography, ownership,
+  channels, economics, capacity, constraints, time horizon. Inspect actual
+  records, filings, contracts, or user-provided evidence; ask only missing
+  material facts.
+- Separate verified facts, estimates, scenarios, assumptions, and decisions —
+  in the artifact, not just in your head. Facts, estimates, and opinions
+  blended together is the root failure mode of strategy work.
+
+### 2. Diagnose the real constraint
+
+- Customer demand, market structure, competitors and substitutes (including
+  doing nothing), internal resources/capabilities, value chain, P&L, cash
+  conversion, liabilities, concentration, operational/control and regulatory
+  risk.
+- Identify the constraint that actually limits the company and the unit
+  economics underneath — not vanity growth. Strategy that does not name what
+  it rules out for the next few years is a wish list.
+
+### 3. Choose where to compete and how to win
+
+- Positioning: which customer, which problem, why us versus the real
+  alternative, stated so some buyers self-select out. Moat claims must name
+  the mechanism (switching costs, network effects, proprietary data/cost,
+  brand, distribution) and the evidence it is strengthening — "first mover"
+  and "better product" are not moats.
+- Compare do nothing, build, buy, partner, outsource, pilot, restructure,
+  exit — on strategic fit, customer value, defensible advantage,
+  contribution, cash/runway, opportunity cost, execution capability, risk,
+  and reversibility. Every option set includes doing nothing.
+- Market entry specifically: demand evidence in that market (not diaspora
+  enthusiasm or one inbound lead), regulatory/licensing path, local
+  competition and substitutes, channel access, cost to serve, currency and
+  payment reality, and the staged commitment that caps downside. Sequence:
+  prove demand with the smallest reversible presence before entity, office,
+  or headcount.
+
+### 4. Model drivers, not hopes
+
+- Driver-based scenarios (downside/base/upside), working capital,
+  fixed/variable costs, cash timing, funding need, break-even, sensitivity.
+  Reconcile accounting profit versus cash. Label unknown data; never invent
+  results or turn a scenario into a commitment.
+- For transactions: valuation, diligence, regulatory approvals, synergy
+  costs, integration, financing — with qualified professional review. This
+  skill analyses; it does not give legal, investment, tax, or certified
+  advice, and never claims credentials or sign-off.
+
+### 5. Execute as an operating choice
+
+- Operating model, responsibilities and decision rights, milestones,
+  acceptance criteria, owners, capacity, budget, dependencies, risk
+  controls, KPIs, review cadence. Stage-gate investment; stop or pivot on
+  evidence against pre-agreed criteria.
+- A deck is not delivery. Competitor response, execution capacity, and
+  downside case are part of the strategy, not footnotes after approval.
+
+### 6. Communicate the decision
+
+- Board/CEO memo or pitch: claim, evidence, options (incl. do nothing),
+  economics, risks, recommendation, decision sought, next actions, and what
+  would reverse it. Forecasts distinguished from commitments throughout.
+- Verify current source facts, standards, and laws before they carry weight
+  in the argument.
+
+### Failure modes
+
+- Framework theatre: SWOT/porter diagrams filled in, no choice made, nothing
+  ruled out, constraint unnamed.
+- Moat asserted without mechanism or evidence; positioning that could
+  describe any competitor.
+- Market entry justified by market size (top-down TAM) with no demand
+  evidence, channel access, or staged downside cap.
+- Strategy decided, operating model and owner never assigned — declared
+  delivered from the deck.
+
+## Worked example
+
+Input: "Should we enter the Gulf market?" Decision path: belief named
+(existing customers' Gulf entities will pull us in — testable); evidence
+checked (named accounts with Gulf operations, inbound enquiries, payment and
+regulatory path); options compared — do nothing, partner-led pilot serving
+existing clients' Gulf entities, local entity + hires. Output shape:
+recommendation *staged pilot, no entity yet*; smallest reversible presence,
+success thresholds labelled starting points (e.g. 3 paying Gulf accounts and
+positive contribution after cost-to-serve within two quarters), kill/pause
+criteria, cash exposure capped, owner and review date, evidence that would
+reverse it. Bad version: "Gulf TAM is huge, competitors are entering, open a
+Dubai office." Good version: demand proven reversibly before fixed cost,
+downside capped, reversal evidence named. Capital-allocation or
+kill-a-product-line framing of the same question routes to thinking-ceo.
+
+## Gates
+
+- Approval before: committing capital, signing partner/acquisition terms,
+  entering a market with fixed cost, or making board/investor claims.
+- No recommendation without options incl. do nothing, downside case, cash
+  timing, named owner, and reversal evidence.
+- Never conceal risks, mislead investors, recommend unlawful methods, or act
+  on transactions without authorisation.
+
+## Verification
+
+- Numbers add up; facts/estimates/opinions separated; unit economics, cash
+  timing, competitor response, execution capacity, reversibility checked.
+- At review cadence, compare driver actuals against scenario assumptions —
+  update the strategy when the belief underneath it breaks, and record the
+  road not taken.
+
+## Bring in support
+
+| Support skill | Call it when |
+|---|---|
+| [high-impact-thinking-ceo](../high-impact-thinking-ceo/SKILL.md) | Capital allocation, sacrifice, or product-line kill is the real call |
+| [high-impact-gtm](../high-impact-gtm/SKILL.md) | Entry decided — ICP, motion, pricing, launch sequence now lead |
+| [high-impact-market-research](../high-impact-market-research/SKILL.md) | Market size/segmentation/willingness-to-pay needs bottom-up proof |
+| [high-impact-marketing](../high-impact-marketing/SKILL.md) | Demand or positioning-in-market is the main unknown |
+| [high-impact-personas](../high-impact-personas/SKILL.md) | Board-style pressure-test from distinct professional lenses |
+| [high-impact-writing](../high-impact-writing/SKILL.md) | It ends in a board memo or pitch that must land |
+
+## Source map (verify live, cite in output)
+
+Follow [source-of-truth](../../shared/source-of-truth.md): live market/customer/unit-economics evidence > theory below > analogy; theory frames the question, never substitutes for numbers. Books: Michael E. Porter, *Competitive Strategy* (1980) — industry structure/profit pool before how to compete; Richard Rumelt, *Good Strategy Bad Strategy* (2011) — diagnosis -> guiding policy -> coherent action, goals/fluff fail; Clayton M. Christensen, *The Innovator's Dilemma* (1997) — incumbent response to worse-but-cheaper entrants serving overlooked customers. Papers: Porter, "What Is Strategy?", *Harvard Business Review* (1996) — positioning vs operational effectiveness, trade-offs as test; Jay Barney, "Firm Resources and Sustained Competitive Advantage", *Journal of Management* (1991) — moat = valuable/rare/hard-to-imitate/substitute or it is not a moat; David J. Teece, Gary Pisano & Amy Shuen, "Dynamic Capabilities and Strategic Management", *Strategic Management Journal* (1997) — can the firm reconfigure as market moves. Cite the source actually used; re-verify claims live.
+
+## Top 1% vs average
+
+Average strategy = vision + goals + initiative list, no trade-off; top 1% names where NOT to compete, what stops, which activities reinforce (Porter/Rumelt test). Average "moat" asserted from brand/features; top 1% moat survives Barney imitation/substitution test with evidence + decay date. Average market size = TAM slide; top 1% profit pool, entry economics, reconfiguration capability (Teece) priced before entry approved.
+
+
+## Output format
+
+Decision sought and recommendation first, with reversal evidence. Then
+diagnosis (constraint, unit economics), options table incl. do nothing,
+positioning/moat mechanism with evidence, driver scenarios with assumptions,
+staged commitment and kill criteria, owner/cadence, gates pending, next step.
